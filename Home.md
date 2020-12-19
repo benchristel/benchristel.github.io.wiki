@@ -10,6 +10,6 @@ These pages have yet to be written.
 
 - [[Meta:WhyIsThisAWiki]]
 - [[CodeCapability]]
-- [[Routines]]
+- [[Routine]]
 - [[36Views]]
 - [[TypesReducingEntropy]]
