@@ -12,3 +12,5 @@ An object ought to adhere to a few principles:
 - It should not be possible for a [[UnitOfCode]] to [[Access]] the [[State]] of an object unless it has a direct reference (e.g. via a [[BoundName]] to that object. That is, there should be no [[SpookyActionAtADistance]].
 
 One [[View|36Views]] of objects is that they bundle together state that all becomes irrelevant at the same time.
+
+A [[MutableStruct]] is equivalent to an object with trivial [[AccessorMethods]] (at least, from a [[Synchronic]] perspective—they have different [[Evolvability]] characteristics). [[MutableStruct]]s are therefore a type of object.
