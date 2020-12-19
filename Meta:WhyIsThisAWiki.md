@@ -5,5 +5,6 @@
 
 All of these facts combine to make a linear presentation of a comprehensive theory of software impossible. The network-like format of a wiki is much more accommodating.
 
-
-
+> True words aren't eloquent. Eloquent words aren't true.
+>
+> —Dao De Jing
