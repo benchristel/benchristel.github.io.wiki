@@ -10,4 +10,4 @@ There are several popular [[Methodologies|Methodology]] for developing software:
 - [[Lean]]
 - [[ProgrammerAnarchy]]
 
-Note that [[Agile]] is not a methodology, as many assume. Rather, it's a set of [[Value]]s.
+Note that [[Agile]] is not a methodology, as many assume. Rather, it's a set of [[PhilosophicalValue]]s.
