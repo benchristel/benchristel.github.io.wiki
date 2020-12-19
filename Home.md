@@ -8,8 +8,8 @@ Here, Ben will embark on sprawling, half-baked attempts at constructing unified 
 
 These pages have yet to be written.
 
-- [Meta:WhyIsThisAWiki](Meta:WhyIsThisAWiki)
-- [CodeCapabilities](CodeCapabilities)
-- [Routines](Routines)
-- [36Views](36Views)
-- [TypesReducingEntropy](TypesReducingEntropy)
+- [[Meta:WhyIsThisAWiki]]
+- [[CodeCapability]]
+- [[Routines]]
+- [[36Views]]
+- [[TypesReducingEntropy]]
