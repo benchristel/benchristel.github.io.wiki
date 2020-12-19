@@ -48,3 +48,5 @@ pipeline(
 `splitIntoWords` and `createFrequencyHistogram` have (inherently) no external side effects, though when this whole pipeline is invoked they will each pass data to the next routine in the pipeline which will *ultimately* cause the side effect of printing to the screen.
 
 The only analysis of this code consistent with the capability [[Model]], then, is that `splitIntoWords` and `createFrequencyHistogram` have an invisible "capability parameter" (again, analogous to a type parameter) that determines their capability *in this context* without saying anything about their capabilities in other contexts.
+
+The existence of languages like [[Frank]], which encodes capabilities and capability parameters in its type system, makes me confident that this theory can be formalized.
