@@ -2,3 +2,6 @@ Deathlike morphology, in software, refers to the overall "shape" or [[FormalProp
 
 The phrase "deathlike morphology" comes from [[ChristopherAlexander]].
 
+## Properties
+
+- [[DeepHierarchy]]
