@@ -1,0 +1,1 @@
+A constant is a [[BoundName]] that has a single value for the entire lifetime of its [[LexicalScope]].
