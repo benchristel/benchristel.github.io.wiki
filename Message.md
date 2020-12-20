@@ -1,0 +1,3 @@
+Messages are the means of passing [[Control]] in an [[ObjectOriented|ObjectOrientedProgramming]] system. [[Object]]s communicate by sending messages. When code in one object sends a message to another object, control passes to the second object, which must then figure out how to process the message.
+
+Typically, [[ObjectOrientedProgramming]] languages have special syntax for defining [[UnitsOfCode|UnitOfCode]] that handle specific messages—these handlers being traditionally referred to as [[Methods]] (though note that my definition of a [[Method]] is slightly broader). However, it's possible to do OO without special method syntax, as [[AnjanaVakil]] demonstrates (TODO link to talk)
