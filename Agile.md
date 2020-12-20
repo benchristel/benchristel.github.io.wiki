@@ -35,7 +35,9 @@ It was signed by the following people:
 Concluding:
 
 > © 2001, the above authors
+>
 > this declaration may be freely copied in any form,
+>
 > but only in its entirety through this notice. 
 
 The signatories never convened again. Whatever people tell you about "Agile", its *only* canonical description is the Manifesto.
