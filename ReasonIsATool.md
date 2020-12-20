@@ -1,1 +1,1 @@
-Remember that reason and the Cartesian style of mechanistic analysis are *tools*. Control the tools, don't let them control you.
+Remember that reason and the Cartesian style of mechanistic analysis are *tools*. [[ControlYourTools]], don't let them control you.
