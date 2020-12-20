@@ -1,0 +1,1 @@
+Remember that reason and the Cartesian style of mechanistic analysis are *tools*. Control the tools, don't let them control you.
