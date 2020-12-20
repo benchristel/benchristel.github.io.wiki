@@ -1,4 +1,4 @@
-A good type system lets the programmer precisely describe the set of possible referents of a [[BoundName]].
+A good type system lets the programmer precisely describe the set of possible referents of an [[Identifier]].
 
 I once saw a React component that took 25 input props. 25! Assuming each prop has at least two meaningfully different possible values (and it would have to, to be useful) that puts the lower bound of the number of test cases you'd need to fully cover the code's behavior at **33 million**.
 

@@ -1,4 +1,4 @@
-[[Programmer]]s underuse prepositions in [[BoundName]]s, sometimes with disastrous effects for intelligibility.
+[[Programmer]]s underuse prepositions in [[Identifier]]s, sometimes with disastrous effects for intelligibility.
 
 Dave Thomas, speaking about the Manifesto for [[Agile]] Software Development, [said](https://www.youtube.com/watch?v=a-BOSpxYJ9M),
 
