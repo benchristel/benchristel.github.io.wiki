@@ -1,0 +1,1 @@
+A self-organizing team is "a team of leaders who can solve their own problems and get themselves unstuck" according to Roy Osherove (https://www.youtube.com/watch?v=vN_xMlR15hw)
