@@ -1,0 +1,1 @@
+An early Facebook feature that was clearly inspired by the [[UnixWall]] command. It was later scrapped by Facebook once they realized that you can't make money off friendship.
