@@ -1,0 +1,9 @@
+London-school [[TestDrivenDevelopment]], a.k.a. [[Mock]]ist TDD, is the practice of motivating the internal design of software by writing tests that use [[TestDoubles]] to completely isolate every [[UnitOfCode]] under test from the code it interacts with in [[Production]]. It contrasts with [[DetroitTDD]].
+
+Justin Searls describes it on the [[testdouble Wiki|https://github.com/testdouble/contributing-tests/wiki/London-school-TDD]]:
+
+> Whereas systems written with a Detroit-school TDD method might demonstrate a number of creative patterns of object design & organization, systems designed with London-school TDD tend to produce very homogeneous trees of objects and functions of a handful of types (collaborators which interact with subordinate dependencies, pure functions, wrappers of third-party code, and value types). London-school TDD is commonly referred to as a gateway drug to functional programming, because it encourages separating code with side effects and maximizing pure functions.
+
+## Criticism
+
+I've been on a few teams that attempted to do London-school TDD, and we always ended up with extremely tight coupling between components (and between production code and tests). Since London TDD provides a mechanism (mocks) to make *any* code testable, no matter its shape, it exerted effectively no force on the design of our code. Any difficulty in testing we encountered due to poor design was overcome either by [[BruteForce]] and rationalized as necessary because the alternative (writing more loosely-coupled tests and refactoring the entire system) was too expensive. See: [[HarderIsntHardEnough]]
