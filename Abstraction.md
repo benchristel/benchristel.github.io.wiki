@@ -28,4 +28,4 @@ Here, we've separated concerns and introduced a couple of true abstractions. We 
 
 Since abstractions generalize, they have a better chance of being [[Stable]] in [[RobertCMartin]]'s sense of the word—they have many callers. We've likely seen `database.run` in other parts of our application and we trust it. It's battle-tested. If there are bugs in this code, we know where to look: `QueryForUsersWithPostsInDateRange`.
 
-If people have to read a [[Routine]] to understand it, it should be inlined.
+If people have to read a [[Routine]] to understand it, it should be inlined. [[DuplicationIsCheaper]] than ill-conceived indirection.
