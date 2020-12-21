@@ -1,0 +1,1 @@
+[[GoLanguage]] uses a technique called "escape analysis" to determine the lifetime of a variable, which makes memory deallocation / garbage collection more efficient.
