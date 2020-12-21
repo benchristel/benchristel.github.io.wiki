@@ -35,7 +35,7 @@ function foo() {
 }
 ```
 
-Annotated with [[Capabilities|Capability]], this looks like:
+Annotated with [[Capabilities|CodeCapability]], this looks like:
 
 ```
 function foo[C]() {
