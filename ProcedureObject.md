@@ -1,4 +1,4 @@
-Use the Procedure Object pattern to clean up a [[Procedure]] (or really, any [[Routine]]) that has many local [[Constant]]s with entangled logic for computing their values.
+Use the Procedure Object [[SoftwareDesignPattern]] to clean up a [[Procedure]] (or really, any [[Routine]]) that has many local [[Constant]]s with entangled logic for computing their values.
 
 This clarifies which code produces each value, and prevents variables from being used before they are initialized (if that's a thing in your language).
 
