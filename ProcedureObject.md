@@ -34,3 +34,25 @@ function foo() {
   }
 }
 ```
+
+Annotated with [[Capabilities|Capability]], this looks like:
+
+```
+function foo[C]() {
+  return f(a(), b() + c())
+
+  function a[*:C]() {
+    return // ...
+  }
+
+  function b[*:C]() {
+    return // ...
+  }
+
+  function c[*:C]() {
+
+  }
+}
+```
+
+That is, if `foo` has capability `C`, `a`, and `b`, and `c` may each have a capability not exceeding `C`. This is pretty straightforward because the inner routines don't [[Escape|VariableEscaping]] `foo`.
