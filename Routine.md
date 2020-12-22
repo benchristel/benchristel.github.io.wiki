@@ -18,7 +18,7 @@ I use the following terms to refer to callable units of code:
   - A routine that technically makes [[SystemCall]]s, but none that feed back into the logic of the program. For example,
     an [[Instrument]] might [[Log]] to a file or measure performance.
 
-          | Proc. | Method | Transmog. | Func. | Cons. | Inst.
+&nbsp;    | Proc. | Method | Transmog. | Func. | Cons. | Inst.
 --------- | ----- | ------ | --------- | ----- | ----- | -----
 Nilpotent | No    | No     | No        | Yes   | Yes   | No\*
 Ref. Transparent | No | No | No        | Yes   | No    | No\*
