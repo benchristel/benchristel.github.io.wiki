@@ -1,0 +1,1 @@
+An entity is a [[Value]] or [[Closure]] (note than an [[Object]] is a closure).
