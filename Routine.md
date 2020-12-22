@@ -22,8 +22,8 @@ I use the following terms to refer to callable units of code:
 --------- | ----- | ------ | --------- | ----- | ----- | -----
 Nilpotent | No    | No     | No        | Yes   | Yes   | No\*
 Ref. Transparent | No | No | No        | Yes   | No    | No\*
-Args      | Any   | Value  | Object    | Value | Value | Value
-Returns   | Value | Value  | Object    | Value | Object | None
+Args      | Any   | Value  | Any       | Value | Value | Value
+Returns   | None  | Value  | None      | Value | Object | None
 Accesses Free Vars | No | Yes | No | No | No | ?
 Accesses Free Consts | Yes | Yes | Yes | Yes | Yes | Yes
 Closures are Values | Yes | No | Yes | Yes | Yes | ?
