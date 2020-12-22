@@ -4,9 +4,12 @@ I use the following terms to refer to callable units of code:
   - A section of code that can be [[Call]]ed.
 - [[Procedure]]
   - A routine that depends on or modifies process-external state (i.e. makes [[SystemCall]]s).
-  - If a procedure does not [[Access]] any in-process [[State]], its [[ProcedureClosure]]s are [[Value]]s.
+  - If a procedure does not [[Access]] any [[FreeVariable]]s, its [[ProcedureClosure]]s are [[Value]]s.
 - [[Method]]
-  - A routine that [[Access]]es process-internal [[State]]
+  - A routine that takes and returns [[Value]]s and does not make [[SystemCall]]s, but [[Access]]es [[FreeVariable]]s.
+- [[Transmogrifier]]
+  - A routine that takes [[Object]]s, returns nothing, does not make [[SystemCall]]s, and does not [[Access]] [[FreeVariable]]s.
+  - [[TransmogrifierClosure]]s are [[Value]]s.
 - [[Function]]
   - A [[Nilpotent]], [[ReferentiallyTransparent|ReferentialTransparency]] routine that operates on [[Value]]s and does not refer to any state.
 - [[Constructor]]
@@ -14,6 +17,19 @@ I use the following terms to refer to callable units of code:
 - [[Instrument]]
   - A routine that technically makes [[SystemCall]]s, but none that feed back into the logic of the program. For example,
     an [[Instrument]] might [[Log]] to a file or measure performance.
+
+          | Proc. | Method | Transmog. | Func. | Cons. | Inst.
+--------- | ----- | ------ | --------- | ----- | ----- | -----
+Nilpotent | No    | No     | No        | Yes   | Yes   | No\*
+Ref. Transparent | No | No | No        | Yes   | No    | No\*
+Args      | Any   | Value  | Object    | Value | Value | Value
+Returns   | Value | Value  | Object    | Value | Object | None
+Accesses Free Vars | No | Yes | No | No | No | ?
+Accesses Free Consts | Yes | Yes | Yes | Yes | Yes | Yes
+Closures are Values | Yes | No | Yes | Yes | Yes | ?
+Closures are Objects | No | Yes | No | No | No | ?
+Inlinable | Yes | No | Yes | Yes |
+
 
 The types of routines vary in their [[Capabilities|CodeCapability]].
 
