@@ -3,9 +3,10 @@ I use the following terms to refer to callable units of code:
 - Routine
   - A section of code that can be [[Call]]ed.
 - [[Procedure]]
-  - A routine that depends on or modifies process-external state (i.e. makes [[SystemCall]]s)
+  - A routine that depends on or modifies process-external state (i.e. makes [[SystemCall]]s).
+  - If a procedure does not [[Access]] any in-process [[State]], its [[ProcedureClosure]]s are [[Value]]s.
 - [[Method]]
-  - A routine that depends on or modifies process-internal [[State]]
+  - A routine that [[Access]]es process-internal [[State]]
 - [[Function]]
   - A [[Nilpotent]], [[ReferentiallyTransparent|ReferentialTransparency]] routine that operates on [[Value]]s and does not refer to any state.
 - [[Constructor]]
