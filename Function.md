@@ -1,4 +1,4 @@
-A function is a [[Call]]able [[UnitOfCode]] whose [[Arguments]] and [[ReturnValue]] are [[Value]]s, and whose implementation does not refer to any [[FreeVariable]]s (but may refer to [[FreeConstant]]s).
+A function is a [[Call]]able [[UnitOfCode]] whose [[Arguments]] and [[ReturnValue]] are [[Value]]s, and whose implementation does not refer to any [[FreeVariable]]s (but may refer to [[Value]]-typed [[FreeConstant]]s).
 
 Functions are a [[Static]] concept. The runtime representation of a function is a [[FunctionClosure]].
 
