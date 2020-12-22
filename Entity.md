@@ -1,4 +1,4 @@
-An entity is a [[Value]] or [[Closure]] (note than an [[Object]] is a closure).
+An entity is a [[Value]] or [[Closure]] (note than an [[Object]] is a closure, and that [[FunctionClosure]]s are also [[Value]]s).
 
 The precedent for this term is https://en.wikipedia.org/wiki/Name_binding
 
