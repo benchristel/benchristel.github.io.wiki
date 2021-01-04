@@ -34,3 +34,13 @@ Inlinable | Yes | No | Yes | Yes |
 The types of routines vary in their [[Capabilities|CodeCapability]].
 
 Note that all of these terms refer to static/source-code entities. A [[Closure]] is a runtime instantiation of a routine in which [[FreeVariables]] of the routine are resolved by its enclosing [[LexicalScope]].  We can thus speak of [[ProcedureClosure]]s, [[MethodClosure]]s, and [[FunctionClosure]]s. There can be many different closures in a process that originate from the same routine.
+
+## State Interactions
+
+The ways in which a routine can interact with [[State]] are:
+
+- making [[SystemCall]]s.
+- [[Access]]ing [[ProcessGlobalState]].
+- receiving [[Object]]s as parameters.
+- returning [[Object]]s.
+- accessing [[LocalState]] in its enclosing lexical scope.
