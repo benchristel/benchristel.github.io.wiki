@@ -1,6 +1,6 @@
 State is whatever can change as a function of some notion of [[Time]], whether [[ExecutionTime]] or [[WallClockTime]].
 
-A [[Process]] may have [[DiegeticState]] which is explicitly represented in the [[Program]] and manipulated by the process. Processes also have [[NonDiegeticState]] (such as the location of the instruction pointer) which is not explicitly represented and can't be reflected on by the program (because such reflection would necessarily change the very state it is trying to observe).
+A [[Process]] may have [[DiegeticState]] which is explicitly represented in the [[Program]] and manipulated by the process. Processes also have [[NonDiegeticState]] (such as the instruction pointer) which is not explicitly represented and can't be reflected on by the program (because such reflection would necessarily change the very state it is trying to observe).
 
 Within a [[Process]], state resides in [[Variable]]s. State can be [[ProcessGlobalState]], meaning its variables retain their values and can be [[Access]]ed for the entire lifetime of the process, or it can be [[LocalState]], which only remains accessible for some portion of a process's life.
 
