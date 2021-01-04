@@ -1,0 +1,1 @@
+A process is a computer's representation of an ongoing computation. A process is associated with a sequence of instructions to be executed (the [[Program]]), some notion of the "current" instruction within that sequence, and possibly some [[State]] that the computer uses as "scratch space" to perform the computation.
