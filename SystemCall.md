@@ -9,3 +9,5 @@ Examples of actions that usually invoke system calls include:
 - writing to the user's terminal or drawing graphics on the screen
 - reading input from the user
 - sleeping
+
+I don't consider system calls to be a variant of [[ProcessGlobalState]] manipulation because they access state that can change for reasons not discoverable by inspecting the source code of the program. See also the discussion on [[State]].
