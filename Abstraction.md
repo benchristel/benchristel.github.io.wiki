@@ -24,8 +24,8 @@ Contrast with this interface:
 users = database.find(UsersWithPostsIn(DateRange(daysAgo(10), today())))
 ```
 
-Here, we've separated concerns and introduced a couple of true abstractions. We now have a concept of a *date range* in which the specific dates have been abstracted away—that is, the concept *generalizes* to any dates. The `database.run` procedure accepts any query object—thus generalizing over the set of possible queries.
+Here, we've separated concerns and introduced a couple of true abstractions. We now have a concept of a *date range* in which the specific dates have been abstracted away—that is, the concept *generalizes* to any dates. The `database.find` procedure accepts any query object—thus generalizing over the set of possible queries.
 
-Since abstractions generalize, they have a better chance of being [[Stable]] in [[RobertCMartin]]'s sense of the word—they have many callers. We've likely seen `database.run` in other parts of our application and we trust it. It's battle-tested. If there are bugs in this code, we know where to look: `QueryForUsersWithPostsInDateRange`.
+Since abstractions generalize, they have a better chance of being [[Stable]] in [[RobertCMartin]]'s sense of the word—they have many callers. We've likely seen `database.find` in other parts of our application and we trust it. It's battle-tested. If there are bugs in this code, we know where to look: the `UsersWithPostsIn(dateRange)` object.
 
 If people have to read a [[Routine]] to understand it, it should be inlined. [[DuplicationIsCheaper]] than ill-conceived indirection.
