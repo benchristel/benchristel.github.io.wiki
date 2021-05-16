@@ -1,4 +1,4 @@
-Testing is the practice of learning about software by running it to see what it does.
+Testing is the art of learning about a piece of software by running it to see what it does.
 
 Software testing has four main branches:
 
