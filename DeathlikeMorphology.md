@@ -14,11 +14,11 @@ Remember when Apple made computers that were _fun_? When scrollbars were fat cat
 
 Some might argue that new minimalistic designs are supposed to be more "efficient" in how they use space, but _look how much dead space there is in this UI_:
 
-[insert image]
+![Apple laptop running Big Sur](https://benchristel.github.io/assets/bigsur.jpg)
 
 The irony is that increasing pixel densities of screens have merely begotten a parade of design aesthetics that waste more and more pixels—presumably so people keep paying for bigger, more expensive computers. If you actually go back to the Aqua designs of Mac OS 10.6 or so and count the pixels, you will be shocked at how space-efficient they actually are.
 
-[insert image]
+![Screenshot of the Snow Leopard operating system with 3 windows open](https://benchristel.github.io/assets/snowleopard.jpg)
 
 Let's do a quick [[MirrorOfTheSelfTest]], shall we?
 
