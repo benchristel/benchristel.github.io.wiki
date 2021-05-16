@@ -21,7 +21,8 @@ Some programmers call this an "abstraction" owing to the fact that it "hides imp
 Contrast with this interface:
 
 ```
-users = database.find(UsersWithPostsIn(DateRange(daysAgo(10), today())))
+last10Days = DateRange(daysAgo(10), today())
+users = database.find(UsersWithPostsIn(last10Days))
 ```
 
 Here, we've separated concerns and introduced a couple of true abstractions. We now have a concept of a *date range* in which the specific dates have been abstracted away—that is, the concept *generalizes* to any dates. The `database.find` procedure accepts any query object—thus generalizing over the set of possible queries.
