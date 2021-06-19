@@ -2,7 +2,7 @@
 >
 > —[David Parnas, "A Technique for Software Module Specification with Examples", 1972](http://www.laputan.org/pub/papers/p330-parnas.pdf)
 
-The behavior of a [[System]] is the set of possible sequences of [[Message]]s crossing its boundary (if the system is conceptualized as an [[Object]]).
+The behavior of an [[Object]] is the set of possible sequences of [[Message]]s crossing its boundary.
 
 For example, consider the behavior of a simple increment/decrement counter. If we represent messages going into the counter as `x ->` and messages coming out as `y <-`, place sequences of messages between `[]` square brackets, and use `{}` set notation, the (partial) behavior looks like this:
 
