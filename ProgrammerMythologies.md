@@ -21,7 +21,7 @@ The programmer, therefore, heals and nurtures the human/machine systems they enc
 
 A good programmer says "I don't know" a lot, especially when confronted with a large, complex problem. When the code itself is confusing and the documentation is murky, how could they say otherwise? The programmer isn't bothered by this, though. They just look for smaller things to improve. They go on fixing the little problems, until suddenly the right solution for the whole becomes obvious. Then they implement it. It doesn't take long. The pieces fall into place, _swish_, _click_. Serenity.
 
-To someone who is watching from a distance, a great programmer appears to deliberate long and act decisively. Their actions and words pierce directly to the heart of things like skillfully-aimed arrows. But this does not mean that everything they do is perfect at the start. When they go public with an idea it is usually the culmination of a lot of solitary experimentation and trial and error. This habit of reticence is partly kept out of politeness—it avoids wasting other people's time—but also simply because it is more efficient. If programmers shared every little thing they were doing, they would have to issue a lot of retractions and corrections, and that takes time.
+To someone who is watching from a distance, a great programmer appears to deliberate long and act decisively. Their actions and words pierce directly to the heart of things like skillfully-aimed arrows. But this does not mean that everything they do is perfect at the start. When they go public with an idea it is usually the culmination of a lot of solitary experimentation and trial and error. This habit of reticence is maintained partly out of politeness—it avoids wasting other people's time—but also simply because it is more efficient. If programmers shared every little thing they were doing, they would have to issue a lot of retractions and corrections, and that takes time.
 
 One strange side effect of the programmer's habit of reticence is that you cannot learn to be a great programmer simply by watching what great programmers do _publicly_, because all of the interesting, difficult work happens behind the scenes. The only way to improve one's skills, aside from laborious trial and error, is to work side-by-side with an expert and see what they actually do all day.
 
@@ -29,107 +29,111 @@ The other strange side effect is that management tends to think that the most di
 
 In spite of management's misconceptions about what programmers do, the programmers sometimes find a way to do a good job anyway. They accept the ensuing accolades humbly, because they know they are only a conduit for the system's internally-generated urge to heal itself. When the programmers fall short of their goals, they are not too dismayed, no matter how upset the managers are, because they know that in a complex system there truly is no one to blame. If they fail to heal a system, and it withers and dies (or goes on being awful), they are not discouraged, because they know that all systems arise and die within the greater human/nature system whose inexhaustible drive to heal itself the ancient programmers called the Tao. The Tao is like gravity: it can't be used up, so why worry about failure? Another interesting problem is just around the corner.
 
-> The ancient Masters were profound and subtle.
-> Their wisdom was unfathomable.
-> There is no way to describe it;
-> all we can describe is their appearance.
+> The ancient Masters were profound and subtle.<br/>
+> Their wisdom was unfathomable.<br/>
+> There is no way to describe it;<br/>
+> all we can describe is their appearance.<br/>
 >
-> They were careful
-> as someone crossing an iced-over stream.
-> Alert as a warrior in enemy territory.
-> Courteous as a guest.
-> Fluid as melting ice.
-> Shapable as a block of wood.
-> Receptive as a valley.
-> Clear as a glass of water.
+> They were careful<br/>
+> as someone crossing an iced-over stream.<br/>
+> Alert as a warrior in enemy territory.<br/>
+> Courteous as a guest.<br/>
+> Fluid as melting ice.<br/>
+> Shapable as a block of wood.<br/>
+> Receptive as a valley.<br/>
+> Clear as a glass of water.<br/>
 >
-> Do you have the patience to wait
-> till your mud settles and the water is clear?
-> Can you remain unmoving
-> till the right action arises by itself?
+> Do you have the patience to wait<br/>
+> till your mud settles and the water is clear?<br/>
+> Can you remain unmoving<br/>
+> till the right action arises by itself?<br/>
 >
-> The Master doesn't seek fulfillment.
-> Not seeking, not expecting,
-> she is present, and can welcome all things. 
+> The Master doesn't seek fulfillment.<br/>
+> Not seeking, not expecting,<br/>
+> she is present, and can welcome all things.<br/>
 
-> In the practice of the Tao,
-> every day something is dropped. 
-> Less and less do you need to force things,
-> until finally you arrive at non-action.
-> When nothing is done,
-> nothing is left undone. 
+> In pursuit of knowledge,<br/>
+> every day something is added.<br/>
+> In the practice of the Tao,<br/>
+> every day something is dropped.<br/>
+> Less and less do you need to force things,<br/>
+> until finally you arrive at non-action.<br/>
+> When nothing is done,<br/>
+> nothing is left undone.<br/>
 
-> Act without doing;
-> work without effort.
-> Think of the small as large
-> and the few as many.
-> Confront the difficult
-> while it is still easy;
-> accomplish the great task
-> by a series of small acts.
+> Act without doing;<br/>
+> work without effort.<br/>
+> Think of the small as large<br/>
+> and the few as many.<br/>
+> Confront the difficult<br/>
+> while it is still easy;<br/>
+> accomplish the great task<br/>
+> by a series of small acts.<br/>
 >
-> The Master never reaches for the great;
-> thus she achieves greatness.
-> When she runs into a difficulty,
-> she stops and gives herself to it.
-> She doesn't cling to her own comfort;
-> thus problems are no problem for her. 
+> The Master never reaches for the great;<br/>
+> thus she achieves greatness.<br/>
+> When she runs into a difficulty,<br/>
+> she stops and gives herself to it.<br/>
+> She doesn't cling to her own comfort;<br/>
+> thus problems are no problem for her.<br/>
 > 
-> What is rooted is easy to nourish.
-> What is recent is easy to correct.
-> What is brittle is easy to break.
-> What is small is easy to scatter.
+> What is rooted is easy to nourish.<br/>
+> What is recent is easy to correct.<br/>
+> What is brittle is easy to break.<br/>
+> What is small is easy to scatter.<br/>
 >
-> Prevent trouble before it arises.
-> Put things in order before they exist.
-> The giant pine tree
-> grows from a tiny sprout.
-> The journey of a thousand miles
-> starts from beneath your feet.
+> Prevent trouble before it arises.<br/>
+> Put things in order before they exist.<br/>
+> The giant pine tree<br/>
+> grows from a tiny sprout.<br/>
+> The journey of a thousand miles<br/>
+> starts from beneath your feet.<br/>
 >
-> Rushing into action, you fail.
-> Trying to grasp things, you lose them.
-> Forcing a project to completion,
-> you ruin what was almost ripe.
+> Rushing into action, you fail.<br/>
+> Trying to grasp things, you lose them.<br/>
+> Forcing a project to completion,<br/>
+> you ruin what was almost ripe.<br/>
 >
-> Therefore the Master takes action
-> by letting things take their course.
-> He remains as calm
-> at the end as at the beginning.
+> Therefore the Master takes action<br/>
+> by letting things take their course.<br/>
+> He remains as calm<br/>
+> at the end as at the beginning.<br/>
 
-> When he makes a mistake, he realizes it.
-> Having realized it, he admits it.
-> Having admitted it, he corrects it.
-> He considers those who point out his faults
-> as his most benevolent teachers.
-> He thinks of his enemy
-> as the shadow that he himself casts. 
+> When he makes a mistake, he realizes it.<br/>
+> Having realized it, he admits it.<br/>
+> Having admitted it, he corrects it.<br/>
+> He considers those who point out his faults<br/>
+> as his most benevolent teachers.<br/>
+> He thinks of his enemy<br/>
+> as the shadow that he himself casts.<br/>
 
-> The ancient Masters
-> didn't try to educate the people,
-> but kindly taught them to not-know.
+> The ancient Masters<br/>
+> didn't try to educate the people,<br/>
+> but kindly taught them to not-know.<br/>
 >
-> When they think that they know the answers,
-> people are difficult to guide.
-> When they know that they don't know,
-> people can find their own way. 
+> When they think that they know the answers,<br/>
+> people are difficult to guide.<br/>
+> When they know that they don't know,<br/>
+> people can find their own way.<br/>
 
-> If a country is governed wisely,
-> its inhabitants will be content.
-> They enjoy the labor of their hands
-> and don't waste time inventing
-> labor-saving machines.
-> Since they dearly love their homes,
-> they aren't interested in travel.
-> There may be a few wagons and boats,
-> but these don't go anywhere.
-> There may be an arsenal of weapons,
-> but nobody ever uses them.
-> People enjoy their food,
-> take pleasure in being with their families,
-> spend weekends working in their gardens,
-> delight in the doings of the neighborhood.
-> And even though the next country is so close
-> that people can hear its roosters crowing and its dogs barking,
-> they are content to die of old age
-> without ever having gone to see it.
+> If a country is governed wisely,<br/>
+> its inhabitants will be content.<br/>
+> They enjoy the labor of their hands<br/>
+> and don't waste time inventing<br/>
+> labor-saving machines.<br/>
+> Since they dearly love their homes,<br/>
+> they aren't interested in travel.<br/>
+> There may be a few wagons and boats,<br/>
+> but these don't go anywhere.<br/>
+> There may be an arsenal of weapons,<br/>
+> but nobody ever uses them.<br/>
+> People enjoy their food,<br/>
+> take pleasure in being with their families,<br/>
+> spend weekends working in their gardens,<br/>
+> delight in the doings of the neighborhood.<br/>
+> And even though the next country is so close<br/>
+> that people can hear its roosters crowing and its dogs barking,<br/>
+> they are content to die of old age<br/>
+> without ever having gone to see it.<br/>
+>
+> —_Tao Te Ching_, trans. Stephen Mitchell
