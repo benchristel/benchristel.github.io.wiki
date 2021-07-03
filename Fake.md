@@ -13,7 +13,7 @@ interface KeyValueStore<Val: Serializable> {
 
 In our tests for the business logic code, we can provide a simple in-memory implementation of `KeyValueStore` that stores data in a hashmap. In production, we might use a KeyValueStore backed by a filesystem, or Redis, or MongoDB.
 
-We can run the same suite of [[ContractTest]]s against the real and fake versions of the `KeyValueStore`, which provides assurance that the fake behaves like the real thing. We can thus be confident that when we wire up our business logic code to the real KeyValueStore in production, the whole application will work.
+We can run the same suite of [[ContractTest|ContractTesting]]s against the real and fake versions of the `KeyValueStore`, which provides assurance that the fake behaves like the real thing. We can thus be confident that when we wire up our business logic code to the real KeyValueStore in production, the whole application will work.
 
 ## Naming
 
