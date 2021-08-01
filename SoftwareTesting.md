@@ -46,4 +46,4 @@ Dijkstra observed,
 
 > program testing can be quite effective for showing the presence of bugs, but is hopelessly inadequate for showing their absence!
 
-Jim Coplien has been a vocal detractor of unit testing and test-driven development. I find that many of his critiques are true of TDD and unit testing as I frequently see them practiced, but are not inherent to these techniques. Rather, the problems with testing arise because [[Practitioner]]s are forced to apply certain techniques without prerequisite knowledge or the support of [[Management]] (who often don't hold the [[Values]] that these [[Technique]]s are designed to support).
+Jim Coplien has been a vocal detractor of unit testing and test-driven development. I find that many of his critiques are true of TDD and unit testing as I frequently see them practiced, but are not inherent to these techniques. Rather, the problems with testing arise because [[Practitioner]]s are forced to apply certain techniques without prerequisite knowledge or the support of [[Management]] (who often don't hold the [[Values|PhilosophicalValue]] that these [[Technique]]s are designed to support).
