@@ -9,7 +9,7 @@ A memoir of Pivotal Software, and the culture of feedback and growth in particul
 >
 > —me
 
-## Good
+## What was Pivotal's culture?
 
 - XP
 - do the right thing, do what works, be kind
@@ -25,7 +25,7 @@ A memoir of Pivotal Software, and the culture of feedback and growth in particul
   - daily pair rotation. stories/tasks aren't assigned to people; they're assigned to the team, and the first pair to become idle when that story is at the top of the backlog is the pair who works on it.
   - PM writes user stories; engineers give them relative cost estimates; PM prioritizes them; engineers work on highest priority thing.
 
-These constraints meant that there were certain behaviors that explicitly did not equate to career growth:
+These constraints meant that there were certain behaviors that explicitly **did not** equate to career growth:
 
 - working long hours (prevented by the 9-to-6 schedule and no-laptops policy)
 - taking sole ownership of an important project or area of the code (prevented by pairing and daily pair rotation)
@@ -40,6 +40,10 @@ To be clear, Pivotal was not all fun and games, nor rose-tinted rainbows. It had
 Because, I think, the majority of engineers who went to work for Pivotal, who were willing to put up with the rigid schedule, substandard perks, confidentiality requirements (which meant that even if you built a killer app for a world-famous company, you'd have no bragging rights), and lackluster pay, did so because _they wanted to become better engineers_. What "better" means in this context was obvious to all of them, although it's nearly impossible for me to explain. Yet if you have ever watched a true master of the guitar play, you've glimpsed it: their fingers barely move, yet incredible music comes out. Engineering has the same texture of mastery. The goal is not to be the strongest or the swiftest or even the cleverest, but the simplest. Like the master butcher of Zhuangzi's parable, who cuts the meat where it comes apart naturally and so never blunts his knife, the engineer's goal is to see the structure of the problem as it really is, and then simply lay the pieces side by side. To an observer it seems there is almost no need to cut; no need for a knife. The problem flakes apart under the gentlest effort like perfectly cooked fish.
 
 How can such a thing be measured? How can it be incentivized? How can it be rewarded? How can it even be sought?
+
+Perhaps the answer is that it can't be. But it _is_ possible to create the _preconditions_ for mastery, and to measure them, and to reward the people who help create them.
+
+And when I say that people came to Pivotal to become better engineers, I am not just saying that they came to get better at writing code. The creation of the prerequisites for mastery is also an engineering problem, and to many Pivots it was at least as fascinating a problem as anything computer-related. Pivotal's culture was, in fact, designed and built by master engineers, who understood that the question of how to design software that is good for the business and good for its users is a scientific question, and that the problem of how to organize people to build such a design is an engineering problem—one that depends, crucially, on recognizing that people cannot be made to act like machines.
 
 - no (public) "levels". An engineer is a bag of skills. Everyone can learn from everyone.
 - people asked for _specific types_ of feedback via our internal feedback app. E.g. "how can I improve my written communication skills?" "how can I be a better pair" "how can I get better at writing Java". Of course, this didn't help when the feedback the person really needed was in one of their blind spots. But it was a start.
