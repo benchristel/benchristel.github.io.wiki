@@ -28,6 +28,8 @@ Other ways of categorizing testing practices include:
 - [[FunctionalTesting]]
 - [[IntegrationTesting]]
 - [[PerformanceTesting]]
+- [[LoadTesting]]
+- [[StressTesting]]
 - [[PenetrationTesting]]
 - [[MigrationTesting]]
 - [[RecoveryTesting]]
