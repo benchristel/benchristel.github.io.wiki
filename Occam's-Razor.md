@@ -9,4 +9,5 @@ The [Wikipedia article on Occam's Razor](https://en.wikipedia.org/wiki/Occam%27s
 - The concept of an ad-hoc hypothesis as a way to prevent a theory from being falsified—this is analogous to the strategy of fixing a test failure by adding a conditional. The resulting code (i.e. the hypothesis about how to implement the desired behavior) is likely to still, ultimately, be wrong.
 
 - "The idea here is that a simple theory applies to more cases than a more complex one, and is thus more easily falsifiable."
-- ""If a sign is not necessary then it is meaningless. That is the meaning of Occam's Razor." —Wittgenstein
+- "If a sign is not necessary then it is meaningless. That is the meaning of Occam's Razor." —Wittgenstein
+  - This is an argument for removing dead code.
