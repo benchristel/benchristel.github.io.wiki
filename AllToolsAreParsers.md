@@ -1,0 +1,13 @@
+Alternate title: "All Tools are Partial"
+
+Every tool is a layer between ourselves and the universe that maps a less-structured reality into a more-structured view (where by "more structured", I mean to imply "more knowable and controllable").
+
+That is to say, every tool is a _parser_ according to [[AlexisKing]]'s [definition of the word](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/). It is a function that transforms less-structured input into more-structured output.
+
+A universal flaw/feature of parsers is that they are [[PartialFunction]]s. That is, there are some possible inputs that do not map to any output. This "flaw" is absolutely necessitated by our concept of what "more structured" means.
+
+This is why, in the words of [[JoelSpolsky]], [[AllAbstractionsLeak]]. There are some inputs, some situations in the messy complex world, that our tools just can't make sense of. In those situations, we get errors or undefined behaviors.
+
+It is a further universal fact about parsers that, when a parser encounters a problem, you, the user, have to understand, at least abstractly, what is going on "under the hood". To use a quite literal example of a parser: if you're writing code and get a syntax error, you have to understand not only the syntax of the programming language but perhaps a bit about how the parser for your language works as well. If you get a type error you have to understand a bit about the theory of types and how the typechecker is processing your code. If you get your git repo into a weird state where you're simultaneously rebasing and cherry-picking, you may have to learn a bit about how git works in order to fix it. (or you could just [[BruteForce]] your way out.)
+
+And finally: the general lack of awareness among software developers that all tools are parsers is, quite possibly, what leads to the invention of so many dubiously useful tools. We tend to look at our tools and think "this interface is such a mess and there's so much to learn, but if we just abstracted it all away it could be really easy to use". What we usually don't see, at least in advance of building the new tool, is that it really is _partial_: there will always be some use cases it doesn't handle and some states it can't make sense of. And so we trade, at great expense, the old partial function for a new one, perhaps one that breaks in different cases or has different warts. And then when it doesn't quite work as perfectly as we hoped we scratch our heads in puzzlement, and think "well, maybe next time". There's always a next time.
