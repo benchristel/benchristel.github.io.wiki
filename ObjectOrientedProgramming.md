@@ -1,4 +1,4 @@
-Object-oriented programming (OOP) is a technique pioneered by [[AlanKay]]. An object-oriented system is one where almost all of the code is contained in [[Method]]s.
+Object-oriented programming (OOP) is a technique named and popularized by [[AlanKay]], though it actually predates him by quite a bit. An object-oriented system is one where almost all of the code is contained in [[Method]]s.
 
 This definition of OOP is not the traditional one, but it is precise. The precision is made possible by my peculiar definition of "[[Method]]".
 
