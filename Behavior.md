@@ -28,3 +28,7 @@ For example, consider the behavior of a simple increment/decrement counter. If w
 ```
 
 That is, one possible sequence of messages is `[]`, the empty sequence. If we increment once, we get `1` back. If we decrement once we get `-1`. If we increment twice we get first `1` and then `2`. And so on.
+
+One implication of this view of behavior is that it is not possible to exhaustively specify the behavior of a software system, even one as simple as a counter! The set of possible sequences of messages is infinitely large.
+
+However, it is also apparent that one can choose certain representative examples of the behavior to form the basis of a specification. These can then be directly turned into test cases. Software that passes all the test cases is likely (if its implementation follows [[OccamsRazor]]) to correctly implement the specification.
