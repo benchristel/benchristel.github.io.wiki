@@ -2,7 +2,7 @@ Software Exceptionalism is the attitude that software is not like other fields; 
 
 I believe this view is wrong. Software is much more like construction than we give it credit for. _Architects and builders are just the ones doing it wrong_.
 
-It is a commonplace that software built by waterfall methods tends to be late, shoddily constructed, impossible to change after the fact, and inhospitable to its users.
+It is a commonplace that software built by waterfall methods tends to be late, shoddily constructed, prohibitively expensive to change after the fact, and inhospitable to its users.
 
 What we miss is the ubiquitous fact that _buildings_ constructed by waterfall methods suffer from exactly the same deficiencies. We tend to forget this because these buildings are, almost without exception, the places that make up the landscape of our daily lives.
 
