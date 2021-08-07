@@ -9,6 +9,15 @@ A memoir of Pivotal Software, and the culture of feedback and growth in particul
 >
 > —me
 
+> You are good enough. I see you; and I say to you: you are good enough. Put that burden down.
+>
+> —Sandi Metz
+
+[[PivotalLabs]], and, later, Pivotal Software, had a singularly intriguing culture. I think part of what is so intriguing about it was that its whole was more than the sum of its parts: complex, effective action emerged from the composition of simple values and practices. It was a gem of object-oriented design.
+
+If I had to sum it up in two words, they would be "[[ExtremeProgramming]]". But really, Pivotal went far beyond the version of XP set out in Kent Beck's _Extreme Programming Explained_ (even the second edition!) in many dimensions. We pushed the XP practices beyond the limits of what Kent considered feasible, and formalized many practices (like hiring) that he'd glossed over.
+
+
 ## What was Pivotal's culture?
 
 - XP
@@ -29,7 +38,7 @@ These constraints meant that there were certain behaviors that explicitly **did 
 
 - working long hours (prevented by the 9-to-6 schedule and no-laptops policy)
 - taking sole ownership of an important project or area of the code (prevented by pairing and daily pair rotation)
-- cutting corners to deliver work faster (prevented by the social pressure of pairing and the company's explicit engineering values.) There was absolutely no reason to try to be the "10x engineer" who writes mountains of crappy code and leaves the mess for others to clean up, because a) managers collected feedback from the whole team, so irresponsible behavior was impossible to hide, and b) they weren't directly responsible for your output anyway, so there was no way to suck up to them.
+- cutting corners to deliver work faster (prevented by the social pressure of pairing and the company's explicit engineering values.) There was absolutely no reason to try to be the variety of "10x engineer" who writes mountains of crappy code and leaves the mess for others to clean up, because a) managers collected feedback from the whole team, so irresponsible behavior was impossible to hide, and b) your manager wasn't accountable for your output anyway, so there was no way to suck up to them by trying to appear more productive.
 
 You might ask: with those avenues for promotion (and, indeed, the concept of promotion itself) eliminated, what's left? What does it mean for an engineer to grow in such an environment?
 
@@ -51,7 +60,7 @@ The first thing I encountered after joining Pivotal was _words, words, words_. W
 
 Simply knowing words goes a long way. I've sometimes quipped that you could get the equivalent of a college CS education if someone handed you the right list of words to Google. Of course, it would be up to you to Google them. And Google I did.
 
-One of things I found was the C2Wiki. It amazed me that there was this virtual place where the textual avatars of Ward Cunningham, Kent Beck, Michael Feathers, and Martin Fowler hung out together. I found a post by one of my coworkers, Phil Goodwin, on the wiki, and was awestruck. But also—and the informal and dialectical tone of the wiki helped here too—it also made me wonder if maybe this "making software" business was something I could do. Maybe all of these software "titans" were just ordinary people trying to make sense of it all like the rest of us. Their level of wisdom wasn't unattainable.
+One of things I found was the C2Wiki. It amazed me that there was this virtual place where the textual avatars of Ward Cunningham, Kent Beck, Michael Feathers, and Martin Fowler hung out together with hundreds of other engineers. I found a post by one of my coworkers, Phil Goodwin, on the wiki, and was awestruck. But also—and the informal and dialectical tone of the wiki helped here too—it also made me wonder if maybe this "making software" business was _something I could do_. Maybe all of these software "titans" were just ordinary people trying to make sense of it all like the rest of us. Their level of wisdom wasn't unattainable. I could catch up to them.
 
 - no (public) "levels". An engineer is a bag of skills. Everyone can learn from everyone.
 - people asked for _specific types_ of feedback via our internal feedback app. E.g. "how can I improve my written communication skills?" "how can I be a better pair" "how can I get better at writing Java". Of course, this didn't help when the feedback the person really needed was in one of their blind spots. But it was a start.
@@ -66,8 +75,3 @@ One of things I found was the C2Wiki. It amazed me that there was this virtual p
   Example: One manager got promoted to a director-level position—briefly, before deciding he hated it and going back to his old job.
 
   However, it's worth noting that in general Pivotal tried to spend as little money on managing as possible and "managers" were actually spending about 80% of their time doing the same activities as their reports (e.g. writing code). In light of that, it seems a bit more reasonable to take the view that "manager" was just a label Pivotal stuck to certain people, and if you had that label you got a (big) one-time pay raise with no real further growth opportunities after that. All the dimensions of growth that were available to ICs were also available to managers.
-
-Pivotal Labs, and, later, Pivotal Software, had a singularly intriguing culture. I think part of what is so intriguing about it was that its whole was more than the sum of its parts: complex, effective action emerged from the composition of simple values and practices. It was a gem of object-oriented design.
-
-If I had to sum it up in two words, they would be "[[ExtremeProgramming]]". But really, Pivotal went far beyond the version of XP set out in Kent Beck's _Extreme Programming Explained_ (even the second edition!) in many dimensions. We pushed the XP practices beyond the limits of what Kent considered feasible, and formalized many practices (like hiring) that he'd glossed over.
-
