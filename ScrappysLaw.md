@@ -4,8 +4,6 @@ Scrappy's Law says:
 
 > All software eventually gets used just for its inherent properties and effects, without regard for its intended purpose.
 
-This fact is well known in hacker culture, though I haven't encountered a name for it.
-
 ## Examples from popular culture
 
 - https://xkcd.com/1172/
