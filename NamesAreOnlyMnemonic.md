@@ -1,4 +1,4 @@
-One of my former coworkers loved to tell the story of how ran across this code:
+One of my former coworkers loved to tell the story of how he ran across this code:
 
 ```
 // Always returns true
