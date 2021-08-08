@@ -37,4 +37,3 @@ This fact is well known in hacker culture, though I haven't encountered a name f
   > [...] I was seeing what the shim _meant_. He was seeing what the shim _was_.
   >
   > —_Zen and the Art of Motorcycle Maintenance, pp. 57–59
-  > He didn't
