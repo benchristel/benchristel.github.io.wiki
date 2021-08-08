@@ -86,8 +86,8 @@ than its spreadsheet functionality is.
 
 ### Don't Remove Functionality
 
-Even if you think some old feature is made obsolete by a new
-one, chances are it doesn't actually accommodate all the
+Even if you think some new feature makes an old
+one obsolete, chances are it doesn't actually accommodate all the
 same use cases.
 
 ### Users Will Work Around Restrictions You Impose—So Don't Restrict Them
