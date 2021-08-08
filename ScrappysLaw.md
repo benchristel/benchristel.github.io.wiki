@@ -37,3 +37,78 @@ This fact is well known in hacker culture, though I haven't encountered a name f
   > [...] I was seeing what the shim _meant_. He was seeing what the shim _was_.
   >
   > —_Zen and the Art of Motorcycle Maintenance, pp. 57–59
+
+## Examples from Personal Experience
+
+### Github Stars
+
+[I use Github stars](https://github.com/benchristel?tab=stars) not to indicate that I think a repo is _good_, but as a way of bookmarking repos that I might want to use someday. I have not used the vast majority of the repos I have starred. (And I never star things I use all the time—if something's part of my daily vocabulary, like React for instance, why would I need to keep a link to it?)
+
+In this case, the _effect_ of starring something (that is, that it saves a link to the starred repo on my profile) is the most important thing, and the _intent_ of stars (to provide social proof of which repos are most useful) is irrelevant. What stars on Github _actually_ indicate, therefore, is not quality, but hype.
+
+### Using Git branches to simulate removable media
+
+I have a [repo called `A`](https://github.com/benchristel/a) in which I use Git branches to simulate the experience of removable media. Each branch is like a floppy disk. The branches share essentially no history and their content is entirely unrelated. This is obviously not the way Linus Torvalds intended Git to be used. But Git is a nearly perfect tool for doing this.
+
+### Github and Phabricator code reviews
+
+Here are some things that my coworkers and I frequently write in code review comments:
+
+> Requesting changes to get this out of my review queue.
+
+> Requesting changes to reduce the risk that someone merges
+> this too soon.
+
+When is a change request not a change request? When it's
+made in the context of a rigid, automated system that can't
+account for the nuances of human communication!
+
+### Using Google Docs comments as sidenotes
+
+Comments in Google Docs are intended to be for discussion. But since Google Docs lacks built-in facilities for sidenotes, comments are a convenient and reader-friendly way of adding sidenote-like text.
+
+### Excel
+
+https://www.joelonsoftware.com/2012/01/06/how-trello-is-different/
+
+> Over the next two weeks we visited dozens of Excel
+> customers, and did not see anyone using Excel to actually
+> perform what you would call “calculations.” Almost all of
+> them were using Excel because it was a convenient way to
+> create a table.
+>
+> —Joel Spolsky
+
+People use Excel to make grids and tables. The grid-ness of Excel is arguably valuable to more people
+than its spreadsheet functionality is.
+
+## Consequences of Scrappy's Law
+
+### Don't Remove Functionality
+
+Even if you think some old feature is made obsolete by a new
+one, chances are it doesn't actually accommodate all the
+same use cases.
+
+### Users Will Work Around Restrictions You Impose—So Don't Restrict Them
+
+Users know their needs better than you do.
+
+Restrictions may have a legitimate purpose (Twitter's
+140-character limit was intended for SMS compatibility) and
+in this case workarounds (like tweet threads) may be an
+acceptable tradeoff, and perhaps future features can turn
+those "workarounds" into first-class citizens (c.f.
+[[WorseIsBetter]]).
+
+Also, more restrictions usually means more complicated code.
+Why spend more money to build and test something that just
+annoys users? Christin Gorman has a good talk on this, which
+I unfortunately can't find on YouTube at the moment.
+
+### Misuse is an Opportunity
+
+So people aren't using your app the way you thought they
+would. So what? They find it useful! Pivot away from your
+original vision and build the features your users want, not
+the features you first thought they'd need.
