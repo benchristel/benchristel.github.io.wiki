@@ -115,7 +115,7 @@ the features you first thought they'd need.
 
 A related idea to Scrappy's Law is that [[NamesAreOnlyMnemonic]]. The "true name" of a thing is just what it _does_: no less, and no more. The names and concepts and images that we try to apply to things are sometimes convenient labels, but they have no real force, and they quickly decay in our minds into meaningless gobbledygook (via [[SemanticSatiation]]).
 
-This is one major difference between the expert programmers working on a system and the beginners: the experts know the true name of every piece of code, and the only purpose of the literal identifier names is to point to the true name. Because experts know the true names of things, they sometimes use them in ways that contradict their literal names, to the dismay of the beginners.
+This is one major difference between the veteran maintainers of a system and the newcomers: the experts know the true name of every piece of code, and the only purpose of the literal identifier names is to point to the true name. Because experts know the true names of things, they sometimes use them in ways that contradict their literal names, to the dismay of the beginners.
 
 The best cure I can recommend for this impedance mismatch between experts and beginners is to simply name things what they are. This is almost easier done than said. It can be as simple as renaming
 
@@ -134,3 +134,5 @@ function concat(strs: Array<string>): string {
 ```
 
 or perhaps introducing a real `Url` class with a `toString` method, if you truly feel that's necessary.
+
+(note that when I say "experts" and "beginners" here, I'm describing people's level of familiarity _with one particular codebase_, not their general level of programming knowledge. Expert _programmers_ know well enough to call things what they are and can prevent this problem from arising ;)
