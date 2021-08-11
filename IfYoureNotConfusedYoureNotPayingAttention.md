@@ -8,7 +8,7 @@ The first thing that struck me when I read this was that the author, Marijn Have
 
 For one thing, it's now slightly more confusing to say that we "raise" an exception. We raise it and it goes down? Yes, you can think of this like "raising a flag" or "raising an objection", and indeed that's probably the sense in which "raise an exception" is meant. but now we have two metaphors.
 
-The second, more serious problem is that the call stack and the dependency hierarchy (assuming we're writing procedural code) now go in opposite directions. If A calls B and we navigate from A to B when looking at our source code, we're going _down_ the dependency hierarchy. But when the program runs, suddenly this is reversed—to go from A to B we go _up_ the stack. And 
+The second, more serious problem is that the call stack and the dependency hierarchy (assuming we're writing procedural code) now go in opposite directions. If A calls B and we navigate from A to B when looking at our source code, we're going _down_ the dependency hierarchy. But when the program runs, suddenly this is reversed—to go from A to B we go _up_ the stack. 
 
 This kind of thing probably doesn't pose a problem for experts. But I imagine it's incredibly frustrating for novices, who expect that "up" and "down" refer to different things, and naturally assume that if the expert starts saying _down_ when the novice expected to hear _up_, then it's they, the novice, who are missing something. To make matters worse, different experts use different conventions. JavaScript prints exception stacktraces with the most recent call first—at the top. But Ruby and Python do the opposite.
 
