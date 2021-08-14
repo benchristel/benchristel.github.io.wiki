@@ -23,3 +23,9 @@ The simple economic argument against brute force interventions is that they tend
 > I have kicked myself mentally a hundred times for that stupidity and I don't think I'll ever really, finally get over it. Evidently what I saw sloshing around was gas in the reserve tank which I had never turned on. I didn't check it carefully because I assumed the rain had caused the engine failure.
 >
 > —_Zen and the Art of Motorcycle Maintenance_, pp. 29–30
+
+## Scientific Applications
+
+There are cases where brute force is a useful approach. Whenever you need to ensure that an experiment or a process is reproducible, it makes sense to start from a known state.
+
+You still want to do this strategically, though. I.e. you don't want to restart your computer or even start a new OS process for each unit test you run, since the state of those things is unlikely to affect your tests. But you probably do want to create new objects from scratch for each unit test, since object state _is_ likely to affect test results and objects are cheap to create.
