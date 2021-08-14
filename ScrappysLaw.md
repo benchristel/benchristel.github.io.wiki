@@ -136,3 +136,12 @@ function concat(strs: Array<string>): string {
 or perhaps introducing a real `Url` class with a `toString` method, if you truly feel that's necessary.
 
 (note that when I say "experts" and "beginners" here, I'm describing people's level of familiarity _with one particular codebase_, not their general level of programming knowledge. Expert _programmers_ know well enough to call things what they are and can prevent this problem from arising ;)
+
+### Don't Add Unnecessary Design Elements
+
+So far I've been talking about Scrappy's Law as though it only starts working once a system has been designed, built, and deployed. But it is useful to keep the law in mind when designing a system, too, to avoid adding extraneous features.
+
+Suppose you have a list of things that you think users will want to do with your app/library/language. Scrappy's Law suggests finding the _minimum_ set of features or elements that will accommodate all of those use cases, and (ideally) no other use cases. The rationale for this is that if Feature A and Feature B can both be used to fill a particular user need, then both _will_ be used. If Feature B supports _only_ that user need, and no others, then it is extraneous, and can be removed.
+
+The suggestion to support no use cases beyond what you've intended to support curbs the tendency for every system to turn into a general-purpose programming language.
+
