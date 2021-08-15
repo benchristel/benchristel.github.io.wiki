@@ -1,6 +1,6 @@
 This page summarizes the following video by Joe Moore, titled "I've Pair Programmed for 30,000 Hours: Ask Me Anything!"
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/RCDfBioUgts" title="YouTube video player" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://www.youtube.com/watch?v=RCDfBioUgts
 
 - **2:55: what is pair programming?**
   - a software development discipline/technique by which two programmers work on the same problem at the same time using the same computer. Remote pairing is doing the same thing via remote collaboration tools like screen sharing and video chat.
@@ -74,8 +74,17 @@ This page summarizes the following video by Joe Moore, titled "I've Pair Program
   - Yes! The onsite interview is basically "join this team for a day and pair program with them".
   - It's not just so we can get a sense of the candidate. They're also interviewing us. They may discover during the interview that pair programming really isn't for them.
   - Forcing people to pair is no good.
-- **49:20: how are programmers evaluated if they pair all the time?**
+- **49:20: how is performance assessed if programmers pair all the time?**
   - We are assessed by our pairs.
   - Managers are always seeking timely, actionable, specific, kind (TASK) feedback for their reports, from people they have paired with.
   - If the manager is concerned about a specific area of someone's performance, they'll ask for feedback about that area specifically.
-
+- **52:46: how do you ramp new people up on the codebase and the specific techniques the team is using?**
+  - you might want to stick pairs for a while—basically give the person an onboarding buddy who can keep track of what they know and what they still need to learn.
+  - the best way to ramp someone up on this kind of codebase is actually through pairing! If you just sent someone off on their own to learn all this stuff, they'd be in trouble.
+  - maybe have a workshop/meeting/training to discuss the core practices/patterns in use.
+- **58:35: how do you motivate teams to pair when they currently don't?**
+  - sometimes it's just a matter of giving them explicit permission to pair.
+- **1:04:00: what do you think about pluses and deltas?**
+  - pluses and deltas are a feedback practice that some pairs do. At the end of the day they'll reserve a few minutes to chat about what went well (pluses) and what they'd want to do differently next time (deltas).
+  - it depends on the culture of openness and whether people are willing to get the feedback.
+  - it can help to establish it as "this is a thing we're going to try on this team" to make it less awkward.
