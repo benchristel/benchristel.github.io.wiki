@@ -31,13 +31,19 @@ Your real values are not something you hang up by the door when you leave the of
 Here are my values:
 
 - Belonging
+  - community, kinship, and connectedness to others
 - Enthusiasm
+  - joy and awe
 - Autonomy
+  - diversity and local adaptation
 - Mastery
+  - getting better all the time
 - Involved caring
+  - doing small things with great love
 - Non-harm
+  - the thingier a thing is, the more right it has to keep on being thingy.
 
-See how those, aren't, like, strictly work-related? That's how you know they're actual values, and not corporate buzzwords.
+See how those, aren't, like, strictly work-related? That's how you know they're actual values, and not corporate buzzwords. The fact that this spells "BEAM IN" is pure coincidence.
 
 ## Geometry
 
