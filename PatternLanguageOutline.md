@@ -49,12 +49,12 @@ While GitLab's values were maybe too corporate, these values seem not corporate 
 
 Bad software is the opposite. It:
 
-- divides people,
-- makes them suffer,
-- takes away their control and paves over local adaptations with its Master Plan,
-- denies users any insight into how the system works and treats them like mindless grunts,
-- alienates people from their work, and
-- destroys things
+- divides people, killing Belonging;
+- makes them suffer, killing Enthusiasm;
+- takes away their control and paves over local adaptations with its Master Plan, killing Autonomy;
+- denies users any insight into how the system works and treats them like mindless grunts, killing Mastery;
+- alienates people from their work, killing Involved Caring; and
+- destroys things (often, past versions of itself)
 
 We've all suffered at the hands of bad software. It should now be clear that good software—_that good itself_—is the opposite.
 
