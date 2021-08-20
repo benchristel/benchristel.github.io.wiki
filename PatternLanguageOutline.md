@@ -58,6 +58,28 @@ Bad software is the opposite. It:
 
 We've all suffered at the hands of bad software. It should now be clear that good software—_that good itself_—is the opposite.
 
+## Practices
+
+## Patterns
+
+- functions and values
+- expressive data
+  - requires an algebraic type system
+  - _Domain Modeling Made Functional_ (Scott Wlaschin)
+  - "Make Impossible States Impossible" and "Write More Datastructures" (Richard Feldman talks)
+  - "Show me your flowcharts and conceal your tables, and I shall continue to be mystified. Show me your tables, and I usually won't need your flowcharts; they'll be obvious" —Fred Brooks
+- mechanisms
+  - == stateful objects that have no shared-state dependencies.
+  - mechanisms just update their state in response to messages.
+  - they receive and return values.
+  - Find Parnas quote equating behavior to movement patterns of toggle switches.
+- procedures
+  - don't test 'em (or use coroutines)
+- manual dependency injection
+- ubiquitous interfaces enable true dependency inversion
+- toys for tests
+  - make your fakes real
+
 ## Geometry
 
 (inspired by [[ChristopherAlexander]]'s [[15FundamentalProperties]] of form)
