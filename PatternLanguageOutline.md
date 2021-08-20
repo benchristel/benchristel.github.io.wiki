@@ -45,14 +45,52 @@ Here are my values:
 
 See how those, aren't, like, strictly work-related? That's how you know they're actual values, and not corporate buzzwords. The fact that this spells "BEAM IN" is pure coincidence.
 
+While GitLab's values were maybe too corporate, these values seem not corporate enough. They have no obvious relationship to software. However, when you consider that software is made for people and is a culture-bearing artifact, the relevance of these values starts to become apparent. Good software, in my view, promotes belonging, enthusiasm, autonomy, mastery, involved caring, and non-harm.
+
+Bad software is the opposite. It:
+
+- divides people,
+- makes them suffer,
+- takes away their control and paves over local adaptations with its Master Plan,
+- denies users any insight into how the system works and treats them like mindless grunts,
+- alienates people from their work, and
+- destroys things
+
+We've all suffered at the hands of bad software. It should now be clear that good software—_that good itself_—is the opposite.
+
 ## Geometry
 
+(inspired by [[ChristopherAlexander]]'s [[15FundamentalProperties]] of form)
+
 - Shallow Hierarchies
+  - keep control flow structures, dependency trees, and inheritance hierarchies shallow.
+  - small is better than big, but sometimes big is what's needed. Then wide is better than deep.
 - Levels of Scale
+  - ["The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information"](https://www.musanim.com/miller1956/)
+  - if you can split the information you need to comprehend in detail into ~5 chunks, it's easily comprehensible. 7-9 is pushing it. More than 9 starts to be incomprehensible.
+  - adjacent levels of scale in a program should have grain size ratios between 2:1 and 5:1
+  - 5 words per line, 5 lines per method, 5 methods per class, 5 classes per module
+  - these are just rough guidelines; don't take them too literally
+  - chunks _don't_ have to be given names. Extracting chunks into functions would sometimes violate the shallow hierarchy principle.
 - Local Symmetry / Alternating Repetition
+  - make similar things look similar, so important differences stand out.
+  - boil away all duplication with the [[FlockingRules]].
 - Echoes
+  - similar patterns apply at different levels of scale or in different places
+  - see: XP's principle of self-similarity
 - Intensive Centers
+  - "this above all: to thine own self be true"
+  - units of code should be "inward looking"—internally coherent. You shouldn't have to know about its callers to be able to tell that it's correct.
+  - names that describe how something is used are a smell
 - Boundaries
+  - data munging, adapters, and anti-corruption layers make up a huge percentage of real systems.
+  - done right, these concerns are completely separated from business logic, which remains clean and contains all the essential complexity.
+  - find Alan Kay quote about cells putting huge amounts of energy into sanitizing their input
 - Roughness
+  - don't spend time on things that don't matter
 - Simplicity
+  - build up complexity from a "language" of small, simple parts
 - Not-separateness
+  - implement and depend on ubiquitous interfaces
+  - do not require your callers to conform to your unique way of doing things
+  - (but do whatever you like _within_ your own walls)
