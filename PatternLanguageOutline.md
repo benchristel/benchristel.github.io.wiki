@@ -41,7 +41,7 @@ Here are my values:
 - Involved caring
   - doing small things with great love
 - Non-harm
-  - the thingier a thing is, the more right it has to keep on being thingy.
+  - Everything has rights. the thingier a thing is, the more right it has to keep on being thingy.
 
 See how those, aren't, like, strictly work-related? That's how you know they're actual values, and not corporate buzzwords. The fact that this spells "BEAM IN" is pure coincidence.
 
