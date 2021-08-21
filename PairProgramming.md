@@ -10,7 +10,17 @@ In one study of pair programming among undergraduates, pairing decreased bug rat
 
 One criticism that is often leveled at pair programming by people who have not read the literature is that it's obviously going to cost twice as much. This isn't true; though pairing does cost more in person-hours than soloing, the cost increase is not 100%; it's closer to 15% or 20%. Note that this means work gets done in about **40% less time** when two programmers pair on it.
 
-However, the measurement of cost in these studies is somewhat simplistic because it doesn't take into account all the other costs (meetings, task-switching, interruptions, code review, documentation-writing, redoing work that was rejected by QA) that are reduced by pairing on real-world projects, but were not present in the experimental setups. These cost savings are difficult to measure. But even if they were zero, I'd personally gladly pay 20% more for a 50% reduction in bugs.
+However, the measurement of cost in these studies is somewhat simplistic because it doesn't take into account all the other costs that are reduced by pairing on real-world projects, but were not present in the experimental setups. These costs include:
+
+- meetings
+- task-switching
+- interruptions
+- code review
+- documentation-writing
+- redoing work that was rejected by QA or code reviewers
+- reading poorly-designed code
+
+The effect of pairing on these costs is difficult to measure. But even if it was zero, I'd personally gladly pay 20% more for a 50% reduction in bugs. This other stuff is just gravy!
 
 ## Why _not_ pair?
 
