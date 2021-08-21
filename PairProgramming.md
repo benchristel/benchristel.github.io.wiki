@@ -8,7 +8,7 @@ In controlled studies, pairing has been shown to dramatically increase software 
 
 In one study of pair programming among undergraduates, pairing decreased bug rates (measured by the number of test cases failed) by around 50%. A study of professional programmers found that pairing increased the readability of the code produced (as judged by a panel of reviewers) in addition to producing fewer bugs and more feature-complete programs.
 
-Studies disagree somewhat on how much pair programming costs in terms of person-hours spent programming, but the cost seems to be about 20% higher than soloing. This means that work gets done about 40% faster when two programmers pair on it.
+One criticism that is often leveled at pair programming by people who have not read the literature is that it's obviously going to cost twice as much. This isn't true; though pairing does cost more in person-hours than soloing, the cost increase is not 100%; it's closer to 15% or 20%. Note that this means work gets done in about **40% less time** when two programmers pair on it.
 
 However, this measurement of cost is somewhat naive because it doesn't take into account all the other costs (meetings, task-switching, interruptions, code review, documentation-writing, redoing work that was rejected by QA) that are reduced by pairing, but were not present in these studies.
 
