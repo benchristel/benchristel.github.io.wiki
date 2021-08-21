@@ -24,7 +24,7 @@ Pairing across timezones is tricky. You can only pair when both people are onlin
 
 ## Prerequisites for pair programming
 
-Managers should read this section. These are not hard prereqs, but they make things a lot easier. By ensuring that these patterns are present on your team _before_ people start pairing regularly, you will set them up for success.
+Managers should read this section. These are not hard prereqs, but they make pairing a lot easier. By ensuring that these patterns are present on your team _before_ people start pairing regularly, you will set them up for success.
 
 ### Focus on Work Items at Meetings
 
