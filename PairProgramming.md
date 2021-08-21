@@ -59,7 +59,7 @@ Some employees will balk at these new ways of measuring performance, because the
 
 - You could appeal to their ego by pointing out that the rest of the team could better appreciate how great their code is if they paired on it. The other team members could probably learn a lot from them (don't overdo this though, as it can create unhealthy pairing dynamics).
 - You could remind them that their _general_ programming and design skills have a lot more long-term value than their knowledge silo. No program lives forever (well, okay, `cat` will probably live forever, but their program probably isn't cat).
-- You could point out that learning or doing things beyond the walls of their knowledge silo doesn't actually diminish their knowledge of the silo. It just means they can have a bigger impact on the whole product/company. Point out that they're underutilized currently and you completely trust that they will be effective in a higher-impact role.
+- You could point out that learning or doing things beyond the walls of their knowledge silo doesn't actually diminish their knowledge of the silo. It just means they can have a bigger impact on the whole product/company. Point out that their skills are underutilized currently and you completely trust that they will be effective in a higher-impact role.
 - You could paint a picture of how great things will be when we're all pairing. A new problem to solve every day! The opportunity to mentor and learn from other engineers! The satisfaction of shipping code that you _know_ is correct!
 - Explain how evaluations will work and tell them you're sure their performance will look just as good as it did with the old way of doing evaluations (but only say this if you really think it's true)
 
