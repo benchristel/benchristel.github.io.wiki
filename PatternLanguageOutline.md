@@ -79,6 +79,12 @@ We've all suffered at the hands of bad software. It should now be clear that goo
 - ubiquitous interfaces enable true dependency inversion
 - toys for tests
   - make your fakes real
+- functions live with the most peripheral value they deal with
+  - if you're querying data from a GraphQL API, you probably have "GraphQL types" and "domain types".
+  - all dependency arrows should point inward, toward your domain model. You don't want your domain
+    model to refer to stuff at the boundary. So if you have a function
+    that converts a GraphQL type to a domain type or vice versa, it should live with the GraphQL stuff.
+- all comments are technical debt
 
 ## Geometry
 
