@@ -1,0 +1,51 @@
+## What is Pair Programming?
+
+Pair programming (or simply "pairing") is a software development practice where two people sit at the same computer and solve a programming problem together. Pairing can happen virtually as well, using screen-sharing and video-conferencing tools.
+
+## Why Pair?
+
+In controlled studies, pairing has been shown to dramatically increase software quality and decrease cycle time (the time between when a feature starts being worked on and when it is released) for a modest (~20%) increase in cost (measured in programmer-hours spent working on the code).
+
+In one study of pair programming among undergraduates, pairing decreased bug rates (measured by the number of test cases failed) by around 50%. A study of professional system programmers found that pairing increased the readability of the code produced (as judged by a panel of reviewers) in addition to producing fewer bugs and more feature-complete programs.
+
+Studies disagree somewhat on how much pair programming costs in terms of person-hours spent programming, but the cost seems to be about 20% higher than soloing. This means that work gets done about 40% faster when two programmers pair on it.
+
+However, this measurement of cost is somewhat naive because it doesn't take into account all the other costs (meetings, task-switching, interruptions, code review, documentation-writing, redoing work that was rejected by QA) that are reduced by pairing, but were not present in these studies.
+
+## Why _not_ pair?
+
+Studies show that the value of pairing falls off sharply if both people are familiar with the problem at hand and have solved essentially the same problem before. Pairing is not a good technique to apply to repetitive busywork. (It _is_ a good technique to use when figuring out how to automate away the busywork, though!)
+
+Anecdotally, I have found that pairing doesn't work well for reading-heavy tasks like perusing documentation, since people have different reading speeds and there is no way to really collaborate on reading. It also doesn't work well for extremely open-ended problems that are best approached by doing a few experiments (e.g. to see what design will work best) before diving into implementation. In those cases, it makes sense for the pair to split up and each person to experiment on their own. Then the pair can reconvene and share the results of the experiments.
+
+Pairing is both exhilarating and socially exhausting. Kent Beck, who popularized the practice of pair programming in his book _Extreme Programming Explained_, says he can only pair effectively for five or six hours a day. I suggest bookending one's day with solo tasks like reading emails and doing research, and pairing for several hours in the middle.
+
+Pairing across timezones is tricky. You can only pair when both people are online. If the overlapping time window is small, both people will find themselves soloing for part of the day. In the next section I talk about some ways to mitigate the downsides of pairing across timezones.
+
+## Prerequisites for pair programming
+
+Managers should read this section. These are not hard prereqs, but they make things a lot easier. By ensuring that these patterns are present on your team _before_ people start pairing regularly, you will set them up for success.
+
+Process steps like planning and standup meetings should be organized around _the work to be done_ (i.e. the "stories" or "issues" or "tasks") rather than the people doing the work. That means, for example, that at standup the team should go over the work items that are in flight and talk about how to make progress on each one. Part of this discussion is deciding who should work on each item, and whether it should be a soloist or a pair.
+
+It is simply a mathematical reality that pairing means the team will be working on fewer things at once. This is a good thing. Work in flight has a cost. In the language of lean manufacturing, work in flight is _inventory_: it's stuff you've paid for but can't sell yet. More work in flight means more for the team to mentally juggle, and more risk of merge conflicts, interdependencies, and other sequencing issues. By having fewer things in flight, and getting each one done faster via pairing, you gain efficiency.
+
+The default on many teams is that if a bug or issue comes up, the person who is most familiar with the relevant part of the code will work on it. This has some short-term advantages: the fix is likely to be made quickly and with high quality. However, doing this repeatedly builds _knowledge silos_, where all the knowledge about a particular part of the code resides in one person's head, and the responsibility for that code rests solely on them. If that person goes on vacation or leaves the company, work on that code stops. 
+
+Traditional measurements of employee performance disincentive pairing by focusing on the person's individual accomplishments, rather than their contributions toward the team's accomplishments. These performance metrics actually incentivize people to build knowledge silos, since the more unique knowledge a person has the more things they can do that no one else can, and the more the company will pay to keep them on board.
+
+Performance evaluations should focus on the individual's skills, judgement, and ability to contribute toward the team's goals. The concept of individual "productivity"—how much work you get done—is meaningless in a pairing context. Productivity can only be measured at the team level. Feedback on a person's skills, judgement, and ability can be collected from their peers, who have both an intimate knowledge of these qualities from pairing and an incentive to help them improve.
+
+On a team that pairs regularly:
+- there is nowhere for laziness or incompetence to hide. There is intense social pressure to stay on task.
+- as a result, no one slacks off (and if someone has built their career around slacking off, they often voluntarily exit the team).
+- and as a result, it is obvious that any issues with the team's productivity are due to a lack of tools, skills, knowledge, or other resources, rather than some moral failing on the part of individual members.
+
+This does wonders for team members' morale and growth mindset. The software industry is rife with imposter syndrome; we always think the next person is just inherently smarter or more driven than we are. Pairing shatters this illusion. If you're soloing and run into a problem, it's easy to think "I'm stupid and bad at my job". But if you're pairing and run into the same problem, it's a lot easier to see the problem as the result of external factors that you can change, rather than something intrinsically wrong with yourself.
+
+In short, you don't need to measure individual "productivity" anymore, because pairing forces this to a maximum (within the limits set by one's skills, knowledge, and judgement). The task for the manager then becomes to improve team members' skills, knowledge, and judgement. This will happen gradually through pairing anyway, but sometimes more focused interventions are possible and desirable. The best feedback I ever got was from a manager who recommended that I read Sandi Metz's _Practical Object-Oriented Design in Ruby_ to become more effective in our object-oriented codebase.
+
+Some employees will balk at these new ways of measuring performance, because they've put a lot of effort into building their knowledge silo and it's how they measure their self-worth.
+
+## Default settings for pair programming
+
