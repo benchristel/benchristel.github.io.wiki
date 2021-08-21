@@ -32,7 +32,7 @@ Process steps like planning and standup meetings should be organized around _the
 
 ### Minimize Work in Flight
 
-It is simply a mathematical reality that pairing means the team will be working on fewer things at once. This is a good thing. Work in flight is a liability. In the language of lean manufacturing, work in flight is _inventory_: it's stuff you've paid for but can't sell yet. More work in flight means more for the team to mentally juggle, and more risk of merge conflicts, interdependencies, and other sequencing issues. By having fewer things in flight, and getting each one done faster via pairing, you reduce risk and gain efficiency.
+It is simply a mathematical reality that pairing means the team will be working on half as many things at once. This is a good thing. Work in flight is a liability. In the language of lean manufacturing, work in flight is _inventory_: it's stuff you've paid for but can't sell yet. More work in flight means more for the team to mentally juggle, and more risk of merge conflicts, interdependencies, and other sequencing issues. By having fewer things in flight, and getting each one done faster via pairing, you reduce risk and gain efficiency.
 
 ### Demolish Knowledge Silos
 
