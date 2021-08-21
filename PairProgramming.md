@@ -22,6 +22,17 @@ However, the measurement of cost in these studies is somewhat simplistic because
 
 The effect of pairing on these costs is difficult to measure. But even if it was zero, I'd personally gladly pay 20% more for a 50% reduction in bugs. This other stuff is just gravy!
 
+### Pairing Minimizes Work in Flight
+
+It is simply a mathematical reality that pairing means the team will be working on half as many things at once. This is a good thing. Work in flight is a liability. In the language of lean manufacturing, work in flight is _inventory_: it's stuff you've paid for but can't sell yet. More work in flight means more for the team to mentally juggle, and more risk of merge conflicts, interdependencies, and other sequencing issues. By having fewer things in flight, and getting each one done faster via pairing, you reduce risk and gain efficiency.
+
+### Pairing Reduces Knowledge Silos
+
+The default on many teams is that if a bug or issue comes up, the person who is most familiar with the relevant part of the code will work on it. This has some short-term advantages: the fix is likely to be made quickly and with high quality. However, doing this repeatedly builds _knowledge silos_, where all the knowledge about a particular part of the code resides in one person's head, and the responsibility for that code rests solely on them. If that person goes on vacation or leaves the company, work on that code stops. Knowledge silos thus jeopardize a team's ability to deliver value sustainably.
+
+Pairing dismantles knowledge silos. If a particular area of the code needs to change, have the person who knows the most about it pair with someone who knows less. Be sure to tell them that knowledge-sharing is an explicit goal of this process (otherwise, they will fall into the "performance pairing" anti-pattern where the more knowledgeable person is always typing, and moving too fast for the other to keep up).
+
+
 ## Why _not_ pair?
 
 Studies show that the value of pairing falls off sharply if both people are familiar with the problem at hand and have solved essentially the same problem before. Pairing is not a good technique to apply to repetitive busywork. (It _is_ a good technique to use when figuring out how to automate away the busywork, though!)
@@ -36,19 +47,23 @@ Pairing across timezones is tricky. You can only pair when both people are onlin
 
 Managers should read this section. These are not hard prereqs, but they make pairing a lot easier. By ensuring that these patterns are present on your team _before_ people start pairing regularly, you will set them up for success.
 
+<!--
+
 ### Focus on Work Items at Meetings
 
 Process steps like planning and standup meetings should be organized around _the work to be done_ (i.e. the "stories" or "issues" or "tasks") rather than the people doing the work. That means, for example, that at standup the team should go over the work items that are in flight and talk about how to make progress on each one. Part of this discussion is deciding who should work on each item, and whether it should be a soloist or a pair.
 
-### Minimize Work in Flight
+### Schedule Standups in the Middle of Pairing Hours
 
-It is simply a mathematical reality that pairing means the team will be working on half as many things at once. This is a good thing. Work in flight is a liability. In the language of lean manufacturing, work in flight is _inventory_: it's stuff you've paid for but can't sell yet. More work in flight means more for the team to mentally juggle, and more risk of merge conflicts, interdependencies, and other sequencing issues. By having fewer things in flight, and getting each one done faster via pairing, you reduce risk and gain efficiency.
+This section applies only to teams that are distributed across timezones. In teams where everyone is collocated, it's usual for standup to be the first thing every day. During the standup meeting, people decide who will work on what, which usually entails switching pairing partners.
 
-### Demolish Knowledge Silos
+This doesn't work when people are distributed across timezones, because there is no "first thing every day". Everyone comes online at different times.
 
-The default on many teams is that if a bug or issue comes up, the person who is most familiar with the relevant part of the code will work on it. This has some short-term advantages: the fix is likely to be made quickly and with high quality. However, doing this repeatedly builds _knowledge silos_, where all the knowledge about a particular part of the code resides in one person's head, and the responsibility for that code rests solely on them. If that person goes on vacation or leaves the company, work on that code stops. Knowledge silos thus jeopardize a team's ability to deliver value sustainably.
+If I'm on the east coast of the US and my teammates are on the west coast, I start work 3 hours before they do—that is, 3 hours before standup. If I'm working on code for those three hours, it doesn't make sense for me to switch to another track of work at standup, because then there would be no one to bring the next person or pair up to speed on those 3 hours of work that I did. So I'm effectively forced to stick on that track of work until it's done. That might not be what's best for the team.
 
-Pairing dismantles knowledge silos. If a particular area of the code needs to change, have the person who knows the most about it pair with someone who knows less. Be sure to tell them that knowledge-sharing is an explicit goal of this process (otherwise, they will fall into the "performance pairing" anti-pattern where the more knowledgeable person is always typing, and moving too fast for the other to keep up).
+To enable freer [[PairRotation]] when people are in different timezones, schedule standup roughly in the middle of your shared pairing hours. That gives people time both before and after standup to share context on the work, so that when someone is left soloing at the beginning or end of their day, they are able to make progress. Of course, be mindful of when people want to take their lunch breaks too, and don't schedule standup during someone's lunch.
+
+-->
 
 ### Evaluate Employees via Peer Feedback
 
@@ -68,6 +83,8 @@ As a result of all this, managers of teams that pair don't need to measure indiv
 How, though, do managers figure out what a team member needs to improve? The technique that I've seen work is that they just ask. Feedback on a person's skills, judgement, and ability can be collected from their peers, who have both an intimate knowledge of these qualities from pairing and an incentive to help them improve. Employees who see their manager as a trusted source of information on engineering practices and tools may also ask for help directly if they're struggling with a certain thing.
 
 It can be tricky to collect honest feedback from a person's peers. Especially in a team that pairs, there is a tight social bond between people that makes them unwilling to say anything that might jeopardize a teammate's career. Remind them that, as a former manager of mine liked to say, it's not the feedback you get that matters, but what you do with it. If you get better at something in response to constructive feedback, that deserves recognition (like a raise). By giving someone constructive feedback, you're actually giving them an opportunity: if they become better at this thing, they get more money! It may also help to point out that _everyone_ has room for improvement and that giving constructive feedback does not mean that someone is doing a bad job in some objective sense. We're all climbing the slope of engineering expertise together, and no matter where we are we can climb higher: the mountain has no top, and no bottom either.
+
+### Reassure the Skeptics
 
 Some employees will balk at these new ways of measuring performance, because they've put a lot of effort into building a knowledge silo and it's how they measure their self-worth. They may also have the sense that "their" part of the code defines how they fit into the company: that _their job_ is to maintain this one part of the code, and without that one-to-one coupling it's not clear what their job even is anymore. They may not like the idea of other people coming into their part of the codebase and changing things. Their dislike of pairing may be tied to a deep-seated distrust of Agile and OOP and TDD and other such things, which is probably justified (senior engineers have likely worked in more than one company that tried to adopt these ideas and failed spectacularly). The first thing to realize here is that this is an emotionally fraught situation and purely rational arguments are not likely to convince the person that pairing is okay. A few different lines of discussion may help:
 
