@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=RCDfBioUgts
   - building empathy
   - well-factored code / more maintainable code
   - fewer bugs / more accurate implementation of business requirements
-  - lower lottery-count / [[BusFactor]]
+  - lower lottery-count / [[BusNumber]]
   - fast onboarding
   - less rework / done might really mean done
   - more focus / fewer distractions
