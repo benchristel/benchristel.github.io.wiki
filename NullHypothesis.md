@@ -1,4 +1,8 @@
-In [[SoftwareTesting]] (and science more generally), the null hypothesis is the one that purports no difference between two conditions. The point of experimentation or testing is to try to disprove the null hypothesis by finding a counterexample. If we do disprove the null hypothesis, we then assume a new hypothesis that is the _simplest_ one that explains our observations (I explain what "simplest" means later in this article).
+```
+STATUS: DRAFT
+```
+
+In [[SoftwareTesting]] (and science more generally), the null hypothesis is the one that purports no difference between two conditions. The point of experimentation or testing is to try to disprove the null hypothesis by finding a counterexample. If we disprove it, we adopt a new hypothesis that is the _simplest_ one that explains our observations. (I'll explain what "simplest" means later in this article).
 
 ## Example from Science
 
@@ -96,7 +100,7 @@ Once we get to 60, though, things change:
 
 Now we encounter an interesting question: what is the _simplest_ code that will make this test pass?
 
-Some people would add a conditional statement, like this:
+Some people would add a conditional expression, like this:
 
 ```js
 function hhmm(secondsSinceMidnight) {
@@ -120,17 +124,173 @@ function hhmm(secondsSinceMidnight) {
 }
 ```
 
+One might wonder what our a priori justification for using the number `60` here is. And if we don't have a test for `59` already, there is no justification! The following code might pass all the tests we've written:
+
+```js
+function hhmm(secondsSinceMidnight) {
+  return "00:0" + Math.floor(secondsSinceMidnight / 42)
+}
+```
+
+Perhaps, once we notice that the function is discontinuous, we should try to narrow down the boundary of the discontinuity with more examples. You could also argue that since we're intelligent humans and are in fact making up the requirements for this function as we go along, we should just know that 60 is the right number and we shouldn't bother testing it. I'd buy that.
+
+Our current hypothesis looks correct for values up to 599. When we get to 600, we discover that it is wrong:
+
+```js
+"given 600 seconds since midnight"() {
+  expect(hhmm(600), is, "00:10") // Failed! expected 00:010 to equal 00:10
+}
+```
+
+Then we have to invent zero-padding.
+
+```js
+function hhmm(secondsSinceMidnight) {
+  return "00:" + zeropad(Math.floor(secondsSinceMidnight / 60))
+
+  function zeropad(n) {
+    return padding(n) + n  
+    function padding(n) {
+      return n < 10 ? "0" : ""
+    }
+  }
+}
+```
+
+At this point our hypothesis will be confirmed by every value we test up to 3599. After that, we need something like this:
+
+```js
+function hhmm(secondsSinceMidnight) {
+  const hours   = Math.floor(secondsSinceMidnight / 3600)
+  const minutes = Math.floor(secondsSinceMidnight % 3600 / 60)
+  return zeropad(hours) + ":" + zeropad(minutes)
+
+  function zeropad(n) {
+    return padding(n) + n  
+    function padding(n) {
+      return n < 10 ? "0" : ""
+    }
+  }
+}
+```
+
+Finally, the clock needs to roll over to 00:00 at 24 hours:
+
+```js
+function hhmm(secondsSinceMidnight) {
+  const hours   = Math.floor(secondsSinceMidnight / 3600 % 24)
+  const minutes = Math.floor(secondsSinceMidnight % 3600 / 60)
+  return zeropad(hours) + ":" + zeropad(minutes)
+
+  function zeropad(n) {
+    return padding(n) + n
+    function padding(n) {
+      return n < 10 ? "0" : ""
+    }
+  }
+}
+```
+
+A further extension makes it work for negative inputs. Here is the final code and tests (runnable at https://benchristel.github.io/try-taste/)
+
+```js
+function hours(n) {
+  return n * 3600
+}
+
+function minutes(n) {
+  return n * 60
+}
+
+test("hhmm", {
+  "0 seconds since midnight"() {
+    expect(hhmm(0), is, "00:00")
+  },
+  
+  "1 second since midnight"() {
+    expect(hhmm(1), is, "00:00")
+  },
+  
+  "59 seconds since midnight"() {
+    expect(hhmm(59), is, "00:00")
+  },
+  
+  "60 seconds since midnight"() {
+    expect(hhmm(60), is, "00:01")
+  },
+  
+  "10 minutes since midnight"() {
+    expect(hhmm(600), is, "00:10")
+  },
+  
+  "1 hour - 1 second since midnight"() {
+    expect(hhmm(3599), is, "00:59")
+  },
+  
+  "1 hour since midnight"() {
+    expect(hhmm(3600), is, "01:00")
+  },
+  
+  "2:30"() {
+    expect(hhmm(hours(2.5)), is, "02:30")
+  },
+  
+  "23:59"() {
+    expect(hhmm(hours(23) + minutes(59)), is, "23:59")
+  },
+  
+  "rolls over at 24 hours"() {
+    expect(hhmm(hours(24)), is, "00:00")
+  },
+  
+  "rolls over below zero"() {
+    expect(hhmm(-1), is, "23:59")
+  },
+})
+
+function hhmm(secondsSinceMidnight) {
+  const hours   = Math.floor(secondsSinceMidnight / 3600 % 24 + 24) % 24
+  const minutes = Math.floor(secondsSinceMidnight % 3600 / 60 + 60) % 60
+  return zeropad(hours) + ":" + zeropad(minutes)
+
+  function zeropad(n) {
+    return padding(n) + n  
+    function padding(n) {
+      return n < 10 ? "0" : ""
+    }
+  }
+}
+```
+
 ## Simplicity
 
-### Uniformity
+Finally we get to the crux of this article. I said earlier that the null hypothesis is the _simplest_ one that fits the data. But that's a weasely word, "simplest". (it's a [[SynonymForGood]].) What do I actually mean by it?
 
-### Monotonicity
+### Constants are Simple
 
-### Continuity
+The simplest hypothesis is that a function is constant—that is, that it's the same for all inputs.
+
+In the absence of other evidence, you can assume that a function that just returns a constant value is an okay solution to the problem. If the function has known discontinuities, you can assume that within each region of the domain in which it is continuous, it always returns the same value.
+
+### Linear functions are simple
+
+If a constant function won't solve your problem, a linear one might.
+
+What "linear" means for types like strings is a little unclear. My working definition is "the input gets copy-pasted into the output". If all your function does is refer to variables and do non-introspective things with them like appending them to a list or concatenating them with a string, it's probably linear.
+
+### Monotonic functions are simple
+
+If linearity won't work, try monotonicity. A monotonic function either increases forever as its input increases, or decreases forever as its input increases.
+
+The concept of monotonicity is hard to apply outside the domain of numbers.
+
+### Continuous functions are simple
+
+If all else fails, try to make your function continuous. A discontinuous function is one that requires if statements or other conditional forms.
 
 ## Why Simplicity?
 
-If we don't assume simplicity, we have no basis for inductive reasoning. The idea that there is a simple, finite-length description of how any part of the world works is necessary for us to anticipate the future or make any kinds of inferences at all of what things are like outside our direct experience.
+If we don't assume simplicity in our descriptions of the world around us, we have no basis for inductive reasoning. The idea that there is a simple, finite-length description of how any part of the world works is necessary for us to anticipate the future or make any kinds of inferences at all of what things are like outside our direct experience.
 
 ## Criticism of "Out of the Tar Pit"
 
@@ -147,3 +307,5 @@ One possible experimental variable is "eat vs. not eat". The null hypothesis in 
 However, a different, possibly wiser, variable is "alien goo vs. anything else in the universe". The null hypothesis in this case is "this alien goo is probably no different from a random terrestrial piece of radioactive jelly, and will have similar effects on me if I eat it."
 
 ## The Transformation Priority Premise
+
+Bob Martin has an idea called the TPP that seems related to my hierarchy of simplicities above: https://blog.cleancoder.com/uncle-bob/2013/05/27/TheTransformationPriorityPremise.html
