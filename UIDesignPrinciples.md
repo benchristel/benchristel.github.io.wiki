@@ -8,7 +8,7 @@ A list of visual design principles for software:
   - In order for this to work, the environment has to be visible.
 - [[PrincipleOfDynamicRange]]: contrast should be as high as it can be, while keeping things visually comfortable. The full dynamic range of the variables available (e.g. color) should be used. If the user is offended by high contrast, they can always adjust their display.
 - [[PrincipleOfRedundancy]]: information should be communicated via several redundant channels. E.g. icons should be distinguishable by shape, color, _and_ position. This maximizes accessibility, because some people will have an easier time distinguishing shapes, some will have an easier time distinguishing colors, and some will find it easier to remember positions.
-- [[PrincipleOfEmptiness]]: empty states (e.g. an empty list or empty set) should be distinguished from loading/error states
+- [[PrincipleOfHorrorVacui]]: empty states (e.g. an empty list or empty set) should be distinguished from loading/error states. Displaying a blank page with no explanation is almost always the wrong thing to do.
 - [[PrincipleOfUnfamiliarity]]: assume unfamiliarity with the interface and its concepts; do not require users to learn a new visual language to communicate with your software.
 - [[PrincipleOfReversibility]]: in most cases, you can make mistakes reversible rather than trying to prevent them. Communicate to users that an action is reversible by using checkboxes, radio buttons, or dropdowns rather than buttons.
 - [[PrincipleOfTrust]]: Trust the user with their own data. Don't put roadblocks in their path, like unnecessary validations or confirmation dialogs. In return, they'll trust your software (not to break or lose their data). Be worthy of that trust.
