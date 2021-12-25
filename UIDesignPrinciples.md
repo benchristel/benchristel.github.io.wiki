@@ -18,3 +18,8 @@ A list of visual design principles for software:
 - [[PrincipleOfBoundedness]]: Orient the user by giving pages a clear structure. Elements like navigation headers, sidebars, forms, main content, etc. should be distinguished by borders or changes in color. More generally, if adjacent regions of the screen have different meanings or effects, they should be visually distinct.
   - One purpose of this principle is to establish a hierarchy of what controls what on a page and which things are grouped together. E.g. if an article has related metadata, the metadata should appear "within" the article and distinct from the rest of the content. If a nav element controls the rest of the page, it should appear distinct from what it controls.
 - [[PrincipleOfFeedback]]: If a user takes an action, _something_ should change to tell them that it worked (or didn't).
+- [[PrincipleOfExtent]]: [[FittsLaw]] suggests that targets should be large. Don't make click targets smaller than they have to be (and _definitely_ don't make the clickable area of an element smaller than its visible boundary, as Atlassian does with some of their elements—that's just perverse).
+- [[PrincipleOfMargin]]: To be legible, running text should not be too close to a visual edge.
+- [[PrincipleOfConservation]]: Space should not be wasted.
+- [[PrincipleOfImpatience]]: Users will not read documentation, or even more than a few words of in-app text, unless they aspire to be power users. (You will know if people aspire to be power users of your software because they will pay at least $30 for it.) Don't waste space on text that people won't read. Don't use documentation to try to excuse a bad UX.
+- [[PrincipleOfAntipathy]]: Users do not want to use your software.
