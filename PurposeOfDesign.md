@@ -1,0 +1,1 @@
+> ...but who am I to say what the purpose of design is? Maybe the point really _is_ to enable designers to be arbitrarily creative in exactly the cultish ways prescribed by an extreme minority of society!
