@@ -6,7 +6,7 @@ A list of visual design principles for software:
     - Selected tabs and menu items should appear different from non-selected items, and similar to other selected items.
 - [[PrincipleOfLeastMarking]]: the "common case" or default value of a variable should be represented as the visual variant that is the _least_ distinct from its environment. E.g. if only one item in a list can be selected at a time, the selected state should be marked by some distinction from the surrounding context (e.g. the background of the page). The unselected state should be _less_ differentiated.
   - In order for this to work, the environment has to be visible.
-- [[PrincipleOfMaximalContrast]]: contrast should be as high as it can be, while keeping things visually comfortable.
+- [[PrincipleOfDynamicRange]]: contrast should be as high as it can be, while keeping things visually comfortable. The full dynamic range of the variables available (e.g. color) should be used. If the user is offended by high contrast, they can always adjust their display.
 - [[PrincipleOfRedundancy]]: information should be communicated via several redundant channels. E.g. icons should be distinguishable by shape, color, _and_ position. This maximizes accessibility, because some people will have an easier time distinguishing shapes, some will have an easier time distinguishing colors, and some will find it easier to remember positions.
 - [[PrincipleOfEmptiness]]: empty states (e.g. an empty list or empty set) should be distinguished from loading/error states
 - [[PrincipleOfUnfamiliarity]]: assume unfamiliarity with the interface and its concepts; do not require users to learn a new visual language to communicate with your software.
