@@ -1,3 +1,5 @@
+Inspired largely by [Tog's First Principles of Interaction Design](https://asktog.com/atc/principles-of-interaction-design/) and the [[UnixPhilosophy]].
+
 A list of visual design principles for software:
 
 - Principle of the [[NullHypothesis]]: if two things are the same in some respect, make that correspond to a sameness in the UI.
