@@ -1,3 +1,5 @@
+The Principle of Distinction says that UI elements with different behaviors or roles should look different. The visual language should not contain "homomorphs"—i.e. distinct lexemes with indistinguishable forms.
+
 ## Negative Examples
 
 Here is an example where the principle of distinction was not adequately followed: I mistook this purple rectangle next to a list item for a scrollbar thumb. It actually marks the selected tab.
