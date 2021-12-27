@@ -4,7 +4,7 @@
 - _Machine Beauty: Elegance And The Heart Of Technology_ by David Gelernter
 - _Algorithms to Live By: The Computer Science of Human Decisions_ by Brian Christian
 
-## Books I Have Read
+## Books I Endorse
 
 - _The Art of Unix Programming_ by Eric Raymond
 - _99 Bottles of OOP_ by Sandi Metz and Katrina Owen
