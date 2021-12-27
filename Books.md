@@ -8,3 +8,4 @@
 
 - _The Art of Unix Programming_ by Eric Raymond
 - _99 Bottles of OOP_ by Sandi Metz and Katrina Owen
+- _Badass: Making Users Awesome_ by Kathy Sierra
