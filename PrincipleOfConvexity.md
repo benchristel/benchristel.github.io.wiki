@@ -2,7 +2,7 @@ The principle of convexity tells you how to clearly distinguish between figure a
 
 ## Examples
 
-The rounded ends of Apple's scrollbar thumbs clearly distinguishes them as figures against the ground of the scrollbar track.
+The rounded ends of Apple's scrollbar thumbs clearly distinguish them as figures against the ground of the scrollbar track.
 
 ![Apple scrollbar thumb](https://user-images.githubusercontent.com/693920/147425576-430d4a0e-a7ed-47e5-9642-e8f69c9609a5.png)
 
