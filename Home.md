@@ -22,6 +22,7 @@ to indicate how fully-baked I think the ideas are. The levels go something like 
 ## Interesting Starting Points
 
 - [[Meta:WhyIsThisAWiki]]
+- [[UIDesignPrinciples]]
 - [[SoftwareTesting]]
 - [[Abstraction]]
 - [[ObjectOrientedProgramming]]
