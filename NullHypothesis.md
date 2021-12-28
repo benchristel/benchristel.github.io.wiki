@@ -292,13 +292,15 @@ If all else fails, try to make your function continuous. A discontinuous functio
 
 If we don't assume simplicity in our descriptions of the world around us, we have no basis for inductive reasoning. The idea that there is a simple, finite-length description of how any part of the world works is necessary for us to anticipate the future or make any kinds of inferences at all of what things are like outside our direct experience.
 
+Simply put, simplicity is what allows us to generalize. If we assume complexity, we end up with a bunch of [[AdHocHypotheses|AdHocHypothesis]] that cover very specific circumstances, and no ability to generalize beyond those circumstances. [[KatrinaOwen]] gives a memorable example of this in her talk ["Overkill"](https://www.youtube.com/watch?v=GWEEPt8VvmU): a novice programmer's solution to the [[BobKata]] that involved a long if-else chain that exactly mirrored the test cases.
+
 ## Criticism of "Out of the Tar Pit"
 
-In "Out of the Tar Pit", the authors criticize software testing on the grounds that testing with one set of inputs tells you _nothing at all_ about how the software will behave with a different set of inputs. This is not actually true, because we assume (in fact, we know) that the software has a finite-length description. Testing allows us to refine a simple hypothesis about how the software works into a more complex one.
+In [["Out of the Tar Pit"|OutOfTheTarPit]], the authors criticize software testing on the grounds that testing with one set of inputs tells you _nothing at all_ about how the software will behave with a different set of inputs. This is not actually true, because we assume (in fact, we know) that the software has a finite-length description. Testing allows us to refine a simple hypothesis about how the software works into a more complex one.
 
 ## The importance of framing
 
-In any experiment, we have to define which parameters are variable and which are held constant. Choosing a different variable 
+In any experiment, we have to define which parameters are variable and which are held constant. Choosing a different variable may result in a different null hypothesis.
 
 For example, suppose you discover the crash site of an alien spaceship. Inside the ship, you find a small amount of glowing green goo. You start to wonder what would happen if you ate it.
 
