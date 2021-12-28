@@ -58,7 +58,7 @@ In spite of management's misconceptions about what programmers do, the programme
 > every day something is dropped.<br/>
 > Less and less do you need to force things,<br/>
 > until finally you arrive at non-action.<br/>
-> When nothing is done,<br/>
+> When nothing is [being] done,<br/>
 > nothing is left undone.<br/>
 
 > Act without doing;<br/>
