@@ -4,7 +4,7 @@ The general principle of contract testing is that the same suite of tests ought 
 
 If you use [[TestDouble]]s but don't contract-test them or write [[IntegrationTest]]s, it's more likely that you'll find yourself in a situation where all your [[UnitTest]]s pass but the system as a whole doesn't work.
 
-Contract tests have many of the same benefits as [[IntegrationTest]]s, since they can alert you to cases where the pieces of the system won't work together.
+Contract tests have many of the same benefits as [[IntegrationTest]]s, since they can alert you to cases where the pieces of the system won't work together. But while integration tests are slow, flaky, difficult to debug, and tend to proliferate (due to the exponential explosion of execution paths in a large system), contract tests are easy to debug, fast(er), less flaky, and grow linearly with the size of the codebase.
 
 ## vs. J.B. Rainsberger's Definition
 
