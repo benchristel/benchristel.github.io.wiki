@@ -52,7 +52,7 @@ How can such a thing be measured? How can it be incentivized? How can it be rewa
 
 Perhaps the answer is that it can't be. But it _is_ possible to create the _preconditions_ for mastery, and to measure them, and to reward the people who help create them.
 
-And when I say that people came to Pivotal to become better engineers, I am not just saying that they came to get better at writing code. The creation of the prerequisites for mastery is also an engineering problem, and to many Pivots it was at least as fascinating a problem as anything computer-related. Pivotal's culture was, in fact, designed and built by master engineers, who understood that the question of how to design software that is good for the business and good for its users is a scientific question, and that the problem of how to organize people to build such a design is an engineering problem—one whose success depends, crucially, on recognizing that people cannot be made to act like machines.
+And when I say that people came to Pivotal to become better engineers, I am not just saying that they came to get better at writing code. The creation of the prerequisites for mastery is also an engineering problem, and to many Pivots it was at least as fascinating a problem as anything computer-related. Pivotal's culture was, in fact, designed and built by master engineers, who understood that the question of how to design software that is good for the business and good for its users is a scientific question, and that the problem of how to organize people to build such a design is an engineering problem—one whose successful solution depends, crucially, on recognizing that people cannot be made to act like machines.
 
 So. Into this milieu the novice enters. What do they find?
 
