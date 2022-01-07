@@ -42,7 +42,7 @@ These constraints meant that there were certain behaviors that explicitly **did 
 
 You might ask: with those avenues for promotion (and, indeed, the concept of promotion itself) eliminated, what's left? What does it mean for an engineer to grow in such an environment?
 
-Most people I know who worked at Pivotal were there for the same reason. They were there because Pivotal had a reputation. Pivotal _knew how to build good software_. They knew how to do it with empathy and kindness. And, perhaps most fundamentally, they knew that empathy and kindness are inextricable from quality.
+Most people I know who worked at Pivotal were there for the same reason. They were there because Pivotal had a reputation. Pivotal _knew how to build good software_. They knew how to do it with empathy and kindness. And, perhaps most fundamentally, they knew that empathy and kindness are inextricable from quality. Empathy for the user, and empathy for other engineers, are the direct precursors of software quality.
 
 To be clear, Pivotal was not all fun and games, nor rose-tinted rainbows. It had its share of problems like any software company. Sometimes people were dismayed to find that the company they'd heard so many good things about made them feel excluded, stressed, and burned out. What matters here is not the reality of what Pivotal was, but the reputation it had, and the type of person that reputation attracted.
 
