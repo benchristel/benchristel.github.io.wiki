@@ -37,3 +37,5 @@ A list of visual design principles for software:
   - Example of a logical limit: if data is really, truly, completely deleted, then it will not be accessible anymore.
   - Example of a physical limit: disks have a finite capacity.
   - Example of an ethical limit: users should not be able to access each others' private data (since if they could, that would impinge on the liberty of the other user).
+- [[PrincipleOfConsistency]]: UIs generally shouldn't rearrange themselves. Crucial contextual elements should not be hidden.
+  - this is not just for usability. It's a security concern! https://jameshfisher.com/2019/04/27/the-inception-bar-a-new-phishing-method/
