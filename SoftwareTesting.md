@@ -1,11 +1,11 @@
 Testing is the art of learning about a piece of software by running it to see what it does.
 
-Software testing has four main branches:
+Software testing has four main branches, divided along two axes:
 
 &nbsp;   | Manual | Automated
 -------- | ------ | ---------
 **Formal**   | Traditional QA | "tests"
-**Informal** | Poking around the UI | test scripts
+**Informal** | Poking around the UI,<br>[[ExploratoryTesting]] | test scripts
 
 A [[FormalTest]] specifies the expected output of the [[SystemUnderTest]] and unambiguously signals pass/fail. An [[InformalTest]] relies on human observation and judgement to determine if the software's [[Behavior]] is [[Acceptable|Acceptance]].
 
