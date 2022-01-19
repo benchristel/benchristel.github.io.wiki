@@ -41,11 +41,11 @@ In other words: things were better in the 80s only in the sense that programs fo
 
 ### Metrics won't solve the problem
 
-Casey suggests that by measuring the desirable attributes of our code (including performance and maintainability) we can reduce software's badness.
+Casey suggests that by measuring the desirable attributes of our code (including performance and maintainability) we can reduce software's badness. He claims that too many developers focus on abstract principles, e.g. SOLID, when making design decisions, instead of focusing on what actually matters.
 
-I agree that measurement should be part of the solution. However, measurement alone clearly isn't enough, because:
+I agree that we should always remain focused on the attributes of software that actually matter, and that measuring those attributes should be part of the solution. However, measurement alone clearly isn't enough, because:
   - It can only tell us in hindsight whether we did well or poorly. By itself, it can't help us choose a course of action. We need _some_ heuristics to tell us which search paths to prioritize.
-  - It is only really helpful if we can compare measurements across projects. This is because measuring different approaches _within_ a project isn't feasible if we're also trying to actually develop a product. E.g. if we're trying to improve our code's maintainability, we're not going to a/b test five different design approaches and see which one is best, because that would take _more_ time than just picking one at random. Comparing measurements across projects is hard, though—you've almost always got different people, solving a different problem, using different tools and techniques.
+  - It is only really helpful if we can compare measurements across projects. This is because measuring different approaches _within_ a project isn't feasible if we're also trying to actually develop a product. E.g. if we're trying to improve our code's maintainability, we're not going to a/b test five different design approaches and see which one results in the fastest feature development, because that would take _more_ time than just picking one at random. Comparing measurements across projects is hard, though—you've almost always got different people, solving a different problem, using different tools and techniques.
   - Teams _already measure this stuff_. We measure performance in production. We measure development velocity. Casey's claim that our code is bad is made about a world in which this measurement is already happening.
   - Measurements give us a number, but don't tell us what we ought to expect the number to be—e.g. it took someone 6 hours to read the code that does X. Is that good or bad? It took this page 2 seconds to load—is that good or bad? It took 10 days to implement this feature—good or bad? Very often, teams that _do_ measure such things say "this is good enough" when it is clear to me that it isn't good enough and that there is a way to do it better. 
 
@@ -62,18 +62,25 @@ I agree that measurement should be part of the solution. However, measurement al
 - they have low standards for comprehensibility and their own confidence in the code. "I tried it and it worked" is the industry standard level of pre-release software verification.
 - they are wrong about what makes code easy to understand.
   - e.g. they split complex code up into functions that look superficially simple but really just obfuscate the complexity for anyone who is actually trying to understand what's going on.
-- they are wrong about what the most important activity of software development is—the part that's costly, but valuable
+  - they don't know about [[ScrappysLaw]].
+- they are wrong about what the most important activity of software development is—the part that's costly, but valuable.
   - it's not typing code
   - it's not, generally, thinking about algorithms (as Casey points out)
-  - it's thinking about the qualities and types of behavior that are required of the system and choosing the organizing principles that will lead to those qualities and behaviors.
-- people keep hoping for a silver bullet
+  - it's thinking about the qualities and types of behavior that are required of the system and choosing the **organizing principles** that will lead to those qualities and behaviors.
+- programmers often cannot describe what the organizing principles of their software are, beyond "it's a Rails app" or "it's a React app".
+- Even if the programmers _do_ choose good organizing principles initially, the requirements often change in a way that invalidates those decisions (See [[AllStateWantsToBeGlobal]]). Non-technical people have no way of understanding why the requested changes cost so much, and the programmers have no power to reject the proposed changes and, say, build another app with different organizing principles.
+- programmers keep hoping for a silver bullet
   - whether that's functional programming, or OO, or TDD, or domain-driven design... you cannot just do the rituals associated with these things and expect that they will solve your problems. You have to understand _why_ they work, what they're supposed to do, and in what circumstances they're applicable.
 - people are wrong about how competent the average library developer is
   - "code written by a random person on the internet is sure to be correct"
 - people are wrong about how necessary third-party libraries and frameworks are
   - Ruby on Rails made me fear HTTP. It made HTTP out to be this big complicated scary thing. Rails, and browser APIs, made me wonder "what is a cookie, really?". This fear and wonderment was dispelled years later by, of all things, _actually reading the text of an HTTP request._ Because an HTTP request is just slightly-structured text. You'd never guess that, from all the fuss the Rails APIs make of it.
 - people fear gaining deep understanding of the technologies on which they depend
-  - there seems to be a moral aspect to people's thinking on this: "I _shouldn't_ have to understand this," or "someone else has already understood this and made a library to abstract it away, so it is my duty _not_ to understand it." or "I should automate this so _no one else_ will ever have to understand it." or even "How could a mere mortal like you or I possibly comprehend the designs of a god like [[KenThompson]]? How dare you try to understand Unix? It's blasphemy!"
+  - there seems to be a moral aspect to people's thinking on this:
+    - "I _shouldn't_ have to understand this"
+    - or "someone else has already understood this and made a library to abstract it away, so it is my duty _not_ to understand it."
+    - or "I should automate this so _no one else_ will ever have to understand it."
+    - or even "How could a mere mortal like you or I possibly comprehend the designs of a god like [[KenThompson]]? How dare you try to understand Unix? It's blasphemy!" (okay, this is a bit of a parody—but I _do_ think that people treat e.g. Unix as a god-given, inexplicable thing that has been handed down on stone tablets and can never be changed or questioned)
   - because these moral beliefs are deeply held, people interpret events so as not to contradict the beliefs.
   - "Of course the code is more readable like this—see how much like an English sentence it is?"
   - "Rewriting our automation every time we try to run it is just the cost of doing business"
@@ -102,3 +109,4 @@ And finally, perhaps the biggest issue of all:
   - most programmers are not aware that running a shell command is not the same thing as invoking a program via `fork` and `exec`.
   - as a result, most programmers are never quite sure, when they want to run a program, whether they should use a shell command or do that other thing, or perhaps [embed an entire terminal emulator in their program and execute shell commands that way](https://github.com/rbreaves/kinto/blob/d15972dcae15e8d2aa545eacd2a6f4a5546ec3b0/linux/gui/kinto-gui.py#L116).
   - [Libraries are guilty of confusing people on this point](https://apidock.com/ruby/Kernel/exec). E.g. Ruby's `exec`, given one argument, invokes a shell; given more than one argument it invokes the program via the syscall `exec`.
+  - as a result of all this, programs get more inefficient (they run shells when they don't have to), and have shell injection vulnerabilities.
