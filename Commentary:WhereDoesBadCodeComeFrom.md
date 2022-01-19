@@ -2,8 +2,7 @@ This page contains my commentary on ["Where Does Bad Code Come From"](https://ww
 
 ## Summary
 
-The main point of the talk is that software development approaches are often [[CargoCult]]s that have little to no leverage against the goals the software is trying to achieve (e.g. correctness, performance, maintainability). The main example given is that engineers misapply the [[SOLID]] principles in ways that do nothing to help the software project achieve its goals. Casey's proposal is that we should measure the desired outcomes and optimize our approaches toward those metrics. He proposes a new acronym, WARMED, as a mnemonic for what to measure:
-
+The main point of the talk is that software development approaches are often [[CargoCult]]s that have little to no leverage against the goals the software is trying to achieve (e.g. correctness, performance, maintainability). The main example given is that engineers misapply the [[SOLID]] principles in ways that do nothing to help the software project achieve its goals. Casey's proposal is that we should measure the desired outcomes and optimize our approaches toward those metrics.
 - 
 
 ## Commentary
