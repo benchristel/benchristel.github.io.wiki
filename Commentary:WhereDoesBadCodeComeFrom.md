@@ -1,24 +1,26 @@
-This page contains my commentary on ["Where Does Bad Code Come From"](https://www.youtube.com/watch?v=7YpFGkG-u1w) by Molly Rocket.
+This page contains my commentary on ["Where Does Bad Code Come From"](https://www.youtube.com/watch?v=7YpFGkG-u1w) by [[CaseyMuratori]].
 
 ## Summary
 
-The main point of the talk is that software development approaches are often [[CargoCult]]s that have little to no leverage against the goals the software is trying to achieve (e.g. correctness, performance, maintainability). The main example given is that engineers misapply the SOLID principles in ways that do nothing to help the software project achieve its goals. The speaker's proposal is that we should measure the desired outcomes and optimize our approaches toward those metrics.
+The main point of the talk is that software development approaches are often [[CargoCult]]s that have little to no leverage against the goals the software is trying to achieve (e.g. correctness, performance, maintainability). The main example given is that engineers misapply the [[SOLID]] principles in ways that do nothing to help the software project achieve its goals. Casey's proposal is that we should measure the desired outcomes and optimize our approaches toward those metrics. He proposes a new acronym, WARMED, as a mnemonic for what to measure:
+
+- 
 
 ## Commentary
 
-I broadly agree that the problem of [[CargoCult]] software development is real, and that metrics may be helpful in solving it. However, I think there are a few flaws in the speaker's argument:
+I broadly agree that the problem of [[CargoCult]] software development is real, and that metrics may be helpful in solving it. However, I think there are a few flaws in Casey's argument:
 
 ### SOLID is a strawman
 
-The speaker criticizes [[SOLID]] as if it's the primary cause of software's badness. But I can think of only one instance of bad code that I've seen that was bad because the SOLID principles were misapplied.
+Casey criticizes [[SOLID]] as if it's the primary cause of software's badness. But I can think of only one instance of bad code that I've seen that was bad because the SOLID principles were misapplied.
 
 Now, I'm not claiming (for the purposes of this discussion) that SOLID is _good_. Whether SOLID is good or bad actually isn't relevant, because SOLID doesn't seem to be widely known or used in the industry. Therefore I don't see how it could be a major contributor to software's badness. I'd bet money that if you surveyed the programmers currently working in Silicon Valley, not more than 10% of them would be able to name all five SOLID principles.
 
-Moreover, there's no clear link between SOLID and the specific kinds of software badness the speaker cites (slow TensorFlow builds; fragile, Jenga-like stacks of dependencies; webpages with loading spinners). Indeed, he identifies other causes, like proliferating glue code, to explain those effects. What problems does SOLID cause, exactly?
+Moreover, there's no clear link between SOLID and the specific kinds of software badness Casey cites (huge codebases and binaries; slow TensorFlow builds; fragile, Jenga-like stacks of dependencies; webpages with loading spinners). Indeed, he identifies other causes, like proliferating glue code, to explain those effects. What problems does SOLID cause, exactly?
 
 ### Programs were complicated in the '80s, too
 
-The speaker mentions that programming for a 64k personal computer in the 80s constrained designs so much that bad code couldn't happen.
+Casey mentions that programming for a 64k personal computer in the 80s constrained designs so much that bad code couldn't happen.
 
 This argument only makes sense if you accept that:
 
@@ -41,12 +43,12 @@ In other words: things were better in the 80s only in the sense that programs fo
 
 ### Metrics won't solve the problem
 
-The speaker suggests that by measuring the desirable attributes of our code (including performance and maintainability) we can reduce software's badness.
+Casey suggests that by measuring the desirable attributes of our code (including performance and maintainability) we can reduce software's badness.
 
 I agree that measurement should be part of the solution. However, measurement alone clearly isn't enough, because:
   - It can only tell us in hindsight whether we did well or poorly. By itself, it can't help us choose a course of action. We need _some_ heuristics to tell us which search paths to prioritize.
   - It is only really helpful if we can compare measurements across projects. This is because measuring different approaches _within_ a project isn't feasible if we're also trying to actually develop a product. E.g. if we're trying to improve our code's maintainability, we're not going to a/b test five different design approaches and see which one is best, because that would take _more_ time than just picking one at random. Comparing measurements across projects is hard, though—you've almost always got different people, solving a different problem, using different tools and techniques.
-  - Teams _already measure this stuff_. We measure performance in production. We measure development velocity. The speaker's claim that our code is bad is made about a world in which this measurement is already happening.
+  - Teams _already measure this stuff_. We measure performance in production. We measure development velocity. Casey's claim that our code is bad is made about a world in which this measurement is already happening.
   - Measurements give us a number, but don't tell us what we ought to expect the number to be—e.g. it took someone 6 hours to read the code that does X. Is that good or bad? It took this page 2 seconds to load—is that good or bad? It took 10 days to implement this feature—good or bad? Very often, teams that _do_ measure such things say "this is good enough" when it is clear to me that it isn't good enough and that there is a way to do it better. 
 
 **The core of the problem is that _no one knows how much anything in software development should cost._**
@@ -64,7 +66,7 @@ I agree that measurement should be part of the solution. However, measurement al
   - e.g. they split complex code up into functions that look superficially simple but really just obfuscate the complexity for anyone who is actually trying to understand what's going on.
 - they are wrong about what the most important activity of software development is—the part that's costly, but valuable
   - it's not typing code
-  - it's not, generally, thinking about algorithms (as the speaker points out)
+  - it's not, generally, thinking about algorithms (as Casey points out)
   - it's thinking about the qualities and types of behavior that are required of the system and choosing the organizing principles that will lead to those qualities and behaviors.
 - people keep hoping for a silver bullet
   - whether that's functional programming, or OO, or TDD, or domain-driven design... you cannot just do the rituals associated with these things and expect that they will solve your problems. You have to understand _why_ they work, what they're supposed to do, and in what circumstances they're applicable.
