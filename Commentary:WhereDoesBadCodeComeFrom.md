@@ -79,11 +79,10 @@ I agree that we should always remain focused on the attributes of software that 
   - there seems to be a moral aspect to people's thinking on this:
     - "I _shouldn't_ have to understand this"
     - or "someone else has already understood this and made a library to abstract it away, so it is my duty _not_ to understand it."
-    - or "I should automate this so _no one else_ will ever have to understand it."
+    - or "I should write a library to do this so _no one else_ will ever have to understand it."
     - or even "How could a mere mortal like you or I possibly comprehend the designs of a god like [[KenThompson]]? How dare you try to understand Unix? It's blasphemy!" (okay, this is a bit of a parody—but I _do_ think that people treat e.g. Unix as a god-given, inexplicable thing that has been handed down on stone tablets and can never be changed or questioned)
   - because these moral beliefs are deeply held, people interpret events so as not to contradict the beliefs.
   - "Of course the code is more readable like this—see how much like an English sentence it is?"
-  - "Rewriting our automation every time we try to run it is just the cost of doing business"
   - "So what if the code for our build pipeline is a 2000-line YAML file that we can only test by spinning up 20 VMs and watching it run for 4 hours? It's declarative, so it _must_ be easy to reason about!"
   - "Everyone's app uses a ton of NPM packages, so if there are problems with that, they must be ones no one cares about."
 - people underestimate the cost of glue code, and overestimate the cost of reimplementing third-party code
