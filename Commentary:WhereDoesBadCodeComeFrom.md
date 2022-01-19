@@ -93,3 +93,12 @@ I agree that measurement should be part of the solution. However, measurement al
 - most programmers never have to maintain code for more than a year or two, so they don't see the fallout of their bad decisions and can't learn from them.
 - we have no software architects (in the sense in which Fred Brooks used the term in _The Mythical Man-Month_)
   - software architects are responsible for maintaining the conceptual integrity of the system—basically, for refusing to implement features that contradict the organizing principles of the software. This allows programmers to create software that is fast, reliable, and maintainable _because it has organizing principles_.
+
+And finally, perhaps the biggest issue of all:
+
+- programmers fail to draw necessary distinctions between things. They conflate processes with programs, classes with objects, libraries with standards, abstractions with implementations. They don't understand, at a fundamental level, what computers are, or what the real nature is of the materials they're working with, or what mental tools people have developed for bringing order to those materials.
+  - perhaps that sounds academic and abstract. Here are some examples:
+  - most programmers are not aware that the terminal and the shell are two different things.
+  - most programmers are not aware that running a shell command is not the same thing as invoking a program via `fork` and `exec`.
+  - as a result, most programmers are never quite sure, when they want to run a program, whether they should use a shell command or do that other thing, or perhaps [embed an entire terminal emulator in their program and execute shell commands that way](https://github.com/rbreaves/kinto/blob/d15972dcae15e8d2aa545eacd2a6f4a5546ec3b0/linux/gui/kinto-gui.py#L116).
+  - [Libraries are guilty of confusing people on this point](https://apidock.com/ruby/Kernel/exec). E.g. Ruby's `exec`, given one argument, invokes a shell; given more than one argument it invokes the program via the syscall `exec`.
