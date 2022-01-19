@@ -24,7 +24,7 @@ Casey mentions that programming for a 64k personal computer in the 80s constrain
 
 This argument only makes sense if you accept that:
 
-- "bad" is synonymous with "slow". Other forms of badness (crashes, cryptic errors, lack of features) are irrelevant.
+- "bad" is synonymous with "big and slow". Other forms of badness (crashes, cryptic errors, lack of features) are irrelevant.
 - personal computers are the computers that matter—bad code running e.g. on mainframes is irrelevant.
 
 In other words: things were better in the 80s only in the sense that programs for PCs ran faster than similar programs do today. Slow programs for mainframes existed long before personal computers were even a thing—e.g. Tony Hoare wrote this about an ALGOL compiler written in the '60s:
