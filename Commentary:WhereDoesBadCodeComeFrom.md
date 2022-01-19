@@ -73,8 +73,8 @@ I agree that measurement should be part of the solution. However, measurement al
 - people are wrong about how necessary third-party libraries and frameworks are
   - Ruby on Rails made me fear HTTP. It made HTTP out to be this big complicated scary thing. Rails, and browser APIs, made me wonder "what is a cookie, really?". This fear and wonderment was dispelled years later by, of all things, _actually reading the text of an HTTP request._ Because an HTTP request is just slightly-structured text. You'd never guess that, from all the fuss the Rails APIs make of it.
 - people fear gaining deep understanding of the technologies on which they depend
-  - there seems to be a moral aspect to people's thinking on this: "I _shouldn't_ have to understand this," or "someone else has already understood this and made a library to abstract it away, so it is my duty _not_ to understand it." or "I should automate this so _no one else_ will ever have to understand it"
-  - because this moral belief is deeply held, it drives people to interpret events so as not to contradict it.
+  - there seems to be a moral aspect to people's thinking on this: "I _shouldn't_ have to understand this," or "someone else has already understood this and made a library to abstract it away, so it is my duty _not_ to understand it." or "I should automate this so _no one else_ will ever have to understand it." or even "How could a mere mortal like you or I possibly comprehend the designs of a god like [[KenThompson]]? How dare you try to understand Unix? It's blasphemy!"
+  - because these moral beliefs are deeply held, people interpret events so as not to contradict the beliefs.
   - "Of course the code is more readable like this—see how much like an English sentence it is?"
   - "Rewriting our automation every time we try to run it is just the cost of doing business"
   - "So what if the code for our build pipeline is a 2000-line YAML file that we can only test by spinning up 20 VMs and watching it run for 4 hours? It's declarative, so it _must_ be easy to reason about!"
