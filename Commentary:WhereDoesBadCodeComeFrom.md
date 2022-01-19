@@ -69,6 +69,8 @@ I agree that we should always remain focused on the attributes of software that 
   - it's thinking about the qualities and types of behavior that are required of the system and choosing the **organizing principles** that will lead to those qualities and behaviors.
 - programmers often cannot describe what the organizing principles of their software are, beyond "it's a Rails app" or "it's a React app".
 - Even if the programmers _do_ choose good organizing principles initially, the requirements often change in a way that invalidates those decisions (See [[AllStateWantsToBeGlobal]]). Non-technical people have no way of understanding why the requested changes cost so much, and the programmers have no power to reject the proposed changes and, say, build another app with different organizing principles.
+- we have no software architects (in the sense in which Fred Brooks used the term in _The Mythical Man-Month_)
+  - software architects are responsible for maintaining the conceptual integrity of the system—basically, for refusing to implement features that contradict the organizing principles of the software. This allows programmers to create software that is fast, reliable, and maintainable _because it has consistent organizing principles_.
 - programmers keep hoping for a silver bullet
   - whether that's functional programming, or OO, or TDD, or domain-driven design... you cannot just do the rituals associated with these things and expect that they will solve your problems. You have to understand _why_ they work, what they're supposed to do, and in what circumstances they're applicable.
 - people are wrong about how competent the average library developer is
@@ -97,8 +99,6 @@ I agree that we should always remain focused on the attributes of software that 
   - good software is just "software that does what you'd expect".
   - the result of this is that most of the attention-moments that people pay to software go to bad software.
 - most programmers never have to maintain code for more than a year or two, so they don't see the fallout of their bad decisions and can't learn from them.
-- we have no software architects (in the sense in which Fred Brooks used the term in _The Mythical Man-Month_)
-  - software architects are responsible for maintaining the conceptual integrity of the system—basically, for refusing to implement features that contradict the organizing principles of the software. This allows programmers to create software that is fast, reliable, and maintainable _because it has organizing principles_.
 
 And finally, perhaps the biggest issue of all:
 
