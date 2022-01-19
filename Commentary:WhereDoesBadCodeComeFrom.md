@@ -96,7 +96,7 @@ I agree that measurement should be part of the solution. However, measurement al
 
 And finally, perhaps the biggest issue of all:
 
-- programmers fail to draw necessary distinctions between things. They conflate processes with programs, classes with objects, libraries with standards, abstractions with implementations. They don't understand, at a fundamental level, what computers are, or what the real nature is of the materials they're working with, or what mental tools people have developed for bringing order to those materials.
+- programmers fail to draw necessary distinctions between things. They conflate processes with programs, classes with objects, libraries with standards, abstractions with implementations. They don't understand, at a fundamental level, what computers are, or what the real nature is of the materials they're working with, or what mental tools people have developed for bringing order to those materials and when and why those tools are effective.
   - perhaps that sounds academic and abstract. Here are some examples:
   - most programmers are not aware that the terminal and the shell are two different things.
   - most programmers are not aware that running a shell command is not the same thing as invoking a program via `fork` and `exec`.
