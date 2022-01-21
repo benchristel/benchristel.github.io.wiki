@@ -1,4 +1,4 @@
-A unit test is a type of [[Formal|FormalTest]] [[AutomatedTest]] in which the test [[Routine]] directly invokes the code under test (as opposed to interacting with the system through a [[UI]] or an [[API]]). Unit tests are thus usually written in the same language as the code under test.
+A unit test is a type of [[Formal|FormalTest]] [[AutomatedTest]] in which the test [[Routine]] runs in the same process as the code under test and invokes it directly, without intermediary third-party code (as opposed to interacting with the system through a [[UI]] or an HTTP [[API]]). Unit tests are thus usually written in the same language as the code under test.
 
 ## Other definitions
 
