@@ -1,0 +1,1 @@
+If there seems to be a conflict between two things or concerns at the level of the hierarchy you're currently considering, try going up a level. There may be a higher-level way of structuring the solution that makes the conflict disappear.
