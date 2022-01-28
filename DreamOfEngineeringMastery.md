@@ -1,4 +1,4 @@
-Elsewhere, I wrote this:
+[Elsewhere](https://github.com/software-patterns/workshop/blob/master/patterns/test-loving-architecture.md), I wrote this:
 
 > To build steadily on our abilities, step by step: that is the goal of engineering.
 
