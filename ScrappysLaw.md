@@ -145,6 +145,10 @@ or perhaps introducing a real `Url` class with a `toString` method, if you truly
 
 (note that when I say "experts" and "beginners" here, I'm describing people's level of familiarity _with one particular codebase_, not their general level of programming knowledge. Expert _programmers_ know well enough to call things what they are and can prevent this problem from arising ;)
 
+### Design Orthogonal Interfaces
+
+In an orthogonal design, every feature has exactly one, cohesive effect. Designing interfaces this way maximizes the chance that the system will be able to adapt gracefully to new and unforeseen user needs, because user actions taken under Scrappy's Law will not have undesired side effects.
+
 ### Don't Add Unnecessary Design Elements
 
 So far I've been talking about Scrappy's Law as though it only starts working once a system has been designed, built, and deployed. But it is useful to keep the law in mind when designing a system, too, to avoid adding extraneous features.
