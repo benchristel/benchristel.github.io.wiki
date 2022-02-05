@@ -4,6 +4,14 @@ Scrappy's Law says:
 
 > Things eventually get used just for their inherent properties and effects, without regard for their intended purpose.
 
+## Examples from software history
+
+> I insisted `SIGUSR1` and `SIGUSR2` be invented for BSD. People were grabbing system signals to mean what they needed them to mean for IPC, so that (for example) some programs that segfaulted would not coredump because `SIGSEGV` had been hijacked.
+>
+> This is a general principle — people will want to hijack any tools you build, so you have to design them to either be un-hijackable or to be hijacked cleanly. Those are your only choices.
+>
+> —[[KenArnold]] in [[TheArtOfUnixProgramming]]
+
 ## Examples from popular culture
 
 - https://xkcd.com/1172/
