@@ -61,7 +61,7 @@ I agree that we should always remain focused on the attributes of software that 
 - they're wrong about how much complexity they can handle.
 - they have low standards for comprehensibility and their own confidence in the code. "I tried it and it worked" is the industry standard level of pre-release software verification.
 - they are wrong about what makes code easy to understand.
-  - e.g. they split complex code up into functions that look superficially simple but really just obfuscate the complexity for anyone who is actually trying to understand what's going on.
+  - e.g. they split complex code up into functions that look superficially simple but really just obfuscate the complexity for anyone who is actually trying to understand what's going on (e.g. the [[IdeaFragment]] anti-pattern)
   - they don't know about [[ScrappysLaw]].
 - they are wrong about what the most important activity of software development is—the part that's costly, but valuable.
   - it's not typing code
