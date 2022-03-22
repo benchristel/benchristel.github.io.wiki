@@ -2,6 +2,77 @@ This page contains my commentary on ["Where Does Bad Code Come From"](https://ww
 
 ## Summary
 
+### What's wrong with software
+
+Casey outlines several ways in which software has gotten worse over the last few decades:
+
+- Binaries are huge and take forever to build (the example he cites is TensorFlow taking 4 hours to build on a modern machine)
+- Dependency stacks are deep and brittle (imagine the typical NPM project, or a build that must be containerized to work reliably)
+- Code is overly complex and software is slow at doing even simple tasks, like displaying a list of images.
+
+### What isn't wrong with software
+
+Casey makes it clear that it's important to him to fix the problems he outlines, but also disclaims certain things:
+
+- Fixing software's badness won't necessarily help software companies make money, because the bar for competition is so low.
+- Fixing software's badness won't necessarily make software development more enjoyable (or less enjoyable).
+
+His main claim is just that we are underperforming our potential as an engineering discipline. We could be making software
+that is more performant and easier to work with, but we aren't.
+
+### The Training Metaphor
+
+Casey lays the groundwork for the rest of the talk by establishing a couple metaphors for software development.
+The first metaphor is what I'll call the "training metaphor", which describes how people learn to write code.
+
+He says that learning to code requires two things: you have to learn to type syntactically valid programs into the
+computer, and you have to learn to filter out programs that are "bad" (won't work, don't do anything useful, etc.)
+That is, much like training an AI, you need to train your generator function (which writes programs) and your fitness
+function (which evaluates programs). By writing programs and seeing them work (or not work) you get feedback that
+gradually improves these two functions until you're an expert programmer.
+
+### The Exploration Metaphor
+
+The second metaphor in the talk describes the experience of writing large, complex software systems. Casey likens
+software development to exploration in unfamiliar terrain. Explorers have a goal, perhaps a map, perhaps tools like
+a compass. Armed with these, they try to reach their destination. This is an iterative process: you don't know the
+exact route in advance, so you set out in what you hope is the right direction, constantly checking your tools and
+your map to see how you're doing. You may get lost and have to backtrack. Sometimes the route seems impassable.
+Sometimes you get hopelessly lost and the project fails.
+
+### Criticism of software design heuristics
+
+With these metaphors established, Casey critiques popular software design heuristics (he picks on [[SOLID]] especially).
+He says these heuristics train our filter function to pattern-match on things that don't actually matter. When we
+evaluate whether code conforms to the SOLID principles, we aren't directly evaluating useful properties like readability,
+maintainability, or performance. We're evaluating proxies that _might sometimes_ align with these goals.
+
+He likens this to giving our metaphorical explorers tools that won't actually help them navigate. Instead of a map and
+a compass, we give them a hammer and a ruler.
+
+He also criticizes SOLID for not stating what measurable outcome it's trying to achieve (personally, I think he overstates
+this case, as proponents of SOLID talk about readability, maintainability, and testability a lot). He suggests that
+we ought to measure the things we want, like execution performance and development time, and adjust our approach
+to optimize those metrics.
+
+### A better set of criteria
+
+Though he claims not to like catchy acronyms, Casey comes up with a pretty good one: WARMED. This stands for the properties
+good code should have, the ones he says we should explicitly seek. WARMED is a list of things you should be able to
+do with code:
+
+- Write
+- Agree (on what it should look like)
+- Read
+- Modify
+- Execute (Casey focuses on execution speed)
+- Debug
+
+He argues that this is better than SOLID because these are things we actually want to do with code, and moreover, they're
+measurable: we can measure how long it takes to write code, modify it, agree on it, read it, run it, or debug it.
+
+### Conclusion
+
 The main point of the talk is that software development approaches are often [[CargoCult]]s that have little to no leverage against the goals the software is trying to achieve (e.g. correctness, performance, maintainability). The main example given is that engineers misapply the [[SOLID]] principles in ways that do nothing to help the software project achieve its goals. Casey's proposal is that we should measure the desired outcomes and optimize our approaches toward those metrics.
 
 ## Commentary
