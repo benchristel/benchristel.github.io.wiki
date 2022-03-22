@@ -1,4 +1,4 @@
-SOLID is an acronym coined by [[RobertCMartin]]. It is a set of [[Principle]]s to guide [[ObjectOriented]] software design.
+SOLID is an acronym coined by [[RobertCMartin]]. It is a set of [[Principle]]s to guide [[ObjectOriented|ObjectOrientedProgramming]] software design.
 
 Here is my rephrasing/summary of the principles:
 
