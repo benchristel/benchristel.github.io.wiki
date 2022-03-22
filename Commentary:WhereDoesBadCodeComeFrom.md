@@ -57,7 +57,7 @@ to optimize those metrics.
 
 ### A better set of criteria
 
-Though he claims not to like catchy acronyms, Casey comes up with a pretty good one: WARMED. This stands for the properties
+Though he claims not to like catchy acronyms, Casey comes up with a pretty good one: [[WARMED]]. This stands for the properties
 good code should have, the ones he says we should explicitly seek. WARMED is a list of things you should be able to
 do with code:
 
