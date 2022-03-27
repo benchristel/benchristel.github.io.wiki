@@ -19,7 +19,7 @@ For example, consider the following procedure call:
 users = database.findUsersWithPostsInLast10Days()
 ```
 
-Some programmers call this an "abstraction" owing to the fact that it "hides implementation details". But this is *not* an abstraction: it generalizes nothing (since it takes no parameters); it merely abbreviates. The name of the procedure contains exactly the same information (we hope) as its implementation. If we don't want to read the implementation, hope is indeed our only option. The interface is opaque and provides no insight into its inner workings.
+Some programmers call this an "abstraction" because it "hides implementation details". But this is *not* an abstraction: it generalizes nothing (since it takes no parameters); it merely abbreviates. The name of the procedure contains exactly the same information (we hope) as its implementation. If we don't want to read the implementation, hope is indeed our only option. The interface is opaque and provides no insight into its inner workings.
 
 Contrast with this interface:
 
