@@ -6,4 +6,6 @@ It is a commonplace that software built by waterfall methods tends to be late, s
 
 What we miss is the ubiquitous fact that _buildings_ constructed by waterfall methods suffer from exactly the same deficiencies. We tend to forget this because these buildings are, almost without exception, the places that make up the landscape of our daily lives.
 
-The architect-builder [[ChristopherAlexander]] argues that agile methods of construction have been the norm for millenia, in virtually every culture, and that it is only the strange attitudes of Taylorism, mechanization, and "scientific" planning that developed in the 20th century that have alienated us from from what is actually the most obvious way of building something: repeated small steps of alternating design, experiment, and modification. And he has actually successfully built large projects using agile methods.
+The architect-builder [[ChristopherAlexander]] argues that agile methods of construction have been the norm for millenia, in virtually every culture, and that it is only the strange attitudes of Taylorism, mechanization, and "scientific" planning that developed in the 20th century that have alienated us from from what is actually the most obvious way of building something: repeated small steps of alternating design, experiment, and modification. He has actually successfully built large projects using agile methods—for example, a high school campus in Japan.
+
+See also: https://news.lettersofnote.com/p/nirvana?s=r
