@@ -4,13 +4,23 @@ Scrappy's Law says:
 
 > Things eventually get used just for their inherent properties and effects, without regard for their intended purpose.
 
-## Examples from software history
+## Examples from history
+
+### Unix Signals
 
 > I insisted `SIGUSR1` and `SIGUSR2` be invented for BSD. People were grabbing system signals to mean what they needed them to mean for IPC, so that (for example) some programs that segfaulted would not coredump because `SIGSEGV` had been hijacked.
 >
 > This is a general principle — people will want to hijack any tools you build, so you have to design them to either be un-hijackable or to be hijacked cleanly. Those are your only choices.
 >
 > —[[KenArnold]] in [[TheArtOfUnixProgramming]]
+
+### Apollo 13
+
+Scrappy's Law saves lives:
+
+![Gene Kranz: "I don't care about what anything was DESIGNED to do. I care about what it CAN do."](https://user-images.githubusercontent.com/693920/162485354-ec5cf091-6880-4a21-bf01-c4a736999f8b.png)
+
+TODO: rename this page to Kranz's Law.
 
 ## Examples from popular culture
 
