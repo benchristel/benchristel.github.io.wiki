@@ -6,7 +6,7 @@ One way of classifying bugs is by cause. The three main causes are **slips**, **
 
 | cause      | net cost to fix | tax on dev. | cure |
 | ---------- | --------------- | ----------- | ---- |
-| slip       | low             | medium      | code review, type checking, TDD, linters |
+| slip       | low             | medium      | pairing, code review, type checking, TDD, linters |
 | misfeature | low             | low         | user research, user testing |
 | blunder    | high            | high        | (unknown) |
 
