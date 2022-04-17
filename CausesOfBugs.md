@@ -1,6 +1,6 @@
 Our job as programmers is to shape a software [[System]]'s [[Behavior]].
 
-A [[Bug]] is an observed delta between the desired behavior and the actual behavior.
+A [[Bug]] is an observed delta between the intended or expected behavior and the actual behavior.
 
 One way of classifying bugs is by cause. The three main causes are **slips**, **misfeatures**, and **blunders**. These three causes produce bugs with different cost profiles.
 
