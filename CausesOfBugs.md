@@ -37,10 +37,38 @@ A _blunder_ is a mistake made by guessing—making a decision and forging ahead 
 - I can hope that my reviewers (who understand the code better than I do) will catch any problems. 
 - YOLO!
 
-The user-facing problems caused by blunders are not necessarily worse than those caused by slips. However, blunders are extremely dangerous because they indicate that the system has begun to escape the programmers' intellectual grasp. Blunders are often very hard to identify and fix, because by definition they happen in systems where the programmers don't really understand what the code is supposed to do. The mark of a blunder is that when you see its symptom, you can't tell if the behavior is intentional or not.
+The "root causes" of blunders, therefore, are:
 
-Blunders impose a significant tax on development. Surprising behaviors lead to "did I break that?" moments when you're implementing a new feature. When it is not clear whether the blundered behavior is intentional, [[ChestertonsFence]] comes into play: the safe thing to do is preserve the behavior exactly as it is. This hampers refactoring and thus makes it harder to evolve the codebase.
+- Economic pressures: Programmers gotta get paid to eat to live. We have to ship in a limited amount of time, and we have to ship _this_ feature.
+- Duct tape: previous programmers solved problems at the machine level, not at the semantic level. ("If I just add a variable here and store the previous result of X(Y(Z)) in it, it'll have the value I need to pass to Q when P happens"). This very quickly leads to fragile, incomprehensible code.
+- The fog of war: library authors don't know all the needs of their clients. Clients don't know all of the library's behaviors. Programmers of a system don't know all of the users' needs.
+- The programmers lack a coherent theory of the program, in the sense of [[ProgrammingAsTheoryBuilding]]
 
-The implementation and use of libraries that don't conform to a well-defined specification (like JSON or HTTP) often leads to blunders. The library authors can't foresee all the situations in which their library will be used, so they guess at what it should do in certain cases. Library users don't have a comprehensive understanding of the library's behavior, so they guess that it will probably just work for their use case.
+The user-facing problems caused by blunders are not necessarily worse than those caused by slips. However, blunders are extremely dangerous because they indicate that the system has begun to escape the programmers' intellectual grasp. Blunders are often very hard to identify and fix, because by definition they happen in systems where the programmers don't really understand what the code is supposed to do. The mark of a blunder is that when you see its symptom, you can't tell if the behavior is intentional or not. Similarly, when you look at blundered code, you can't tell if the code really needs to be that way or not.
 
-Finding a cure for blunders is the subject of my current research (2022).
+Examples of blunders:
+
+- When I needed to add a feature to a JS build pipeline (deploying to a non-root directory of the web server),
+  I blindly copy-pasted webpack config from a stack overflow, hoping it would "just work" for my codebase. Webpack has a zillion
+  config options—how could I understand them all? Luckily, I quickly discovered a case where the config didn't work, so I was able to
+  revert my change. If the change had lived longer, future programmers might have been inclined to work around the problems it caused
+  rather than revert it.
+- Denormalized data has led to blunders—as different programmers use different facets of the data representation. Subtle inconsistencies in the data can lead to surprising behaviors.
+- A very stateful, railroaded UX combined with data denormalization blunders led to users getting their accounts stuck in a mode they should not have been in.
+
+Blunders impose a significant tax on development. Surprising behaviors lead to "did I break that?" moments when you're implementing a new feature. When it is not clear whether blundered code is intentional, [[ChestertonsFence]] comes into play: the safe thing to do is preserve the code exactly as it is, working around any problems it might cause with more code. This hampers refactoring and bloats the code, and thus makes it harder to evolve the codebase.
+
+The implementation and use of libraries that don't conform to a well-defined specification (like JSON or HTTP) often lead to blunders. The library authors can't foresee all the situations in which their library will be used, so they guess at what it should do in certain cases. Library users don't have a comprehensive understanding of the library's behavior, so they guess that it will probably just work for their use case.
+
+### Cures
+
+Finding a cure for blunders is the subject of my current research (April 2022).
+
+We might be able to directly counter the root causes listed above:
+
+- Economic pressures: Reduce schedule pressure by continuously re-estimating and replanning ([[IterationPlanningMeeting]]).
+- Duct tape: teach people how to program???
+- The fog of war: insist on simple libraries, preferably ones that implement a well-known specification. Shun big, complicated
+  tools with opaque, bespoke interfaces. Test and document library code you write clearly and thoroughly, revealing "implementation
+  details" like platform dependencies where appropriate; if you can't do that, write a different library.
+- Programming as theory building: Develop a pattern language with your team? Use it to describe your architecture.
