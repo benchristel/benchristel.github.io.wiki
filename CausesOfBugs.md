@@ -33,10 +33,14 @@ A _blunder_ is a mistake made by guessing—making a decision and forging ahead 
 - I have to implement this feature.
 - I'm working in a 100,000-line codebase, of which I understand very little.
 - I can't take the time to actually understand how it all works (and it might simply be beyond human comprehension).
-- The change I've made seems to work for the cases I've tested (though I don't know what else it might break).
+- The change I've made seems to work for the cases I've tested (though I don't know what other features it might break, or what use cases it might fail to account for).
 - I can hope that my reviewers (who understand the code better than I do) will catch any problems. 
 - YOLO!
 
-The user-facing problems caused by blunders are not necessarily worse than those caused by slips. However, blunders are extremely dangerous because they indicate that the system has begun to escape the programmers' intellectual grasp. Blunders are often very hard to identify and fix, because by definition they happen in systems where the programmers don't really understand what the code is supposed to do.
+The user-facing problems caused by blunders are not necessarily worse than those caused by slips. However, blunders are extremely dangerous because they indicate that the system has begun to escape the programmers' intellectual grasp. Blunders are often very hard to identify and fix, because by definition they happen in systems where the programmers don't really understand what the code is supposed to do. The mark of a blunder is that when you see its symptom, you can't tell if the behavior is intentional or not.
+
+Blunders impose a significant tax on development. Surprising behaviors lead to "did I break that?" moments when you're implementing a new feature. When it is not clear whether the blundered behavior is intentional, [[ChestertonsFence]] comes into play: the safe thing to do is preserve the behavior exactly as it is. This hampers refactoring and thus makes it harder to evolve the codebase.
+
+The implementation and use of libraries that don't conform to a well-defined specification (like JSON or HTTP) often leads to blunders. The library authors can't foresee all the situations in which their library will be used, so they guess at what it should do in certain cases. Library users don't have a comprehensive understanding of the library's behavior, so they guess that it will probably just work for their use case.
 
 Finding a cure for blunders is the subject of my current research (2022).
