@@ -40,11 +40,18 @@ A _blunder_ is a mistake made by guessing—making a decision and forging ahead 
 The "root causes" of blunders, therefore, are:
 
 - Economic pressures: Programmers gotta get paid to eat to live. We have to ship in a limited amount of time, and we have to ship _this_ feature.
-- Duct tape: previous programmers solved problems at the machine level, not at the semantic level. ("If I just add a variable here and store the previous result of X(Y(Z)) in it, it'll have the value I need to pass to Q when P happens"). This very quickly leads to fragile, incomprehensible code.
+- Duct tape / Reductionism: previous programmers solved problems at the machine level, not at the semantic level. ("If I just add a variable here and store the previous result of X(Y(Z)) in it, it'll have the value I need to pass to Q when P happens"). This very quickly leads to fragile, incomprehensible code.
 - The fog of war: library authors don't know all the needs of their clients. Clients don't know all of the library's behaviors. Programmers of a system don't know all of the users' needs.
 - The programmers lack a coherent theory of the program, in the sense of [[ProgrammingAsTheoryBuilding]]
 
-The user-facing problems caused by blunders are not necessarily worse than those caused by slips. However, blunders are extremely dangerous because they indicate that the system has begun to escape the programmers' intellectual grasp. Blunders are often very hard to identify and fix, because by definition they happen in systems where the programmers don't really understand what the code is supposed to do. The mark of a blunder is that when you see its symptom, you can't tell if the behavior is intentional or not. Similarly, when you look at blundered code, you can't tell if the code really needs to be that way or not.
+The user-facing problems caused by blunders are not necessarily worse than those caused by slips. However, blunders are a warning sign of two dangerous trends:
+
+- The system has begun to escape the programmers' intellectual grasp
+- There are economic pressures that prevent the programmers from regaining their grasp on the system
+
+The trouble with blunders, compared to slips and misfeatures, is that while slips and misfeatures can be caught by creating and tightening feedback loops, blunders are often committed intentionally, as a strategic gamble, because there seems to be no better option. If a slip comes up in a retrospective, there are time-tested remedies the team can apply: more pairing, more rigorous testing, etc. Same with misfeatures: the team can commit to doing more user testing earlier in the process. But when the team realizes they've made a blunder, there is no clear path to prevent it from happening again. In retrospect, it seems that there was no feasible better option.
+
+Blunders are often very hard to identify and fix, because by definition they happen in systems where the programmers don't really understand what the code is supposed to do. Often, when you see the symptom, you can't tell if the behavior is intentional or not. Similarly, when you look at blundered code, you can't tell if the code really needs to be that way or not.
 
 Examples of blunders:
 
