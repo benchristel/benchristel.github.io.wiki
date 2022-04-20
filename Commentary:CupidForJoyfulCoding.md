@@ -18,9 +18,9 @@ I wish he'd gone into more detail about what he means by "dependency". Is he jus
 To achieve this serendipity, you must understand [[ScrappysLaw]]. "Intention-revealing" presumably means naming things after their inherent properties and effects—not what they're used for.
 
 ## Unix Philosophy
-Dan equates the "Unix Philosophy" with "many small programs that each do one thing well". But the Unix Philosophy actually covers many more topics—at least the C, U, and P of CUPID. See http://www.catb.org/esr/writings/taoup/html/ch01s06.html
+Dan equates the "Unix Philosophy" with "many small programs that each do one thing well". But the Unix Philosophy actually covers many more topics—at least the C, U, P, and I of CUPID. See http://www.catb.org/esr/writings/taoup/html/ch01s06.html
 
-(interestingly, Unix may be opposed to the "Idiomatic" property: see the "Rule of Diversity". AFAIK it's largely silent on whether code should be domain-based—probably because the Unix Philosophy is the brainchild of systems programmers, not app programmers).
+(AFAIK the Unix Philosophy is largely silent on whether code should be domain-based—probably because it is the brainchild of systems programmers, not app programmers.)
 
 > “doing one thing well” is an outside-in perspective; it is the property of having a specific, well-defined, and comprehensive purpose
 
