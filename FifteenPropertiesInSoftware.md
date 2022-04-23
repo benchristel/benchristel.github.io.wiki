@@ -162,7 +162,42 @@ To make each piece of a program coherent, we sometimes have to stitch them toget
 No matter how good our type system is, there will be invariants it can't express, so we have to have a few runtime assertions.
 These "holes" in a program's fabric are unavoidable, but by choosing where to put them we can keep the program intelligible.
 
-### Shallow Hierarchy
+### 12. Echoes
+
+self-similarity at different levels of scale
+
+- services -> objects
+- computers -> objects
+- processes -> coroutines
+- APIs -> APIs
+
+### 12. Echoes
+
+### 13. The Void
+
+> differentiation of minor systems almost always occurs in relation to the "quiet" of some larger and more stable system.
+
+Innovation blooms when programming languages, operating systems, and other platforms change slowly, and are unopinionated, quiet, and "empty".
+
+### Simplicity and Inner Calm
+
+[[OccamsRazor]]
+
+Unnecessary distinctions should be removed.
+
+Code should not be duplicated.
+
+Data should be normalized.
+
+When data is normalized, simple, unduplicated code arises without effort.
+
+### 15. Not-Separateness
+
+Programs interact with other systems, both at runtime and during development. A library that flouts the norms of its programming language won't see much use, simply because it doesn't fit with the programs that exist or the mindset of the people working on them. Programs need not only to be comprehensible in the abstract but to be comprehensible through the tools (e.g. editors, debuggers) that programmers are actually using.
+
+## A couple more programming-specific ones:
+
+### 16. Shallow Hierarchy
 
 levels of scale really applies to code that we can see or at least comprehend all at once, laid out in front of us.
 
@@ -170,42 +205,11 @@ hierarchies should be no deeper than necessary
 - group data in structs—only when fields are present or absent together (when one would make no sense without the others)
 - refactor to flatten call hierarchies. Deep hierarchies are hard to read, hard to follow.
 
-### Orthogonal Representation
+### 17. Orthogonal Representation
+
 type-driven design
 orthogonal APIs
 orthogonal UX (not railroaded)
-
-### Echoes
-self-similarity at different levels of scale
-services -> objects
-computers -> objects
-processes -> coroutines
-APIs -> APIs
-
-### The Void
-in a good design, emptiness becomes interesting and powerful. Functions like `noop` and `identity`  are useful and actually used; `null` means something; the null object pattern may be used. An implementation of an interface with trivial methods may be good for something.
-
-`echo` by itself, seems so trivial as to be nearly useless. But it's useful not only for printing output in scripts but for creating a file containing text typed on the command line: `echo contents > /tmp/foo`
-
-`/dev/null`
-
-### Simplicity and Inner Calm
-
-[[OccamsRazor]]
-
-Unix's Rule of Silence. Often the best thing to say is nothing.
-
-When data is normalized, the right algorithms arise without effort.
-
-Distinctions should only be introduced when they are a net help.
-
-This is not a call to austere minimalism: including everything that helps is just as important as leaving out what doesn't.
-
-### Roughness
-
-
-### Not-Separateness
-Programs interact with other systems, both at runtime and during development. A library that flouts the norms of its programming language won't see much use, simply because it doesn't fit with the programs that exist or the mindset of the people working on them. Programs need not only to be comprehensible in the abstract but to be comprehensible through the tools (e.g. editors) that programmers are actually using.
 
 ## These are descriptive, not prescriptive
 
