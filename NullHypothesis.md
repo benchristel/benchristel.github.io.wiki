@@ -64,6 +64,19 @@ Lifespan
    |0 1  2  3  4  5  6  7  8
 ```
 
+If we were to encode our theory as JavaScript, it might look something like this:
+
+```js
+const C1 = // ... some constant to make our function fit the data
+const C2 = // ... some constant to make our function fit the data
+function lifespanIncrease(cupsOfCoffee) {
+  if (cupsOfCoffee < 7) {
+    return C1 * cupsOfCoffee
+  }
+  return C2 * -cupsOfCoffee
+}
+```
+
 We now have a fairly detailed picture of the relationship between coffee and life expectancy—but, crucially, no more detailed than is supported by the data.
 
 ## Example from Software Testing
