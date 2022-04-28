@@ -173,8 +173,6 @@ self-similarity at different levels of scale
 - processes -> coroutines
 - APIs -> APIs
 
-### 12. Echoes
-
 ### 13. The Void
 
 > differentiation of minor systems almost always occurs in relation to the "quiet" of some larger and more stable system.
