@@ -20,7 +20,7 @@ The database is the core of the application; the other parts refer to it (often 
 
 In a [[FunctionalCoreImperativeShell]] architecture, the center is the domain model, expressed as data types and the operations on those types. Interactions with the database happen on the periphery.
 
-The domain model is the center of the application; the other parts refer to it and support it and serve it. If everything else were lost and only the domain model survived, the software would still retain a degree of its wholeness. But lose the domain model, and nothing else makes sense.
+The domain model is the center of the application; the other parts refer to it and support it and serve it. If everything else were lost and only the domain model survived, the software would still retain a degree of its wholeness. You could still use the domain model for stuff, if you happened to have data to feed it. But lose the domain model, and nothing else makes sense.
 
 In [Druthers 3.0](https://druthers.app), Gavin and I made a CRDT model the center of the program. Other parts of the program are, by necessity, acutely aware of the details of this model and the valid ways of interacting with it. Despite this arguable compromise of the design (OO proponents would probably like the data representation to be a bit more isolated from its clients) the program is extremely robust in the ways we wanted it to be; there are no race conditions that lead to bad states, which is an important property for a peer-to-peer, offline-first app to have.
 
