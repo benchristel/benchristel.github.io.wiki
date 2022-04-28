@@ -4,7 +4,7 @@ See also the page on [[Center]]s.
 
 ### 1. Levels of Scale
 
-token -> statement -> routine -> class -> module
+token -> statement -> [[Routine]] -> class -> module
 
 ### 2. Strong Centers
 
@@ -22,16 +22,18 @@ In a [[FunctionalCoreImperativeShell]] architecture, the center is the domain mo
 
 The domain model is the center of the application; the other parts refer to it and support it and serve it. If everything else were lost and only the domain model survived, the software would still retain a degree of its wholeness. You could still use the domain model for stuff, if you happened to have data to feed it. But lose the domain model, and nothing else makes sense.
 
-In [Druthers 3.0](https://druthers.app), Gavin and I made a CRDT model the center of the program. Other parts of the program are, by necessity, acutely aware of the details of this model and the valid ways of interacting with it. Despite this arguable compromise of the design (OO proponents would probably like the data representation to be a bit more isolated from its clients) the program is extremely robust in the ways we wanted it to be; there are no race conditions that lead to bad states, which is an important property for a peer-to-peer, offline-first app to have.
+In [Druthers 3.0](https://druthers.app), [[GavinMorgan]] and I made a CRDT model the center of the program. Other parts of the program are, by necessity, acutely aware of the details of this model and the valid ways of interacting with it. Despite this arguable compromise of the design (OO proponents would probably like the data representation to be a bit more isolated from its clients) the program is extremely robust in the ways we wanted it to be; there are no race conditions that lead to bad states, which is an important property for a peer-to-peer, offline-first app to have.
 
 ### 3. Boundaries
 
 > the boundary must at the same time be distinct from the center being bounded, must keep this center distinct and separate from the world beyond it, and yet also have the capacity of uniting that center with the world beyond the boundary. Then the boundary both unites and separates. In both ways, the center that is bounded becomes more intense.
 
-anti-corruption layer
-parse, don't validate
-functional core, imperative shell
-interfaces, dependency inversion
+Examples of boundaries in software:
+
+- [[AntiCorruptionLayer]]
+- [[ParseDontValidate]]
+- [[FunctionalCoreImperativeShell]]
+- [[Interface]]s, [[DependencyInversion]]
 
 Code is intensified by the boundary because then it can have better shape: a more cohesive purpose, uncontaminated by the concerns of things external to itself. But the boundary is also quite literally the thing that connects the bounded code to the world outside.
 
