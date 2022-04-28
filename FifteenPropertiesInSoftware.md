@@ -54,7 +54,7 @@ data is as coherent as the code that processes it. The code becomes _more_ coher
 In [[TestDrivenDevelopment]], the rhythm of writing a test and then writing the code to make it pass repeats and
 alternates. Either the tests or the code can be viewed as primary; both are strong centers.
 
-This property seems like a special case of Positive Space (below). Repetition happens no matter what we do; it becomes
+This property seems like a special case of Positive Space (below). Repetition is inevitable; it happens whenever it is necessary. It becomes
 _Alternating_ Repetition only when both alternating sequences of centers are positive.
 
 ### 5. Positive Space
