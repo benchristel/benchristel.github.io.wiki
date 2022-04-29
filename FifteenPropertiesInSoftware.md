@@ -57,7 +57,7 @@ Code is intensified by the boundary because then it can have better shape: a mor
 
 I honestly am not completely sure how Alexander's words above about uniting and separating apply to art and architecture. But I am very sure that they apply to software.
 
-Shared boundary object — Tracker backlog (cite Todd's research)
+[[ToddSedano]] et al. theorize that a product backlog in a software project is "a [boundary object](https://en.wikipedia.org/wiki/Boundary_object) that helps bridge the gap between the processes of generating user stories and realizing them in working code". https://works.bepress.com/cecile_peraire/43/
 
 ### 4. Alternating Repetition
 
