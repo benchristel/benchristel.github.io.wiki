@@ -1,0 +1,95 @@
+{
+  "main": {
+    "id": "4b6281ced10f83ca",
+    "type": "split",
+    "children": [
+      {
+        "id": "481213b90990ecba",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "FifteenPropertiesInSoftware.md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7a38c685aa53cb2b",
+    "type": "split",
+    "children": [
+      {
+        "id": "94ff404c1a99b1eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f43a4fe12186b12c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "7736df2647debe9b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c35555529a51851a",
+    "type": "split",
+    "children": [
+      {
+        "id": "d158b2914d3fcc16",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4e891c1d3434fcaf",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "FifteenPropertiesInSoftware.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "481213b90990ecba",
+  "lastOpenFiles": [
+    "FifteenPropertiesInSoftware.md",
+    "5Responses.md"
+  ]
+}
