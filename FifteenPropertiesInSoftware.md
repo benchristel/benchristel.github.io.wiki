@@ -4,7 +4,25 @@ See also the page on [[Center]]s.
 
 ### 1. Levels of Scale
 
-token -> statement -> [[Routine]] -> class -> module
+Every program in a modern high-level language has levels of scale. Often, there are six or seven levels:
+
+- tokens
+- statements
+- blocks
+- [[Routine]]s
+- classes
+- modules
+- architectural layers
+
+For the levels of scale to work well together, and support each other, the jumps in grain size between them must not be too large. Ratios of between 3:1 and 5:1 are often considered healthy (the phrase "methods should be no more than five lines long" is an oft-repeated software design trope). A line should have a handful of tokens; a method a handful of lines; a class a handful of methods. This is necessary, I think, for us to be able to comprehend the relationship of each whole with its parts—indeed, for us to be able to see it as a _whole_ at all, rather than just an assortment of parts.
+
+An interesting consequence of this constraint on grain size ratios is that it constrains how large the _program_ can be and remain comprehensible. There are various ways to fudge the numbers, but it seems to me that an architectural layer maxes out at around 10,000 lines. If we divide our applications into infrastructure, domain, business, and UI layers, that means the maximum size of a program is around 40,000 lines. This aligns with my experiences of working on programs around that size: 40,000 lines is about as much as I can comprehend.
+
+40,000 lines may seem like a cruelly tight constraint, but I believe this constraint is actually set by what the _user_ can mentally model. That is, 40,000 lines is the maximum size of a program that can effectively serve one person or one use case. I hypothesize that when a program grows beyond this threshold, its users will inevitably find its behavior inscrutable. The threshold precedes the design of languages and programs, not the other way around. That is, our programming languages have developed levels of scale _so that_ we can write 40,000-line programs, which is why we usually see languages with ~6 levels of scale rather than 3 or 12.
+
+Note that the 40,000-line constraint does not apply when several orthogonal programs are composed together. For example, an IDE consists of many mostly-independent pieces: an editor, a syntax highlighter, a terminal emulator, a file browser. Each of these might be 40,000 lines. The whole remains human-scaled because the user does not have to comprehend how these different parts interact. They _don't_ interact, except through the user.
+
+Sometimes, not being able to see the forest for the trees is a good thing. A tree has a maximum size; a forest does not. We need forests, and things that are at the scale of forests, but we have to take them one tree at a time.
 
 ### 2. Strong Centers
 
