@@ -1,4 +1,4 @@
-A fake is a type of [[TestDouble]] that implements the same [[BehavioralContract]] as the object used in production. Because the fake behaves like the real thing, it lets us avoid the problem of [[Mock]]s that do not behave realistically and thus give false confidence that the code under test is working as intended.
+A fake is a type of [[TestDouble]] that implements the same [[BehavioralContract]] as the object used in production. Because the fake behaves like the real thing, it lets us avoid the problem of [[Mock]]s that do not behave realistically and thus give false confidence that the code under test will work in production.
 
 ## Example
 
