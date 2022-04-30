@@ -11,7 +11,18 @@ Contract tests have many of the same benefits as [[IntegrationTest]]s, since the
 J.B. Rainsberger uses the term "contract test" to refer to a suite of test cases that one can run against any object to validate that it correctly implements an interface. However, my impression from reading J.B.'s blog is that he stops short of actually running the contract
 tests against his test doubles, because he doesn't build test doubles that correctly implement interfaces—he just uses mocks and stubs.
 
-His solution to this is, apparently, to manually verify that every interaction he programs into a mock or stub has a corresponding contract test that runs against the real implementation. So, borrowing from [his `countWords` example](https://blog.thecodewhisperer.com/permalink/a-real-life-contract-test), if he wants to write a test for an editor plugin that calls `countWords`, he does something like this:
+> Unfortunately, it remains possible to write a contract test that contradicts a collaboration test. It remains possible to change a stub or an expectation or a spy or a mock and not notice that the new behavior doesn’t match the contract tests. It seems that this doesn’t fix the drifting test doubles problem after all. So what do I do? Who tests the contract tests?
+>
+> https://blog.thecodewhisperer.com/permalink/who-tests-the-contract-tests
+
+His solution to this is, apparently, to manually verify that every interaction he programs into a mock or stub has a corresponding contract test that runs against the real implementation.
+
+> - Match the stubs in your collaboration tests to “assert equals” checks in your contract tests.
+> - Match the expectations in your collaboration tests to actions in your contract tests.
+> - Writing code “client-first” means writing collaboration tests and building the test list for the contract tests associated with the next layer.
+> - Writing code “supplier-first” risks the Chunnel Problem: not knowing that you’ve built enough of the right things and only enough of the right things until you try to connect it to some clients; therefore, when in doubt, write code client-first.
+
+So, borrowing from [his `countWords` example](https://blog.thecodewhisperer.com/permalink/a-real-life-contract-test), if he wants to write a test for an editor plugin that calls `countWords`, he does something like this:
 
 ```javascript
 // pseudocode
