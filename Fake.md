@@ -17,4 +17,4 @@ We can run the same suite of [[ContractTest|ContractTesting]]s against the real 
 
 ## Naming
 
-I don't really like the name "fake", because the key difference between fakes and other types of test doubles is that fakes are more "real" than the others. A "fake" implementation of an interface is, ideally, a real, working implementation that you could use in a real, working application.
+I don't really like the name "fake", because the key difference between fakes and other types of test doubles is that fakes are more "real" than the others. A "fake" implementation of an interface is, ideally, a real, working implementation that you could use in a real, working application. I might prefer to call these test doubles "toys" because they are usually small, simplified models of the real thing. However, the name "fake" is widely used, so we're probably stuck with it.
