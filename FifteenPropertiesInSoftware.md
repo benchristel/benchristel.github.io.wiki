@@ -140,7 +140,9 @@ switch someCondition {
 ```
 
 [[KatrinaOwen]] says to make similar things appear similar, so the important differences can stand out.
-Symmetry is what remains when all the unnecessary distinctions have been sublimated away.
+Symmetry is what remains when we make similar things more similar until all the unnecessary distinctions have been sublimated away. As [[ChristopherAlexander]] puts it:
+
+> Complexity (in the bad sense) consists of distinctions which unnecessarily complicate a structure. To get simplicity, on the other hand, we need a process which questions every distinction. Any distinction which is not necessary is removed. To remove a distinction we replace it by a symmetry.
 
 The [[FlockingRules]] work essentially by enhancing latent symmetries in the code until some parts are exactly duplicated; those parts can then be factored out.
 
@@ -148,6 +150,8 @@ The [[FlockingRules]] work essentially by enhancing latent symmetries in the cod
 
 does an interface belong to its caller or its implementer?
 or is it a meeting place for both?
+
+Does data belong to its producer or its consumer? or both?
 
 ### 9. Contrast
 
@@ -169,6 +173,8 @@ When you look at the methods of a class or the functions in a module, there is u
 to private/secondary.
 
 When you read the tests for a module, there is a gradient from error cases to edge cases to central cases.
+
+These gradients exist because of another gradient: human attention, as a function of the position of the scrollbar. We tend to start reading at the top of the file and scan downward. If we can't find what we're looking for, our attention is likely to drift. Good code acknowledges this by putting the stuff people  look for at the top.
 
 ### 11. Roughness
 
