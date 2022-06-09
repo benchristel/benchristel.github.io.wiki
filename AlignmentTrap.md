@@ -1,4 +1,6 @@
-https://sloanreview.mit.edu/article/avoiding-the-alignment-trap-in-it/
+I first heard of the alignment trap from this talk by [[KevlinHenney]]: https://www.youtube.com/watch?v=B3b4tremI5o&t=2500s
+
+Original article: https://sloanreview.mit.edu/article/avoiding-the-alignment-trap-in-it/
 
 ![alignment trap](https://user-images.githubusercontent.com/693920/172750006-34f925da-803f-4450-aa50-554e461d1bcb.png)
 
