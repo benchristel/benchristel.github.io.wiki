@@ -45,4 +45,13 @@ In many cases, the boundaries we draw around components don't exist "out there" 
 
 Depending on the boundaries we choose, the [[Behavior]] of our components may become easier or harder to describe.
 
-For example, suppose we are designing a pocket calculator, and we are considering how to draw the boundary around the core logic of the thing: the component that takes input from the user, remembers the input, does arithmetic, and 
+For example, suppose we are designing a pocket calculator, and we are considering how to draw the boundary around the core logic of the thing: the component that takes input from the user, remembers the input, does arithmetic, and displays the results.
+
+Let's say the calculator is going to use a seven-segment LCD that can display at most 10 digits. Then we can model its output as either:
+
+- the set of segments that are turned on
+- a tuple of 10 digits, the location of the decimal point, and flags for any other special segments (the minus sign, the `E` to indicate overflow)
+
+If we try to give examples of correct [[Behavior]] in terms of the first output model, we're likely to be overwhelmed by the [[AccidentalComplexity]] of the model. Representing the output as a set of LCD segments allows many more possible values than we need, most of which are meaningless garbage. A textual representation of such an output format is almost certain to be illegible.
+
+With the second representation, however, it's much easier to communicate examples of correct [[Behavior]]. It does, however, require that we add a shim to the display to convert our format into one that the physical display understands.
