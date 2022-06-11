@@ -1,0 +1,1 @@
+A **[[Software]] [[System]]** is a set of communicating [[Component]]s (which may be [[Process]]es, [[Service]]s, [[Device]]s, or people), in which some of the components are software.
