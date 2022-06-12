@@ -2,4 +2,4 @@
 
 In [[FifteenFundamentalProperties]], [[ChristopherAlexander]] identifies boundaries as a property of living structure. In that [View](36Views), a boundary is a [[Center]] that supports another by bounding it: both separating it from its [[Context]] and strengthening it by reinforcing its shape.
 
-"Boundaries" is the name of a talk by Gary Bernhardt: https://www.youtube.com/watch?v=yTkzNHF6rMs
+"Boundaries" is the name of a talk by Gary Bernhardt: [[Commentary:Boundaries]]
