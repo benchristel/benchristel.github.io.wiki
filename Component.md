@@ -4,7 +4,7 @@ A **component**, in a [[Model]] of a [[SoftwareSystem]], is a coherent piece of 
 
 Components can be categorized as first-party or third-party. A first-party component of a [[System]] [[Model]] is one that the makers of the model are tasked with designing/building. A third-party component, or [[Collaborator]], is one built by someone else.
 
-When designing the system, we are usually free to design the [[Interaction]]s between first-party and third-party components any way we like (assuming that third-party components can be [[Shim]]med to speak our [[Protocol]]). However, we cannot generally make assumptions about the exact behavior or availability of third-party components; in general we should assume that any sequence of messages that our protocol can represent could be emitted by a third-party component.
+When designing the system, we are usually free to design the [[Interaction]]s between first-party and third-party components any way we like (assuming that third-party components can be [Adapt](Adapter)ed to speak our [[Protocol]]). However, we cannot generally make assumptions about the exact behavior or availability of third-party components; in general we should assume that any sequence of messages that our protocol can represent could be emitted by a third-party component.
 
 For example, suppose we're designing an application that's going to take a search query from the user, call Google Search's REST API, and display the search results. We should assume that all of the following can occur:
 
