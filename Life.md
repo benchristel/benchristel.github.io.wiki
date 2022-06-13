@@ -21,3 +21,5 @@ What is a living thing? What is a person? It seems natural to say that a person 
 The best way I have found to think about living systems is that they are self-sustaining eddies in the "fluid" of matter-imbued space, quite literally just situations where the same patterns of events happen over and over again. Though the physical players are always entering and exiting, the play is always the same.
 
 It is, weirdly, accurate then to say that life is something nonphysical, because patterns have no mass. They can be thought of as pure information. But this does not imply that living things have a disembodied "spirit" or soul; their immaterial patterns are entirely dependent on matter for their existence.
+
+More precisely: living things are [[Center]]s.
