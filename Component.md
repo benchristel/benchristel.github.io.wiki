@@ -15,12 +15,13 @@ For example, suppose we're designing an application that's going to take a searc
 - Google returns a 200 response containing search results, and some extra JSON fields we don't recognize.
 - Google returns some other HTTP status code.
 - Google returns something that isn't a well-formed HTTP response.
+- Google returns nothing at all; our HTTP request simply goes unanswered.
 - Google returns an HTTP response, but &nbsp; v e r y &nbsp;&nbsp;&nbsp; s l o w l y.
 - Google returns an HTTP response, and the body never ends.
 - The TLS handshake fails.
 - The DNS lookup fails.
 
-Our HTTP client will hopefully deal with some of these for us and signal an error somehow. Ideally, we'll only need to handle errors in the protocol that's specific to _our_ application, not errors in the layers below (HTTP, TLS, TCP, etc.)
+Our HTTP client will hopefully deal with some of these for us and signal an error somehow. Ideally, we'll only need to detect errors in the protocol that's specific to _our_ application, not errors in the layers below (HTTP, TLS, TCP, etc.)
 
 But the overall point is, we can't control what third parties do.
 
