@@ -16,3 +16,10 @@ It is arguable whether systems are arbitrary constructs superimposed on a contin
 > —p. 12
 
 This is also true of software: at the [Boundaries](Boundary) between [[Component]]s there is often [[DeepInterlockAndAmbiguity]], and depending on what we're using the model for it may make more sense to associate the boundaries with the form or the context.
+
+Alexander also points out that the form-context division can be applied recursively:
+
+> Indeed, the form itself relies on its own inner organization and on the
+> internal fitness between the pieces it is made of to control its
+> fit as a whole to the context outside.
+> —p. 18
