@@ -1,4 +1,4 @@
-Contract testing is a means of verifying that a [[TestDouble]] adheres to the same [[BehavioralContract]] as the [[UnitOfCode]] it stands in for.
+Contract testing is a means of verifying that a [[TestDouble]] adheres to the same [[BehavioralContract]] as the [[Component]] it stands in for.
 
 The general principle of contract testing is that the same suite of tests ought to pass when run against the production implementation of a system *or* against the [[Fake]] implementation used in testing.
 
