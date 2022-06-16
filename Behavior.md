@@ -14,7 +14,7 @@ To describe a [[Component]]'s behavior, we need to design these aspects of the s
 - The component's [[Collaborator]]s
 - The [[Message]]s exchanged between the component and its collaborators
 
-We have to model the initial state because each [[Interaction]] in the behavior is assumed to start from that state. In simple cases, there is an obvious choice of initial state like "just after a fresh install" or "just after a page reload". But in more complex cases, there may not be an obvious initial state. This isn't really a problem in practice—this formalized description of behavior isn't meant to be directly useful, but to inform other, more practical [[Views|36Views]].
+We have to model the initial state because each [[Interaction]] in the behavior is assumed to start from that state. In simple cases, there is an obvious choice of initial state like "just after a fresh install" or "just after a page reload". But in more complex cases, there may not be an obvious initial state. This isn't really a problem in practice—this formalized description of behavior isn't meant to be directly useful, but to inform other, more practical [Views](36Views).
 
 We have to model the messages because behavior is defined in terms of discrete messages, but reality is analog. I don't know how to talk about behavior in terms of continuous [[Signal]]s—at the very least we need to impose a [[Clock]] to discretize those signals. But more probably we'll want to talk not in terms of voltages on wires, or even in terms of bits, but in terms of more abstract, structured messages, e.g. the members of [[AlgebraicType]]s.
 
