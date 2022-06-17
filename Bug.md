@@ -1,8 +1,8 @@
-A bug in a piece of [[Software]] is a difference between the software's actual [[Behavior]] and some possible behavior that a [[User]] would find more [[Acceptable|Acceptance]].
+A bug in a piece of [[Software]] is a subset of the software's [[Behavior]] that does not help a user.
 
 ## Bugs vs. Features
 
-The difference between a bug and a missing [[Feature]] is that a bug is an [[ErrorOfCommission]]—it is a subset of the actual [[Behavior]] whose member interaction-sequences are not [[Acceptable|Acceptance]]. By contrast, a missing feature is an [[ErrorOfOmission]]. A feature may be missing even when all members of the actual behavior are acceptable. One implication of this is that a feature always expands the [[Alphabet]] of [[Symbol]]s that can be exchanged among the components of the [[System]] (at some level of abstraction).
+The difference between a bug and a missing [[Feature]] is that a bug is an [[ErrorOfCommission]]—it is a subset of the actual [[Behavior]] whose member [[Interaction]]s are not [[Acceptable|Acceptance]]. By contrast, a missing feature is an [[ErrorOfOmission]]. A feature may be missing even when all interactions in the actual behavior are acceptable. One implication of this is that a feature always expands the [[Alphabet]] of [[Symbol]]s that can be exchanged among the components of the [[System]] (at some level of abstraction).
 
 For example, suppose we have a calculator program which has the following interaction-sequence in its behavior:
 
