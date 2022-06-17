@@ -1,0 +1,1 @@
+In [[ProgrammingAsTheoryBuilding]], [[PeterNaur]] refers to "code" as "program text", which I think is delightful.
