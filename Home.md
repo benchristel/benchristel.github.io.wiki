@@ -29,3 +29,20 @@ to indicate how fully-baked I think the ideas are. The levels go something like 
 - [[SoftwareTesting]]
 - [[Abstraction]]
 - [[ObjectOrientedProgramming]]
+
+## Subscribing
+
+RSS feed: `https://github.com/benchristel/benchristel.github.io/wiki.atom`
+
+## Cloning and Editing
+
+```bash
+git clone https://github.com/benchristel/benchristel.github.io.wiki
+```
+
+I highly recommend [Obsidian](https://obsidian.md/) as an editor for GitHub wikis. After cloning this repo, you can open it as a "vault"
+in Obsidian and (almost) everything just works!
+
+Be aware that GitHub and Obsidian use opposite conventions for wiki-style links with aliases (e.g. `[[Foo|Bar]]`)
+so I advise using Markdown-style links like `[display text](url)` if you need an alias. Wiki links with no alias (e.g. `[[Foo]]`) work
+fine in both GitHub and Obsidian.
