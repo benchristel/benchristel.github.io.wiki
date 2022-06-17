@@ -1,0 +1,1 @@
+A service is a [[Component]] of a [[SoftwareSystem]] that is relatively high-scoped and long-lived, and possibly [[State]]ful. E.g. from the perspective of [[Process]]es in the system, a service is typically [[Global]], accessible at some discoverable or [[WellKnown]] location (like a URL), and exists forever, preserving its [[State]] indefinitely.
