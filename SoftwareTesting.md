@@ -34,6 +34,7 @@ Other ways of categorizing testing practices include:
 - [[MigrationTesting]]
 - [[RecoveryTesting]]
 - [[ContractTesting]]
+- [[ScreamTest]]
 
 ## By Technique
 
