@@ -1,4 +1,4 @@
-Semi-public spaces are a social [[DesignPattern]] (or perhaps, a meta-pattern?) that facilitates authenticity, friendship, and individuality. They can form the middle of an [[IntimacyGradient]].
+Semi-public spaces are a social [[DesignPattern]] (or perhaps, a meta-pattern?) that facilitates authenticity, friendship, and individuality. They can form the middle of an [[IntimacyGradient]]. I wrote a [[Pattern]] for one type of semi-public space here: https://github.com/software-patterns/workshop/blob/master/patterns/computer-places.md
 
 [[ChristopherAlexander]]'s book [[APatternLanguage]] contains some patterns for physical [[SemiPublicSpaces]]—e.g. [[HalfHiddenGarden]], [[PrivateTerraceOnTheStreet]], and [[Alcove]].
 
