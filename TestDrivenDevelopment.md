@@ -17,7 +17,7 @@ The analogy between science and TDD can be summarized as:
 | Observation | Desired [[Behavior]] |
 | Experiment | [[FormalTest]] |
 | Hypothesis | [[ShamelessGreen]], the dumbest code that passes all the tests so far |
-| Theory | [Refactored](Refactoring) code |
+| Theory | [Refactored](Refactoring) code that passes all the tests we can think of |
 
 There is a major difference between science and TDD, which is that in science, we have nature as an [[Oracle]] for falsifying hypotheses. In TDD, a test can be "wrong"; that is, the test might not actually represent desired behavior. Sometimes there is an [[Oracle]], e.g. a spec, or an [[OnsiteCustomer]], but most often, there isn't, so we just have to muddle through.
 
