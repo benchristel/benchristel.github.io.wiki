@@ -1,3 +1,10 @@
+```
+STATUS: DRAFT
+I need to revise this definition of "System" to fit with the "SoftwareSystem" page.
+A system is a set of interacting components.
+The form/context division is interesting; I'll need to think about how to fit that in.
+```
+
 A system is something that has an inside and an outside (its [[Context]]). A system is defined by the [[Boundary]] between inside and outside. The system communicates with its context by passing [[Message]]s back and forth. A system may have internal [[State]].
 
 It is arguable whether systems are arbitrary constructs superimposed on a continuous reality, or whether they exist objectively in some sense. An argument for objectivity is that, given a universe of interacting entities, we can draw certain boundaries that are crossed by simpler patterns of messages than others, implying that the systems so defined are more coherent—more "system-like". An argument for subjectivity is that there is nothing, in theory, that prevents us from dividing up the universe into systems in any way we choose.
