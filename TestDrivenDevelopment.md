@@ -1,0 +1,24 @@
+## Analogy to the Scientific Method
+
+[[Code]] is a [[Hypothesis]] about how to solve a problem. When the code has survived many [[FormalTest]]s and has been simplified and [Refactored](Refactoring), we can call it a [[Theory]] of how to solve the problem.
+
+A [[FormalTest]] is a reproducible [[Experiment]] that can, in principle, falsify a [[Hypothesis]] about how to solve the problem. Just as a scientific hypothesis is falsified if it fails to predict the outcome of an experiment, code is wrong if it fails a test.
+
+The goal of TDD/science is to generate the simplest code/theory that passes/explains all the tests/data, by [repeated alternating](AlternatingRepetition) steps of evidence-based elaboration followed by simplification. To quote Einstein:
+
+> The supreme goal of all theory is to make the irreducible basic elements as simple and as few as possible without having to surrender the adequate representation of a simple datum of experience.
+> —Albert Einstein
+
+The analogy between science and TDD can be summarized as:
+
+| Science | TDD |
+| --- | ------- |
+| Nature | User/Client |
+| Observation | Desired [[Behavior]] |
+| Experiment | [[FormalTest]] |
+| Hypothesis | [[ShamelessGreen]], the dumbest code that passes all the tests so far |
+| Theory | [Refactored](Refactoring) code |
+
+There is a major difference between science and TDD, which is that in science, we have nature as an [[Oracle]] for falsifying hypotheses. In TDD, a test can be "wrong"; that is, the test might not actually represent desired behavior. Sometimes there is an [[Oracle]], e.g. a spec, or an [[OnsiteCustomer]], but most often, there isn't, so we just have to muddle through.
+
+[[JamesCoplien]] complained about the scarcity of oracles in [[WhyMostUnitTestingIsWaste]].
