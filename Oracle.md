@@ -1,5 +1,7 @@
 An **oracle** in software development is a source of information that, by definition, always gives the right answer to a particular type of question.
 
+The concept has absolutely nothing to do with the company of the same name.
+
 Examples of oracles:
 
 - A standard to be implemented in code (e.g. HTTP). Always gives the right answer to "what should our implementation do when...?"
