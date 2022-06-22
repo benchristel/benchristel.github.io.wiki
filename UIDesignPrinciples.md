@@ -1,4 +1,10 @@
+```
+STATUS: DRAFT
+```
+
 Inspired largely by [Tog's First Principles of Interaction Design](https://asktog.com/atc/principles-of-interaction-design/) and the [[UnixPhilosophy]].
+
+These need better names.
 
 A list of visual design principles for software:
 
