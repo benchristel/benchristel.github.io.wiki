@@ -1,4 +1,4 @@
-Deep hierarchies are a [[FormalProperty]] of [[DeathlikeMorphology]].
+**Deep hierarchies** are a [[FormalProperty]] of [[DeathlikeMorphology]]. The opposite is a [[ShallowHierarchy]].
 
 Deeply nested data, control flow, dependency graphs, call stacks, and corporate management structures all lead to rigid, brittle systems that can only be kept alive by extreme heroics.
 
