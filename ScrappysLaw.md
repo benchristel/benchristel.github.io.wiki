@@ -1,3 +1,5 @@
+A.K.A **Kranz's Law**, after Gene Kranz.
+
 Scrappy's Law is an [eponymous law of software](List:EponymousLaws) named after Dr. Scrappy, a fictional character invented solely to provide a name for Scrappy's Law.
 
 Scrappy's Law says:
