@@ -6,6 +6,12 @@ It follows from this definition that just because [[Object]]s and [[Class]]es ar
 
 ## Criticism
 
+Object-oriented programming is a useful paradigm for solving many types of problems. However, it is sometimes claimed to be the [[OneTrueWay]] of programming, equally applicable to _all_ problems—and that is where trouble starts.
+
+### Criticism of OOP as practiced
+
+Since people do not generally agree on what OOP is, defenses of OOP are prone to the [[NoTrueScotsman]] fallacy — criticism of OOP is always criticism of _someone else's_ mistaken definition. For the purposes of this section, I don't care about definitions; I'll critique the actual practices and patterns that I see people use when they say they're doing OOP.
+
 Historically, industrial OOP has focused on using objects to model entities. This history, combined with OOP's insistence on encapsulation of data and behavior, has probably set the industry back 20 or 30 years. In 2022, we are only just beginning to recover.
 
 The use of objects to model entities is not an anomalous antipattern invented by novices. It's claimed as _the_ strength of OOP, and touted by experts. [In 2002, Guy Steele wrote this](https://dreamsongs.com/ObjectsHaveNotFailedNarr.html):
