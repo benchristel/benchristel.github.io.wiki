@@ -1,3 +1,14 @@
+## Definition
+
+In _Test Driven Development By Example_, Kent Beck says,
+
+> TDD is an awareness of the gap between decision and feedback during programming, and techniques for controlling that gap.
+>
+> — https://dl.acm.org/doi/10.5555/579193
+
+I love this definition. It encompasses a wide variety of practices, and avoids prescribing any particular mechanism or time frame
+for getting feedback. The focus is on the programmer controlling _their own_ experience and process, in whatever way works for them.
+
 ## Analogy to the Scientific Method
 
 [[Code]] is a [[Hypothesis]] about how to solve a problem. When the code has survived many [[FormalTest]]s and has been simplified and [Refactored](Refactoring), we can call it a [[Theory]] of how to solve the problem.
