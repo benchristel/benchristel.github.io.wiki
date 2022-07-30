@@ -1,5 +1,6 @@
 This page lists topics about software creation that are likely to be timeless.
 
+- The real work of software-making is learning. Code is just the record of knowledge gained.
 - [[FastFeedback]]
 - [[HumanJudgement]]
 - [[SoftwareQuality]]
