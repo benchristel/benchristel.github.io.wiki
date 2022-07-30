@@ -106,7 +106,13 @@ test("concatenate", {
     expect(concatenate([]), equals, [])
   },
   "returns an empty array given empty arrays"() {
-    expect(concatenate([[], []], equals, [])
+    expect(concatenate([[], []]), equals, [])
+  },
+  "unwraps a single non-empty array"() {
+    expect(concatenate([[1, 2]]), equals, [1, 2])
+  },
+  "concatenates several non-empty arrays"() {
+    expect(concatenate([[1, 2], [3, 4]]), equals, [1, 2, 3, 4])
   },
 })
 ```
