@@ -1,5 +1,6 @@
 This page lists topics about software creation that are likely to be timeless.
 
+- All decisions should be motivated by some kind of objective or problem to be solved.
 - The real work of software-making is learning. Code is just the record of knowledge gained.
   - [[FastFeedback]] is needed due to biological constraints on cognition/learning. You can't learn if you forget what question you asked before you get the answer!
   - [[HumanJudgement]] is needed to decide what to learn/explore next. This is true in science, too, and always has been.
