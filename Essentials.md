@@ -10,3 +10,4 @@ This page lists topics about software creation that are likely to be timeless.
 - right-branching = easy to understand, center-embedding = hard to understand
 - [[Wholeness]]
 - structure-preserving / wholeness-extending changes
+- growth by differentiation
