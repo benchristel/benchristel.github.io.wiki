@@ -19,7 +19,7 @@ Other ways of categorizing testing practices include:
 
 ## By Granularity
 
-- [[UnitTesting]]
+- [[UnitTest]]ing
 - [[SystemTesting]]
 - [[IntegratedTesting]]
 
