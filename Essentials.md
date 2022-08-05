@@ -1,6 +1,6 @@
 This page lists topics about software creation that are likely to be timeless, and explores their implications.
 
-- All decisions should be motivated by some kind of objective or problem to be solved.
+- Axiom: all decisions should be motivated by some kind of objective or problem to be solved.
   - Every observable property of every part of the system should be there because it helps someone: a user, or a non-user, or a developer, or...
   - Solutions are context-dependent.
   - Therefore we never write the same program twice.
