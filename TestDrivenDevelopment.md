@@ -17,7 +17,7 @@ A [[FormalTest]] is a reproducible [[Experiment]] that can, in principle, falsif
 
 The goal of TDD/science is to generate the simplest code/theory that passes/explains all the tests/data, by [repeated alternating](AlternatingRepetition) steps of evidence-based elaboration followed by simplification. To quote Einstein:
 
-> The supreme goal of all theory is to make the irreducible basic elements as simple and as few as possible without having to surrender the adequate representation of a simple datum of experience.
+> The supreme goal of all theory is to make the irreducible basic elements as simple and as few as possible without having to surrender the adequate representation of a single datum of experience.
 > —Albert Einstein
 
 The analogy between science and TDD can be summarized as:
