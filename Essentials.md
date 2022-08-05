@@ -24,7 +24,7 @@ This page lists topics about software creation that are likely to be timeless, a
   - [[FastFeedback]] is needed due to biological constraints on cognition/learning. You can't learn if you forget what question you asked before you get the answer! The [[DohertyThreshold]] is probably an immutable fact of human psychology.
   - [[HumanJudgement]] is needed to decide what to learn/explore next. This is true in science, too, and always has been.
   - [[SoftwareQuality]] is needed in order for us to be able to comprehend and manipulate the representations of our knowledge
-- right-branching = easy to understand, center-embedding = hard to understand. This is related to the way humans process language and recursive structures generally. It's not just biology, but math: right-branching structures allow the mental equivalent of [[TailCallOptimization]], while center-embedded structures cause our mental stack to deepen. E.g. "the rapidity that the motion that the wing that the hummingbird has has has is remarkable" —Steven Pinker
+- right-branching = easy to understand, center-embedding = hard to understand. This is related to the way humans process language and recursive structures generally. It's not just biology, but math: right-branching structures allow the mental equivalent of [[TailCallElimination]], while center-embedded structures cause our mental stack to deepen. E.g. "the rapidity that the motion that the wing that the hummingbird has has has is remarkable" —Steven Pinker
 - [[ConwaysLaw]]
 - [[ShallowHierarchy]] (see also [[DeepHierarchy]], [[RootOfAllTestingEvil]]. Related to [[ConwaysLaw]].
 - internal coherence / positive space
