@@ -25,6 +25,13 @@ This page lists topics about software creation that are likely to be timeless, a
   - [[HumanJudgement]] is needed to decide what to learn/explore next. This is true in science, too, and always has been.
   - [[SoftwareQuality]] is needed in order for us to be able to comprehend and manipulate the representations of our knowledge
 - right-branching = easy to understand, center-embedding = hard to understand. This is related to the way humans process language and recursive structures generally. It's not just biology, but math: right-branching structures allow the mental equivalent of [[TailCallElimination]], while center-embedded structures cause our mental stack to deepen. E.g. "the rapidity that the motion that the wing that the hummingbird has has has is remarkable" —Steven Pinker
+- Process
+  - we can't fit everything in our heads, so we have to do things step by step. [[GeePawHill]] defines a "step" as a
+    "ready to ready" (i.e. green to green) change. We start in a good state, and we end in a good state. While the
+    step is in progress, we're not in a good state (can't deploy, tests don't pass, whatever).
+  - the process, rather than any individual act or idea, is what shapes the system in the long run.
+  - plan-up-front, build-to-spec is a process.
+
 - [[ConwaysLaw]]
 - [[ShallowHierarchy]] (see also [[DeepHierarchy]], [[RootOfAllTestingEvil]]. Related to [[ConwaysLaw]].
 - internal coherence / positive space
