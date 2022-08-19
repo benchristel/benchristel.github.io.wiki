@@ -60,6 +60,7 @@ Examples of boundaries in software:
 - [[ParseDontValidate]]
 - [[FunctionalCoreImperativeShell]]
 - [[Interface]]s, [[DependencyInversion]]
+- [[CompositionRoot]]
 
 Code is intensified by the boundary because then it can have better shape: a more cohesive purpose, uncontaminated by the concerns of things external to itself. But the boundary is also quite literally the thing that connects the bounded code to the world outside.
 
