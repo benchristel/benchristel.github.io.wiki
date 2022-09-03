@@ -15,7 +15,7 @@ I wish he'd gone into more detail about what he means by "dependency". Is he jus
 
 > More than once I have started writing a class by giving it an intention-revealing name, only for the IDE to pop up a suggested import with the same name.
 
-To achieve this serendipity, you must understand [[ScrappysLaw]]. "Intention-revealing" presumably means naming things after their inherent properties and effects—not what they're used for.
+To achieve this serendipity, you must understand [[KranzsLaw]]. "Intention-revealing" presumably means naming things after their inherent properties and effects—not what they're used for.
 
 ## Unix Philosophy
 Dan equates the "Unix Philosophy" with "many small programs that each do one thing well". But the Unix Philosophy actually covers many more topics—at least the C, U, P, and I of CUPID. See http://www.catb.org/esr/writings/taoup/html/ch01s06.html

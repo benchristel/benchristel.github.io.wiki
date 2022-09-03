@@ -2,7 +2,7 @@ The word "modern" is often used simply as a [[SynonymForGood]]. When I use the t
 
 ## The Essence of Modernity
 
-I believe the essential idea of modernity is that **fictitious, abstract constructs can have profound real-world effects, and provide leverage over real problems, because of their structural properties.** A related idea is that "the structure of a thing is what it is"—i.e. [[ScrappysLaw]]. This view of structure affects how we ascribe moral value to things. Whereas premodern thought sought to explain and justify patterns of organization like governments and cultural traditions by reference to supernatural deities or axiomatic values, modern thought seeks to explain them as cyclically-referential structures in reality—that is, to explain reality solely in terms of itself.
+I believe the essential idea of modernity is that **fictitious, abstract constructs can have profound real-world effects, and provide leverage over real problems, because of their structural properties.** A related idea is that "the structure of a thing is what it is"—i.e. [[KranzsLaw]]. This view of structure affects how we ascribe moral value to things. Whereas premodern thought sought to explain and justify patterns of organization like governments and cultural traditions by reference to supernatural deities or axiomatic values, modern thought seeks to explain them as cyclically-referential structures in reality—that is, to explain reality solely in terms of itself.
 
 ![M.C. Escher drawing of two hands drawing each other](https://d279m997dpfwgl.cloudfront.net/wp/2018/02/0207_escher-02.jpg)
 
