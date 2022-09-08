@@ -88,6 +88,8 @@ Positively shaped code is neighborly. It takes its shape while allowing its neig
 
 > In all these cases, the positiveness of the space — what we might also call the convexity and compactness of the centers which form — is the outward manifestation of internal coherence in the physical system. —_The Phenomenon of Life_, p. 262
 
+[[IdeaFragment]] is a specific antipattern that can appear in code that is _not_ positively shaped.
+
 ### 6. Good Shape
 > When I began looking for living structures, I was surprised to find out how often, mixed with other properties, there was an element that seemed to defy analysis: the works contained elements with the most gorgeous, beautiful, powerful shapes. Sometimes this beauty of shape seemed subtle, complex, beyond analysis. I became aware of a special quality that I began to think of as _good shape_, but could not very easily explain it, or define it.
 > —The Phenomenon of Life, p. 179
@@ -100,10 +102,9 @@ Positively shaped code is neighborly. It takes its shape while allowing its neig
 > You can call it beautiful code when the code makes it look like the language was made for the problem.
 > —Ward Cunningham
 
-Possible examples of good shape in code:
-- Ubiquitous interfaces? [io.Writer](https://pkg.go.dev/io#Writer) creates good shape.
-	- "simple elements together make an unforgettable shape" —p. 184
-- Point-free style?
+"Good shape" is confusingly similar to "positive space". Here is an attempt at distinguishing between them (though I'm not sure I have it right):
+
+While positive space describes the shape of individual units of code, it says nothing about their potential ways of relating. Code with good shape is always positive, but it has the additional property that it _composes_ well with other units of code. This is a familiar idea in [[FunctionalProgramming]], where many small pieces are often composed to create programs of astonishing simplicity and beauty. Good shape can also be found in imperative code, e.g. the `io.Reader` and `io.Writer` interfaces in [[GoLanguage]].
 
 ### 7. Local Symmetries
 
