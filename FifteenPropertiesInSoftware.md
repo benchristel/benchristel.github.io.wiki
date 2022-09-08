@@ -62,7 +62,7 @@ Examples of boundaries in software:
 - [[Interface]]s, [[DependencyInversion]]
 - [[CompositionRoot]]
 
-Code is intensified by the boundary because then it can have better shape: a more cohesive purpose, uncontaminated by the concerns of things external to itself. But the boundary is also quite literally the thing that connects the bounded code to the world outside.
+Code is intensified by the boundary because then it can have better shape: a more cohesive purpose, uncontaminated by the concerns of things external to itself. But the boundary is also quite literally the thing that connects the bounded code to the world outside, and in doing so it strengthens, rather than denies, the relationship of the bounded code to its context. It also directs attention to the context. After all, if the context didn't exist, there would be no reason for the boundary to exist.
 
 [[ToddSedano]] et al. theorize that a product backlog in a software project is "a [boundary object](https://en.wikipedia.org/wiki/Boundary_object) that helps bridge the gap between the processes of generating user stories and realizing them in working code". https://works.bepress.com/cecile_peraire/43/
 
