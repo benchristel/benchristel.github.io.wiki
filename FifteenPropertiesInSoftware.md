@@ -167,10 +167,14 @@ The [[FlockingRules]] work essentially by enhancing latent symmetries in the cod
 
 ### 8. Deep Interlock and Ambiguity
 
-does an interface belong to its caller or its implementer?
-or is it a meeting place for both?
+Does an interface belong to its caller or its implementer?
+Or is it a meeting place for both?
 
-Does data belong to its producer or its consumer? or both?
+Does data belong to its producer or its consumer? Or both?
+
+Does a function that converts numbers to strings belong in the `numbers` package? Or the `strings` package?
+
+We should embrace such ambiguities, because their presence means the code/data/interface is doing real work—communicating between A and B, getting us closer to solving the problem at hand.
 
 ### 9. Contrast
 
