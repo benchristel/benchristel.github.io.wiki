@@ -36,6 +36,12 @@ Other ways of categorizing testing practices include:
 - [[ContractTesting]]
 - [[ScreamTest]]
 
+## By Verification Strategy
+
+- [[StateBasedVerification]]
+- [[MessageBasedVerification]]
+- [[PropertyBasedTesting]]
+
 ## By Technique
 
 - [[DetroitTDD]]
