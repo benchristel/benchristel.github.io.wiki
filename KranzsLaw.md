@@ -1,6 +1,4 @@
-A.K.A **Kranz's Law**, after Gene Kranz.
-
-Kranz's Law is an [eponymous law of software](List:EponymousLaws) named after Gene Kranz, who demonstrated its application during the Apollo 13 crisis.
+**Kranz's Law** is an [eponymous law of software](List:EponymousLaws) named after Gene Kranz, who demonstrated its application during the Apollo 13 crisis.
 
 Kranz's Law says:
 
