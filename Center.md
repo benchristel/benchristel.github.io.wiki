@@ -16,6 +16,12 @@ A dot of black ink on a piece of paper is a center, not because it has a precise
 
 This gets at another property of centers: they impose structure on the space around them, by making certain lines, points, or regions that we could draw non-arbitrary.
 
+![a sheet of paper with a dot on it](https://user-images.githubusercontent.com/693920/192112310-a8534f2d-12d1-409c-b0af-046e28f5f916.png)
+
 For example, consider a rectangular field with one tree somewhere in it. The placement of this tree creates structure in the whole field, that wouldn't exist if the tree were not there. For example, people can gather "near" the tree; the region around the tree is a recognizable center even though we can't precisely define what "near" and "around" mean in this context. We can draw a line through the tree parallel to one of the edges of the field and speak about the region of the field that is "past" the tree. For example, if a group of people were playing "capture the flag" in the field, one team's objective might be to carry their opponents' flag "past the tree".
+
+The image below shows the "latent centers" or implied structure induced by the presence of a dot on a rectangular sheet of paper... or of a tree in a field.
+
+![centers induced by a point in a rectangular region](https://user-images.githubusercontent.com/693920/192112364-660c5867-c35d-49f3-87cf-e3666284bb34.png)
 
 Another example: consider a large circular room, like the rotunda of the U.S. Capitol or the Pantheon in Rome. In the absence of other structure, the point at the center of the circle is special. Even if there is no physical thing marking the center, it is a distinguished point just because of the geometry of a circle. Because it is distinguished, people will tend to put important things there: a statue, a fountain, or a tomb.
