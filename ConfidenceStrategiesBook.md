@@ -49,8 +49,10 @@ Though the [[Wholeness]] of the system is [[Ineffable]] (not amenable to rule-ba
 
 ## How the Confidence Sources complement each other
 - [[InformalReasoning]]
-	- Supported by: structured programming, symmetry
-	- limiting the number and scope of variables
+	- Supported by: [[StructuredProgramming]], [[Symmetry]]
+	- limiting the number and [[Scope]] of [[Variable]]s
+	- limiting the depth of hierarchies (call hierarchy, if statement nesting)
+ 	- [[Cohesion]] and avoiding [[IdeaFragment]]s
 	- See: [[OutOfTheTarPit]]
 - [[SoftwareTesting]]
 	- Flaw: spot-checking is not a proof.
