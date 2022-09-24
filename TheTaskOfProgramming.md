@@ -1,17 +1,18 @@
 If you are a programmer, you do something incredibly difficult every day. It may not be obvious to you just how difficult and daunting the task of programming really is.
 
 Our job as programmers is to shape a [[SoftwareSystem]]'s [[Behavior]]
-	- system: a network of interacting [[Component]]s
-		- for convenience of representation, we assume these interactions are discretized—since the computers we're talking about are digital, this is a fine assumption.
-	- in a software system, the components may be people, machines, programs, organizations...
-	- The [[Behavior]] of a component is the set of possible message-sequences exchanged between it and its [[Collaborator]]s.
-		- message-sequences, or [[Interaction]]s, may in general be arbitrarily long
-		- so the behavior is an infinitely large set!
-		- example: pocket calculator
-        - if we could list out _all_ the possible [[Interaction]]s required of a component, then we could automatically generate the component's code from that list. Programming would be trivial!
-	- ...except that enumerating the interactions is not an efficient way to implement the system—neither for us nor for the machine.
-	- instead, we write code, which describes the [[Behavior]] in a compressed format.
-	- code can be good (tight compression that uses concepts we recognize) or bad (inefficient or illegible compression)
+
+- system: a network of interacting [[Component]]s
+	- for convenience of representation, we assume these interactions are discretized—since the computers we're talking about are digital, this is a fine assumption.
+- in a software system, the components may be people, machines, programs, organizations...
+- The [[Behavior]] of a component is the set of possible message-sequences exchanged between it and its [[Collaborator]]s.
+	- message-sequences, or [[Interaction]]s, may in general be arbitrarily long
+	- so the behavior is an infinitely large set!
+	- example: pocket calculator
+- if we could list out _all_ the possible [[Interaction]]s required of a component, then we could automatically generate the component's code from that list. Programming would be trivial!
+  - ...except that enumerating the interactions is not an efficient way to implement the system—neither for us nor for the machine.
+  - instead, we write code, which describes the [[Behavior]] in a compressed format.
+  - code can be good (tight compression that uses concepts we recognize) or bad (inefficient or illegible compression)
 - code is much more comprehensible than a list of interaction-sequences.
 	- but it still doesn't fit in our heads (beyond 10 lines or so)
 	- and so we cannot _directly_ control the code.
