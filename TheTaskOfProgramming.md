@@ -1,3 +1,7 @@
+> The act of programming is to take a specification of a task, even a loosely-stated specification, and turn it into a program text that, when compiled and executed, performs the specified task.
+>
+> —Richard Gabriel (https://dreamsongs.com/Files/usedsf.pdf)
+
 If you are a programmer, you do something incredibly difficult every day. It may not be obvious to you just how difficult and daunting the task of programming really is.
 
 Our job as programmers is to shape a [[SoftwareSystem]]'s [[Behavior]]
