@@ -1,7 +1,7 @@
 # Confidence Strategies
 How to write code you know will work
 
-Possible cover image: kintsugi bowl, symbolizing the idea that although things are "imperfect" in an intellectual/rational sense, we can derive confidence from the fact that complementary pieces or ideas can be composed into a robust whole.
+![image](https://user-images.githubusercontent.com/693920/192073060-d5f5b80e-d25a-4180-8359-04c60292543f.png)
 
 ## The Goal
 
