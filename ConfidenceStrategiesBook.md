@@ -1,0 +1,79 @@
+# Confidence Strategies
+How to write code you know will work
+
+Possible cover image: kintsugi bowl, symbolizing the idea that although things are "imperfect" in an intellectual/rational sense, we can derive confidence from the fact that complementary pieces or ideas can be composed into a robust whole.
+
+## The Goal
+
+Code that [[DoesWhatYouIntend]].
+
+This is an easier goal to agree on than code that is "correct" or "high-quality". What "correct" and "high-quality" mean will depend on your context. But we can all agree that if code doesn't do what we intended it to do, it's no good.
+
+## Anti-goals
+Bad software has many causes that are beyond the scope of this book:
+
+- building the wrong feature or product
+- ineffective management or communication
+- not realizing that you don't grok code's behavior. You can write code that does the right thing on the happy path and be unaware that it might have a bug in a case you didn't think about.
+	- This is especially true for things like security, i18n, migration with backwards/forwards compatibility...
+	- errors of omission are much harder to spot than errors of commission.
+	- Is experience the only possible teacher here?
+		- checklists might help
+
+## The Nature of the Problem
+
+[[TheTaskOfProgramming]]
+
+## The Shape of the Solution
+Though the [[Wholeness]] of the system is [[Ineffable]] (not amenable to rule-based explication) that doesn't mean it can't be communicated or understood. We can use multiple complementary [[MentalModel]]s ([[36Views]]) to communicate about, and eventually reach a shared understanding of, what we can't explicitly teach.
+
+## Mental Models of Programs
+- [[CodeCapability]]: [[Effect]], [[Object]], [[Function]]
+	- A note on "programming paradigms"—tl;dr they're silly
+- [[SoftwareSystem]], [[Component]], [[Collaborator]], [[Behavior]]
+- Architectures: [[ElmArchitecture]], [[OnionArchitecture]], [[LayeredArchitecture]]
+- [[DependencyGraph]], [[CallGraph]], [[TheDependencyGraphIsNotTheCallGraph]]
+
+## Sources of Confidence
+- [[InformalReasoning]] - c.f. [[OutOfTheTarPit]]
+	- [[GregWilson]] cited some reasearch showing that reading the code finds more bugs per hour than testing
+- [[SoftwareTesting]] - passing tests make us more confident
+- [[AlgebraicType]] - proofs of some kinds of internal consistency, ruling out many errors that could happen in a program with dynamic types. If our typechecker outputs no errors, that makes us more confident.
+	- easiest to see in a language where we can do an apples-to-apples comparison of typed and untyped forms, e.g. TypeScript vs. JavaScript.
+- [[CompositionalReasoning]] with [AlgebraicProperties](AlgebraicProperty) (i.e. "semi-formal" reasoning)
+
+## How the Confidence Sources complement each other
+- [[InformalReasoning]]
+	- Supported by: structured programming, symmetry
+	- limiting the number and scope of variables
+	- See: [[OutOfTheTarPit]]
+- [[SoftwareTesting]]
+	- Flaw: spot-checking is not a proof.
+		- Quote Dijkstra, [[OutOfTheTarPit]]
+		- Complement with: [[TestDrivenDevelopment]], [[Simplicity]], [[OccamsRazor]]
+		- Complement with: [[AlgebraicType]]s
+	- Flaw: process-external [[Effect]]s are hard to test
+		- Complement with: [[TestDouble]]s and [[CompositionalReasoning]]
+		- ...or [[FunctionalProgramming]], [[FunctionalCoreImperativeShell]], [[Simplicity]], and [[InformalReasoning]] (leaving the [[CompositionRoot]] and entrypoint [[Procedure]]s without [[UnitTest]]s, as [[GaryBernhardt]] does in [[Boundaries]])
+	- Flaw: duplicate test coverage makes failures hard to interpret and coverage hard to analyze. The opposite, "over-mocking," leads to situations where all the tests pass but the system as a whole doesn't work.
+		- Fix with [[ShallowHierarchy]] (reducing the number of tests that duplicate coverage) and [[CompositionalReasoning]] + [[ContractTesting]] (making sure that mocked collaborators have easy-to-reason-about properties).
+		- Use [[AlgebraicType]]s to get a baseline level of confidence that components can work together.
+	- Flaw: you're not the [[Oracle]]
+		- e.g. you need to call an API that returns some complicated data. It's not clearly documented and you misinterpret the meaning of one of the fields when creating a [[Stub]] of the API. So your [[UnitTest]]s pass, but the system as a whole is wrong.
+		- Partial fix: ensure you only make this mistake once by transforming incoming data into a form that's self-documenting or otherwise well-documented, and hard to misuse. I.e. [[ParseDontValidate]].
+	- Summary: testing is complemented by TDD (writing the simplest code that passes the tests), an architecture that pushes effects to the boundaries or abstracts them behind contracts with convenient algebraic properties, a shallowly layered architecture, and a discipline of understanding the data that's passed across architectural boundaries.
+- [[AlgebraicType]]
+	- Flaw: certain generic interfaces are very difficult or impossible to express in certain type systems. E.g. generic variadic functions.
+		- This is a shortcoming of current, specific type system technologies, not the mathematics of types
+		- Even proponents of dynamic typing rely on the _idea_ of types to make sense of their programs—they just don't have automated tools to check their thinking.
+		- Possible resolution: something like Clojure's `spec`? Then you can't write fewer tests, though.
+	- Summary: algebraic types are complemented by tests.
+- [[AlgebraicProperty]] and [[CompositionalReasoning]]
+	- Flaw: error propagation threatens the simplicity of algebraic properties when the implementor has process-external [[Effect]]s.
+		- Fix: [[DomainSandwich]], [[CheckedException]]s considered harmful
+
+## Programming Tactics
+
+- [[WalkingSkeleton]]
+- [[DohertyThreshold]]
+- ...
