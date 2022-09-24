@@ -1,5 +1,7 @@
 The **wholeness** of a thing is related to its "big picture", overall arrangement, or _gestalt_. The term comes from [[ChristopherAlexander]]'s _[[NatureOfOrder]]_. Wholeness is robust to certain types of changes in the thing, which we'll call [[WholenessPreserving]] or [[WholenessExtending]]. On the other hand, [[WholenessDestroying]] changes disrupt the existing wholeness and replace it with a new one (which usually has less [[Life]] than the old one, due to the destruction).
 
+The drawings below, by [[ChristopherAlexander]], show various transformations of an octagon. 8 people were asked to judge each transformation as "structure-preserving", "structure-destroying", or "don't know". The tallies of their responses appear below each image.
+
 ![octagons](https://user-images.githubusercontent.com/693920/192074834-bd2f0e4a-5edb-4731-bbe5-7725f1822edc.png)
 
 Wholeness is related to (but not fully explained by) [[Symmetry]]. In simple shapes at least, wholeness-preserving transformations tend to be those that maintain existing symmetries.

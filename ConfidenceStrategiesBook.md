@@ -19,6 +19,11 @@ Bad software has many causes that are beyond the scope of this book:
 	- errors of omission are much harder to spot than errors of commission.
 	- Is experience the only possible teacher here?
 		- checklists might help
+- In my view, the problems caused by code that doesn't do what the programmer intended are relatively few and minor compared to problems from other, more systemic causes. They're more easily fixed, for sure.
+	- Why, then, am I writing this book?
+		- To get you out of the [[AlignmentTrap]]. Earned trust is a precondition for building the right feature/product, and for effective communication.
+		- If you have a track record of quickly and reliably delivering software that _really_ works (which is what this book will show you how to do) then managers will get out of your way, start believing your "pessimistic" estimates, etc.
+
 
 ## The Nature of the Problem
 

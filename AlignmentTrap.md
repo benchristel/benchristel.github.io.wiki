@@ -2,13 +2,21 @@ I first heard of the alignment trap from this talk by [[KevlinHenney]]: https://
 
 Original article: https://sloanreview.mit.edu/article/avoiding-the-alignment-trap-in-it/
 
+Summary: many software organizations are in the bottom-left "maintenance zone" quadrant below. They're relatively ineffective and not aligned with business priorities. But at least their costs are low.
+
+Organizations would like to be in the top-right quadrant, "enabled growth", where their costs are _even lower_ than maintenance zone costs but the value they provide is much higher. However, they can't just jump over there. Given that they have to move through one of the other quadrants first, which one should they pick?
+
+Many orgs choose to go "up and then right": get the software team aligned with business objectives, and assume that effectiveness will naturally follow. This doesn't work. These orgs get stuck in the "alignment trap" quadrant: their costs increase, but the net value they produce is _lower_ compared to the "maintenance zone".
+
+It's much better to go "right and then up". If you first make the software team more effective, their costs go down ("well-oiled IT"). Then they can easily move to "enabled growth".
+
 ![alignment trap](https://user-images.githubusercontent.com/693920/172750006-34f925da-803f-4450-aa50-554e461d1bcb.png)
 
 ## Why does the alignment trap happen?
 
 My personal theory: the alignment trap is a simple consequence of the definition of "alignment".
 
-If software teams are _aligned_ with the business, then by definition the things they are working on are _important_ to the business. Business objectives will be met, or fail to be met, based on what the software teams accomplish. Real money is at stake.
+"Alignment" is business jargon, but what it really means is "importance". If software teams are _aligned_ with the business, then by definition the things they are working on are _important_ to the business. Business objectives will be met, or fail to be met, based on what the software teams accomplish. Real money is at stake.
 
 Because of this, the business is much more likely to pour money into alignment-trapped projects that appear to be at risk of failure. That's why aligned, ineffective IT is so expensive.
 
