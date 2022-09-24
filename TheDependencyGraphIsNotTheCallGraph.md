@@ -24,7 +24,7 @@ Sweeper
 SqlDatabase (interface)
 ```
 
-Yes, I claim that a `SqlDatabase` [[Interface]] is more abstract, more general, and more loosely coupled than the `UserRepository`. Consider: the SQL standard is unaware of our user model, agnostic to the types of operations we may want to perform, implemented by a variety of RDBMSes, and specifiable by [[ContractTest]]s based on an [[Oracle]] (the standard). If that isn't loose coupling, I don't know what is.
+Yes, I claim that a `SqlDatabase` [[Interface]] is more abstract, more general, and more loosely coupled than the `UserRepository`. Consider: the SQL standard is unaware of our user model, agnostic to the types of operations we may want to perform, implemented by a variety of RDBMSes, and specifiable by [ContractTest](ContractTesting)s based on an [[Oracle]] (the standard). If that isn't loose coupling, I don't know what is.
 
 Consider that `SqlDatabase` will likely reach a point of maturity after which _it will never have to change_. The ability to start, commit, and rollback transactions, and execute statements, is pretty much all we need. Very different from the `UserRepository`, where every new operation and query needs a new method.
 
