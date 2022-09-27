@@ -9,6 +9,18 @@ In _Test Driven Development By Example_, Kent Beck says,
 I love this definition. It encompasses a wide variety of practices, and avoids prescribing any particular mechanism or time frame
 for getting feedback. The focus is on the programmer controlling _their own_ experience and process, in whatever way works for them.
 
+## TDD Epiphanies
+
+- *Did you know* that you can take the guesswork out of writing code by running your program (or parts of it) as you're writing it?
+- *Did you know* that you can record these experiments in a reproducible form, by phrasing them as "tests"?
+- *Did you know* that you can [view](36Views) your tests as a specification of desired [[Behavior]]?
+- *Did you know* that you can test your tests by running them before the code is working, and making sure they fail in the expected way?
+- *Did you know* that getting [fast feedback](DohertyThreshold) as you code turns programming into a virtuosic dance between you and the machine, in which your working memory ceases to be the bottleneck on what you can accomplish?
+- *Did you know* that fast, simple, reliable tests are _so useful_ that it's worth rethinking the design of your code so you can write them?
+- *Did you know* that designing code for testability nudges it toward evincing the [FifteenFundamentalProperties](FifteenPropertiesInSoftware), making it more likely to serendipitously accommodate unforeseen uses?
+
+If you know all those things—_experientially_, not just theoretically—then congrats, you're _[[TestInfected]]_. You're now aware of the gap between decision and feedback, and so you're always doing TDD, whether you like it or not.
+
 ## Analogy to the Scientific Method
 
 [[Code]] is a [[Hypothesis]] about how to solve a problem. When the code has survived many [[FormalTest]]s and has been simplified and [Refactored](Refactoring), we can call it a [[Theory]] of how to solve the problem.
