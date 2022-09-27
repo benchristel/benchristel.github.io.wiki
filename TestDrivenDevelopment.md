@@ -21,6 +21,8 @@ for getting feedback. The focus is on the programmer controlling _their own_ exp
 
 If you know all those things—_experientially_, not just theoretically—then congrats, you're _[[TestInfected]]_. You're now aware of the gap between decision and feedback, and so you're always doing TDD, whether you like it or not.
 
+In this way, the epiphanies listed above are similar to the concept of [vipassanā](https://en.wikipedia.org/wiki/Vipassan%C4%81) in Buddhism—they are experiences that fundamentally, irreversibly change how you think.
+
 ## Analogy to the Scientific Method
 
 [[Code]] is a [[Hypothesis]] about how to solve a problem. When the code has survived many [[FormalTest]]s and has been simplified and [Refactored](Refactoring), we can call it a [[Theory]] of how to solve the problem.
