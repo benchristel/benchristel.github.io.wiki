@@ -14,7 +14,7 @@ Bad software has many causes that are beyond the scope of this book:
 
 - building the wrong feature or product
 - ineffective management or communication
-- not realizing that you don't grok code's behavior. You can write code that does the right thing on the happy path and be unaware that it might have a bug in a case you didn't think about.
+- not realizing that you don't [[Grok]] code's [[Behavior]]. You can write code that does the right thing on the [[HappyPath]] and be unaware that it might have a bug in a case you didn't think about.
 	- This is especially true for things like security, i18n, migration with backwards/forwards compatibility...
 	- errors of omission are much harder to spot than errors of commission.
 	- Is experience the only possible teacher here?
