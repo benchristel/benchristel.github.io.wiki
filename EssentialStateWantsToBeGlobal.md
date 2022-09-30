@@ -1,4 +1,4 @@
-There are two kinds of [[State]] in software: [[EssentialState]] (what your users care about) and [[AccidentalState]] (state your users don't care about, that exists for technical reasons like performance optimization).
+There are two kinds of [[State]] in software: [[EssentialState]] (what your users care about) and [[AccidentalState]] (state your users don't care about, that exists for technical reasons like performance optimization). These terms come from [[OutOfTheTarPit]].
 
 Essential state wants to be global.
 
