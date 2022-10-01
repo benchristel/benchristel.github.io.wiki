@@ -5,6 +5,16 @@ How to write code you know will work
 
 ## The Goal
 
+A sense of oneness with your work. "Oneness" isn't quite the right word, and there are many possible near-synonyms: connectedness, identity, care, kindness. Oneness involves:
+
+- a feeling of [[Mastery]]: you are confident that you can get the code to do what you need it to do. When you get a feature request, you can often develop plans of action that will work.
+- a feeling of [[Compassion]] toward your fellow programmers, the users of your software, and the authors of your dependencies.
+- a sense of responsibility. If the code's [[Mess]]y or has a [[Bug]], you take it seriously and fix it. This kind of responsibility can't be forced on you by others. You assume it, naturally and inevitably, when you care about the code and the people it affects. If the other qualities of oneness are present, you'll find it easy to fix any problems you cause, so the responsibility won't be a burden.
+- non-[[Instrumental]]ity. Instrumentality often appears when you try to get something for free, without putting time or attention into it, or identifying with it. E.g. suppose you use someone else's code that you don't understand very well to try to make a job easier. If what you try doesn't work, it's easy to get frustrated and blame the code or the other person, which causes everyone to suffer. An attitude of non-instrumentality both:
+  - recognizes that you may have to put some learning effort in to get the benefit of using the code. Nothing is free.
+  - is willing to let go of a dependency on bad code and reimplement the functionality, if that's the pragmatic option.
+- continuous attention and course-correction as you work.
+
 Code that [[DoesWhatYouIntend]].
 
 This is an easier goal to agree on than code that is "correct" or "high-quality". What "correct" and "high-quality" mean will depend on your context. But we can all agree that if code doesn't do what we intended it to do, it's no good.
