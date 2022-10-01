@@ -9,6 +9,12 @@ Code that [[DoesWhatYouIntend]].
 
 This is an easier goal to agree on than code that is "correct" or "high-quality". What "correct" and "high-quality" mean will depend on your context. But we can all agree that if code doesn't do what we intended it to do, it's no good.
 
+## The Means
+
+A set of techniques that can help solve problems that you might run into while programming. Emphasis on _you_. Writing code that does what you intend is largely a matter of the experience that _you_ have while programming.
+
+Example problems: Some behavior of your code is hard to test. The test output is hard to understand. You get lost while navigating the codebase and trying to understand what calls what. There are techniques that address all of these problems.
+
 ## Anti-goals
 Bad software has many causes that are beyond the scope of this book:
 
@@ -24,6 +30,7 @@ Bad software has many causes that are beyond the scope of this book:
 		- To get you out of the [[AlignmentTrap]]. Earned trust is a precondition for building the right feature/product, and for effective communication.
 		- If you have a track record of quickly and reliably delivering software that _really_ works (which is what this book will show you how to do) then managers will get out of your way, start believing your "pessimistic" estimates, etc.
 
+This book is not a set of rules to follow. Not everything in here is appropriate for every situation. Some of it is only appropriate very rarely. The point is not to do what the book says, the point is to use these techniques if and when they improve your experience of programming.
 
 ## The Nature of the Problem
 
