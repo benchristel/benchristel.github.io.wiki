@@ -1,6 +1,8 @@
 # Confidence Strategies
 How to write code you know will work
 
+Alternate subtitle: a handbook for the committed programmer
+
 ![image](https://user-images.githubusercontent.com/693920/192073060-d5f5b80e-d25a-4180-8359-04c60292543f.png)
 
 ## The Goal
