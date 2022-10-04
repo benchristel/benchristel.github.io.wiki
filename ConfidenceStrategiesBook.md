@@ -1,11 +1,13 @@
-# Confidence Strategies
-How to write code you know will work
-
-Alternate subtitle: a handbook for the committed programmer
-
-![image](https://user-images.githubusercontent.com/693920/192073060-d5f5b80e-d25a-4180-8359-04c60292543f.png)
+# Untitled Programming Book
 
 ## The Goal
+
+You are a programmer. That means you have (at least) two goals.
+
+- code that [[DoesWhatYouIntend]]
+- a sense of [[Oneness]] with your work
+
+The first goal is the _sine qua non_ of the second.
 
 A sense of oneness with your work. "Oneness" isn't quite the right word, and there are many possible near-synonyms: connectedness, identity, care, kindness. Oneness involves:
 
@@ -20,6 +22,13 @@ A sense of oneness with your work. "Oneness" isn't quite the right word, and the
 Code that [[DoesWhatYouIntend]].
 
 This is an easier goal to agree on than code that is "correct" or "high-quality". What "correct" and "high-quality" mean will depend on your context. But we can all agree that if code doesn't do what we intended it to do, it's no good.
+
+## Why is this not already a solved problem?
+Stuff that gets in the way of writing code that does what you intend
+- other people's code (= your code; you are also "other people")
+- bad relationships with teammates, customers, managers
+- nonsensical or counterproductive mandates
+- terrible US immigration laws
 
 ## The Means
 
@@ -37,6 +46,7 @@ Bad software has many causes that are beyond the scope of this book:
 	- errors of omission are much harder to spot than errors of commission.
 	- Is experience the only possible teacher here?
 		- checklists might help
+		- just accept that you can't catch all bugs before shipping. The best you can hope for is to make bugs easy to fix.
 - In my view, the problems caused by code that doesn't do what the programmer intended are relatively few and minor compared to problems from other, more systemic causes. They're more easily fixed, for sure.
 	- Why, then, am I writing this book?
 		- To get you out of the [[AlignmentTrap]]. Earned trust is a precondition for building the right feature/product, and for effective communication.
