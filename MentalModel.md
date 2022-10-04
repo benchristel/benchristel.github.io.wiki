@@ -12,6 +12,7 @@ A [[Theory]] is a mental model that has been shared, subjected to critique and p
 >
 > - The purpose of the substitution is to help us think about procedure application, not to provide a description of how the interpreter really works. Typical interpreters do not evaluate procedure applications by manipulating the text of a procedure to substitute values for the formal parameters. [. . .]
 > - Over the course of this book, we will present a sequence of increasingly elaborate models of how interpreters work, culminating with a complete implementation of an interpreter and compiler [. . .]. The substitution model is only the first of these models—a way to get started thinking formally about the evaluation process. In general, when modeling phenomena in science and engineering, we begin with simplified, incomplete models.  As we examine things in greater detail, these simple models become inadequate and must be replaced by more refined models.
+> —pp. 19–20
 
 ## Models Aren't Noumenal
 
@@ -20,3 +21,4 @@ From [[ZenAndTheArtOfMotorcycleMaintenance]]:
 > "The law of gravity and gravity itself _did not exist_ before Isaac Newton. No other conclusion makes sense."
 > "And _what that means_," I say before he can interrupt, "and _what that means_ is that the law of gravity exists _nowhere_ except in people's heads! It's a ghost!" [. . .]
 > "Laws of nature are human _inventions_, like ghosts. Laws of logic, of mathematics are also human inventions, like ghosts. The whole blessed thing is a human invention, including the idea that it _isn't_ a human invention."
+> —pp. 41–42
