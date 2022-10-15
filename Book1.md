@@ -1,32 +1,65 @@
 # Software Application Engineering
 _How to Write Code You Know Will Work_
 
+###### In this book, bold headlines alternate with supporting details.
+
+###### To get the gist, you can just read the headlines.
+As you try to put these ideas into practice, you'll undoubtedly have questions. That is a good time to come back to the book and thoroughly understand the details.
+
 ## What is this book about?
-**Engineering** is the application of science and mathematics to the design of practical things. This book is about engineering **software applications**—software that people can use to solve particular problems.
+###### *Engineering* means applying science and mathematics to the design of practical things, in order to make them more human-friendly, reliable, and economical.
 
 The term **software engineering** is a controversial one in 2022. Programmers, and others involved in the software trade, sometimes muse doubtfully about whether software engineering is a "real" engineering field. I contend that, while much of the software-making that takes place today is not engineering, some of it is, and software could indeed become an engineering discipline in the not-too-distant future. I hope this book will give you a good sense of what such a shift might look like, and get you excited about being involved in it.
 
-Some people worry that if programming becomes engineering, all the fun will be taken out of it. I certainly hope not—and I don't think that's likely, anyway. At "worst," the superficial fun will be replaced by a much deeper _joy_. The worry seems to come from the idea—unfortunately reinforced by too much of the STEM curriculum in schools today—that math, science, and engineering are dry, soulless disciplines, lovable only by people who want to think like machines. That simply isn't accurate. Science and mathematics are, at their heart, the investigation of reality by engaged and curious minds—investigation that is made much easier by an appreciation of beauty. Nor is reality itself depressing. While twentieth-century philosophy has left us with the idea that reality is fundamentally dismal and inhuman, closer investigation reveals this view to be wrong. There is nothing inherently dismal about reality, and a deep understanding of software has the power to show you that, through quasi-mystical insight. Once you grok that insight, science and mathematics become a window through which you can glimpse the awe-inspiring and inexpressible metapattern that generates all experience. So don't worry!
+###### We apply the scientific method to programming by testing our software. We apply mathematics by using type algebra.
 
-### Software is already an engineering field! You just need to do X!
-The software trade abounds with principles and "best practices." Ideas like [[ObjectOrientedProgramming]], [[FunctionalProgramming]], [[SoftwareTest]]ing, [[Mock]]ing, and [[Refactoring]] are part of the common vocabulary of programmers today. I don't see this book as contradicting or challenging these ideas—but you might.
+###### Human-friendliness includes safety, usability, accessibility, and aesthetics—that is, how the software makes you feel.
+This last is often neglected, but it is vitally important. Too many "engineered" systems seem to be perversely designed to make people confused, anxious, or alienated. This is unfortunate, because engineered systems are capable of the opposite: giving people autonomy, control over important parts of their lives, and a sense of deep joy and satisfaction.
 
-The fact is, a lot of the information on the Web about software development "best practices" is oversimplified or phrased in a way that's easy to misinterpret.
+Some people think human-friendliness is a matter best left to UX designers. I think that while designers often know best, engineers have a unique perspective to contribute—one that is sadly underrepresented in many of the software designs in use today. Engineers can point out edge cases the designers may not have thought of, and help clarify the information architecture of the UI so complex information can be presented in an understandable, accurate way. They can also warn designers when a design is likely to cost a lot to implement. A dialogue between the disciplines of UX and engineering is essential to getting a good design.
 
-I see ideas like OOP, not as rules or comprehensive methods, but as techniques that work in certain contexts and address specific problems. If you learned these techniques from a more dogmatic source (or one that was trying to sell you a particular technology) you might find that I'm challenging your beliefs. You might not think that what I'm describing could really work in practice. But the fact is, the techniques I describe in this book _really have worked_, in large, complex codebases that I've worked on professionally, and they've enabled me to solve problems that I was unable to solve without them.
+Good designers already use scientific methods (user testing), and scientifically-derived principles (like Fitts's Law) in their designs. To the extent that these methods and principles motivate the design, design _is_ engineering!
 
-But don't take my word for it—read the sources I list in the bibliography.
+###### Reliability means the software is controllable and doesn't surprise its user.
+This means no bugs. A bug is a behavior (often surprising) that doesn't help the user achieve their goal. The bug is surprising because it doesn't fit the user's mental model of the software.
 
-### Limitations
-I call this book _Software **Application** Engineering_ because I do not have enough experience with systems programming to feel confident saying anything about it, or giving examples from it. The ideas and techniques in this book may not be applicable to, say, the engineering of operating systems. That said, I would be very surprised if they were not applicable _at all_ to such systems. Most likely they will just require adaptation or reinterpretation—reading between the lines, if you will. Principles still more general than the ones in this book might someday elucidate a comprehensive theory of software engineering, one that includes both applications and systems programming. That will have to wait for another book, though.
+Any surprising behavior can be perceived as a bug, even if it's the behavior the programmer intended.
 
-## The Goal
+Reliability is an outcome of observability and testability.
+###### Economy means lowering costs and making appropriate cost/value tradeoffs where required.
+It might also mean predictability of the cost to develop software, but alas, I cannot claim to have solved that problem. My hope—and it is only a hope—is that simply by lowering the cost of software development and adding functionality in small increments, predictability will cease to be a large concern.
+
+While some might believe engineering is all about tradeoffs, I think that the best solutions come from transcending tradeoffs, which often represent false dichotomies. E.g. in a healthy software project, there is no tradeoff between cost and quality. My experience is that low quality is such a strong driver of increased costs that efforts to improve quality actually speed up the overall pace of feature delivery.
+
+###### This book is about engineering *software applications*—software that people can use to solve particular problems.
+
+Topics covered in this book include:
+
+- How to design code to be defect-free, understandable, and reusable
+- How to use tests and types to construct an argument that code is correct
+- How to handle errors without sacrificing clarity of code
+
+The approach to software engineering described in this book unifies concepts from different subfields of programming that have historically been thought of as distinct. You'll learn how and when to approach a problem with [[ProceduralProgramming]], [[ObjectOrientedProgramming]], or [[FunctionalProgramming]], and how to combine these styles into a coherent software system. You'll learn when to prefer exceptions over error return values, when to design up-front and when to [[Refactor]], and the value of both [[AlgebraicType]]s and [[SoftwareTesting]]. Along the way, you'll gain a new appreciation for the scientific method, and you'll see how apparently incompatible [[MentalModel]]s can be reconciled as partial descriptions of the same ground truth. Ultimately, you'll learn how to create software that *reliably works*, and you'll be able to explain to yourself and others why you make the design and coding decisions you do.
+
+I call this book _Software **Application** Engineering_ because I do not have enough experience with systems programming to feel confident saying anything about it, or giving examples from it. The ideas and techniques in this book may not be applicable to, say, the engineering of operating systems. That said, I would be very surprised if they were not applicable _at all_ to such systems. Most likely they will just require adaptation or reinterpretation—reading between the lines, if you will. Principles still more general than the ones in this book might someday elucidate a comprehensive theory of information-systems engineering, one that includes applications and systems programming, and perhaps even hardware. That will have to wait for another book, though.
+
+###### "Engineering" does not mean you have to think or act according to rigid, bureaucratic procedures.
+
+Some people worry that if programming becomes engineering, all the fun will be taken out of it. I certainly hope not—and I don't think that's likely, anyway. At "worst," the superficial fun will be replaced by a much deeper _joy_. The worry seems to come from the idea—unfortunately reinforced by too much of the STEM curriculum in schools today—that math, science, and engineering are dry, soulless disciplines, lovable only by people who want to think like machines. That simply isn't accurate. Science and mathematics are, at their heart, the investigation of reality by engaged and curious minds—investigation that is made much easier by creativity and an appreciation of beauty. Nor is the reality that science reveals to us depressing. While twentieth-century philosophy has left us with the idea that reality is fundamentally machine-like and inhuman, closer investigation reveals this view to be miguided. There is nothing _fundamentally true_ about the view that the universe is like a machine—that view is an incomplete mental model, like any other. A deep understanding of software has the power to reveal this to you, through quasi-mystical insight. Once you grok that insight, science and mathematics become a window through which you can glimpse the awe-inspiring and inexpressible metapattern that generates all experience. So don't worry!
+
+###### In fact, curiosity, adaptability, and creativity are the core of the engineering mindset.
+## The task of programming
+###### Our task as programmers is to create software systems that do what we intend.
+
+Define [[SoftwareSystem]]
 
 Code that [[DoesWhatYouIntend]].
 
 This is an easier goal to agree on than code that is "correct" or "high-quality". What "correct" and "high-quality" mean will depend on your context. But we can all agree that if code doesn't do what we intended it to do, it's no good.
 
-## Why is this hard?
+Definitions of [[SoftwareQuality]] often focus on conformance to requirements. For application software, this is problematic, because we almost never have a complete and correct description of "requirements" before we start writing code. We discover "requirements" as we build the software and observe people using it. Furthermore, the "requirements" are not really requirements, in the sense of "behaviors the software must exhibit to be considered a success". They're more like options: "this is one possible way of solving the user's problem". We're constantly weighing the cost and value of these options, some of which may be incompatible with each other, to design the product.
+
+###### Our first challenge is to define, even imprecisely, what the system is supposed to do.
 
 [[TheTaskOfProgramming]]
 
@@ -34,6 +67,56 @@ No one pays for code for code's sake—they pay for the behavior of the running 
 
 It's easy to lose sight of this while coding, because code is easy to change. The risk of making the _wrong_ change should give us pause—though too often it doesn't. It's easy to forge ahead with false confidence, thinking (or more soberly, hoping) that things will just work out. The reason this seems easy is that obtaining true confidence seems prohibitively _hard_. It would be nice if our systems had the simplicity and lucidity of textbook examples, but they don't, so we make do.
 
+###### Then we have to encode an infinite set of potential behaviors in a compact and intelligible form.
+###### Finally, and forever, we must grapple with the fact that the context we're operating in changes over time.
+Even if we're developing against a frozen specification, code that we've already written becomes part of the context of future development. We can't keep the whole system in our heads, and it doesn't spring into being all at once like Athena out of the head of Zeus. When developing any system larger than a few lines of code, we have to design, code, and test in small increments. 
+
+Much of the effort of programming is in understanding the context in which the next increment of functionality is to take shape. That means learning about existing code—our own or other people's. I estimate that half of my working hours are spent learning: reading code or documentation, or probing the code with tests or other experiments. A further quarter of my time goes toward communicating and recording what I learned, in code, tests, or documentation—essentially the flip side of learning, since I do this in the hope that it will let my teammates learn what I just learned more quickly. Most of the rest of the time I'm thinking about how to solve a problem computationally—what Rich Hickey calls "hammock-driven development". Only a tiny fraction of my time—a few percent—is spent typing code.
+
+This means that if we want to look for ways to reduce the cost of software development, we must look for ways to reduce the cost of learning and communication. Further improvements in programming language design (which might help with computation problem solving) or input methods (which would help with typing in code) can't reduce the overall cost by more than a quarter or so.
+
+characteristics may be explicable only in the context of history. E.g. "we're leaving this database column around because it's needed for backwards compatibility, even though we don't write to it anymore". While such historical explanations may not be completely avoidable, we should strive to minimize them where possible. Admitting a historical explanation for something basically means that part of the software that was once the "form", the object of design, has escaped our control and become the "context", which our designs must now accommodate.
+
+Worth emphasizing: there is no contradiction between sound design / traceable decisions and agile development. If we learn something new and need to change a decision, the system _should_ be changeable enough for us to completely reverse the old, bad decision and cleanly encode the new decision.
+
+A project that rushes forward without any foresight will have no provisions for change. Effective design and engineering _enable_ change. They don't obstruct it. The techniques described in this book are largely about change-enablement.
+
+## Mental Models
+###### Programming is hard, in part, because all of our reasoning takes place in the abstracted universe of mental models, which never completely match reality.
+The map is not the territory.
+
+This is true even of the hard sciences like physics—observe the apparent contradiction between relativity and quantum mechanics, both of which make correct and useful predictions and without both of which certain phenomena would be inexplicable.
+
+It seems we may always need multiple models to explain our universe—and a _complete_ set of models may always present internal contradictions.
+
+###### Our first technique for dealing with this is to make our models match reality as closely as possible.
+Testing software gets us closer to this goal. By testing the software, we can form a better picture for ourselves of how it works.
+###### Our second, more powerful technique is to make _reality match the model_ as closely as possible. 
+To make a program do what we intend, we have to establish a clea
+mapping between the parts of the program and the parts of our mental models of it.
+
+This is one of the claimed benefits of object-oriented design and domain-driven design. Our mental model of the program uses certain concepts, so why not use technologies that let us put those concepts directly into the code?
+###### Our third technique, which saves the day when all else fails (as it often does), is to bring multiple, complementary models to bear.
+
+###### This description of the engineering task is, itself, a partial and simplified model.
+###### The OODA loop is one model of the model-creation process
+The "orient" step is where models get created.
+
+"Decide" could also be phrased "ask a question" (as in, formulate the question to yourself), and "Act" as "do an experiment to answer the question". You then "observe" the results of the experiment, and around the loop you go again.
+
+## Starting with a test
+At some point in this book, I'm going to have to show you code. Since we've talked about the behavior model of software systems, writing a test that expreses the behavior of some piece of software seems like as good a place as any to begin.
+
+###### A test is a self-verifying example of correct behavior.
+###### 
+
+## Testing the tests
+###### Code expresses a theory about how to solve a problem.
+###### A test is a reproducible experiment that can disprove the theory expressed by the code.
+In other words, a test can quickly, reliably, and automatically tell you, "no, that won't work".
+###### In order for a test to be valuable, it must be possible for the test to fail.
+###### Tests are worth more when they give understandable failure messages.
+###### Therefore, test your tests by watching them fail when the code is broken.
 ## The Means
 What we seek is a workable mental model of our software—what [[PeterNaur]] in [[ProgrammingAsTheoryBuilding]] calls a _theory_ of the software. Actually, we need several mental models. Each model will give us a wrong or incomplete impression of some details, so having multiple models is necessary to fill the gaps.
 
