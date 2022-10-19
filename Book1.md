@@ -6,6 +6,7 @@ _How to Write Code You Know Will Work_
 ###### To get the gist, you can just read the headlines.
 As you try to put these ideas into practice, you'll undoubtedly have questions. That is a good time to come back to the book and thoroughly understand the details.
 
+###### The programming language used in this book is TypeScript.
 ## What is this book about?
 ###### *Engineering* means applying science and mathematics to the design of practical things, in order to make them more human-friendly, reliable, and economical.
 
@@ -47,9 +48,9 @@ I call this book _Software **Application** Engineering_ because I do not have en
 
 Some people worry that if programming becomes engineering, all the fun will be taken out of it. I certainly hope not—and I don't think that's likely, anyway. At "worst," the superficial fun will be replaced by a much deeper _joy_. The worry seems to come from the idea—unfortunately reinforced by too much of the STEM curriculum in schools today—that math, science, and engineering are dry, soulless disciplines, lovable only by people who want to think like machines. That simply isn't accurate. Science and mathematics are, at their heart, the investigation of reality by engaged and curious minds—investigation that is made much easier by creativity and an appreciation of beauty. Nor is the reality that science reveals to us depressing. While twentieth-century philosophy has left us with the idea that reality is fundamentally machine-like and inhuman, closer investigation reveals this view to be miguided. There is nothing _fundamentally true_ about the view that the universe is like a machine—that view is an incomplete mental model, like any other. A deep understanding of software has the power to reveal this to you, through quasi-mystical insight. Once you grok that insight, science and mathematics become a window through which you can glimpse the awe-inspiring and inexpressible metapattern that generates all experience. So don't worry!
 
-###### In fact, curiosity, adaptability, and creativity are the core of the engineering mindset.
-## The task of programming
-###### Our task as programmers is to create software systems that do what we intend.
+###### In fact, curiosity, adaptability, and creativity are the core of the engineering mindset. You need good judgment, too.
+## The Goal
+###### The first goal of software engineering is to make software that does what we intend. 
 
 Define [[SoftwareSystem]]
 
@@ -59,16 +60,9 @@ This is an easier goal to agree on than code that is "correct" or "high-quality"
 
 Definitions of [[SoftwareQuality]] often focus on conformance to requirements. For application software, this is problematic, because we almost never have a complete and correct description of "requirements" before we start writing code. We discover "requirements" as we build the software and observe people using it. Furthermore, the "requirements" are not really requirements, in the sense of "behaviors the software must exhibit to be considered a success". They're more like options: "this is one possible way of solving the user's problem". We're constantly weighing the cost and value of these options, some of which may be incompatible with each other, to design the product.
 
-###### Our first challenge is to define, even imprecisely, what the system is supposed to do.
-
-[[TheTaskOfProgramming]]
-
-No one pays for code for code's sake—they pay for the behavior of the running system. Therefore, our job as programmers is to shape our [[SoftwareSystem]]'s [[Behavior]]. In general, the behavior is an infinite set of desirable [[Interaction]]s. We're tasked with sculpting an infinitely large shape in hyperspace, using finite means—finite code and finite brainpower.
-
-It's easy to lose sight of this while coding, because code is easy to change. The risk of making the _wrong_ change should give us pause—though too often it doesn't. It's easy to forge ahead with false confidence, thinking (or more soberly, hoping) that things will just work out. The reason this seems easy is that obtaining true confidence seems prohibitively _hard_. It would be nice if our systems had the simplicity and lucidity of textbook examples, but they don't, so we make do.
-
-###### Then we have to encode an infinite set of potential behaviors in a compact and intelligible form.
-###### Finally, and forever, we must grapple with the fact that the context we're operating in changes over time.
+###### Our second goal is to be able to explain, rationally, why we believe that the software does what we intend.
+If we can't explain why the system works, to ourselves and others, with evidence and arguments, then we have no firm basis for asserting _that_ it works. Other people are likely to look at the code and see an unintelligible mess—legacy code. We certainly are going to have a hard time keeping it working as we change it....
+###### Our third goal is to keep the system going in the face of change, because the context we're operating in always changes over time.
 Even if we're developing against a frozen specification, code that we've already written becomes part of the context of future development. We can't keep the whole system in our heads, and it doesn't spring into being all at once like Athena out of the head of Zeus. When developing any system larger than a few lines of code, we have to design, code, and test in small increments. 
 
 Much of the effort of programming is in understanding the context in which the next increment of functionality is to take shape. That means learning about existing code—our own or other people's. I estimate that half of my working hours are spent learning: reading code or documentation, or probing the code with tests or other experiments. A further quarter of my time goes toward communicating and recording what I learned, in code, tests, or documentation—essentially the flip side of learning, since I do this in the hope that it will let my teammates learn what I just learned more quickly. Most of the rest of the time I'm thinking about how to solve a problem computationally—what Rich Hickey calls "hammock-driven development". Only a tiny fraction of my time—a few percent—is spent typing code.
@@ -81,7 +75,30 @@ Worth emphasizing: there is no contradiction between sound design / traceable de
 
 A project that rushes forward without any foresight will have no provisions for change. Effective design and engineering _enable_ change. They don't obstruct it. The techniques described in this book are largely about change-enablement.
 
+## Modeling Software Systems' Behavior
+###### In order to know if a software system does what we intend, we first have to be able to describe what the system does. "What the system does" is called its _behavior_.
+###### To grasp the behavior of a system, we first divide the system into _components_. The behavior of the system is the set of possible _interactions_ among those components. An interaction is a sequence of discrete _messages_.
+###### Creating systems that do what we intend is hard in two ways. First we have to define, even imprecisely, what the system is supposed to do.
+
+[[TheTaskOfProgramming]]
+
+No one pays for code for code's sake—they pay for the behavior of the running system. Therefore, our job as programmers is to shape our [[SoftwareSystem]]'s [[Behavior]]. In general, the behavior is an infinite set of desirable [[Interaction]]s. We're tasked with sculpting an infinitely large shape in hyperspace, using finite means—finite code and finite brainpower.
+
+It's easy to lose sight of this while coding, because code is easy to change. The risk of making the _wrong_ change should give us pause—though too often it doesn't. It's easy to forge ahead with false confidence, thinking (or more soberly, hoping) that things will just work out. The reason this seems easy is that obtaining true confidence seems prohibitively _hard_. It would be nice if our systems had the simplicity and lucidity of textbook examples, but they don't, so we make do.
+
+###### Then we have to encode an infinite set of potential behaviors in a compact form.
+## What do programmers actually do all day?
+###### About half my programming time is spent learning.
+###### A large chunk of the remaining time is spent communicating what I've learned.
+###### The rest of the time I'm inventing new things—that is, solving novel problems computationally.
+###### The time it takes to type in the code is insignificant compared to all of the other work—learning, communicating, and inventing. It's only 1 or 2 percent of the total.
+###### With this in mind, it is obvious why Brooks' Law—that adding staff to a late software project makes it later—is true.
+###### Most of our job is _understanding_—and 10 people can't understand something faster than one person can.
+Given that learning and understanding are so fundamental to programming, let's spend a few pages considering the nature of understanding. The next chapter, on mental models, delves into this issue.
 ## Mental Models
+###### To make any prediction or inference about the external world, we use a three-step process. First, we abstract the incoming sensory data into a model—a toy virtual universe in our minds.
+###### Then, we reason about this model to draw conclusions. We can use the model to "simulate" possible futures and find out what might happen in the external world.
+###### Finally, we map our model back onto the world to figure out what we should do or say to get the outcome we want.
 ###### Programming is hard, in part, because all of our reasoning takes place in the abstracted universe of mental models, which never completely match reality.
 The map is not the territory.
 
