@@ -49,6 +49,18 @@ I call this book _Software **Application** Engineering_ because I do not have en
 Some people worry that if programming becomes engineering, all the fun will be taken out of it. I certainly hope not—and I don't think that's likely, anyway. At "worst," the superficial fun will be replaced by a much deeper _joy_. The worry seems to come from the idea—unfortunately reinforced by too much of the STEM curriculum in schools today—that math, science, and engineering are dry, soulless disciplines, lovable only by people who want to think like machines. That simply isn't accurate. Science and mathematics are, at their heart, the investigation of reality by engaged and curious minds—investigation that is made much easier by creativity and an appreciation of beauty. Nor is the reality that science reveals to us depressing. While twentieth-century philosophy has left us with the idea that reality is fundamentally machine-like and inhuman, closer investigation reveals this view to be miguided. There is nothing _fundamentally true_ about the view that the universe is like a machine—that view is an incomplete mental model, like any other. A deep understanding of software has the power to reveal this to you, through quasi-mystical insight. Once you grok that insight, science and mathematics become a window through which you can glimpse the awe-inspiring and inexpressible metapattern that generates all experience. So don't worry!
 
 ###### In fact, curiosity, adaptability, and creativity are the core of the engineering mindset. You need good judgment, too.
+###### This book does not present a "process" or "method" that you can follow step by step.
+When something is perfectly algorithmically solvable in computing, we tend to automate it. E.g. compilation.
+###### Rather, it presents a set of heuristics and "views" of programming—techniques for understanding existing software and making it do what you want.
+These techniques may or may not be applicable in your situation. The important thing is not just to learn the techniques, but to understand when and why they're useful.
+## The Problem
+###### As programmers, we're generally tasked with making changes to an existing software system.
+###### The first thing we have to do is understand that existing system.
+###### The code for large systems is too complex to understand in minute detail, so we build simplified mental models.
+###### Then we reason deductively from those models to predict what will happen in a given situation.
+###### All models have flaws, because they're simplifications. But if our models are good enough, our predictions generally will be, too.
+###### If our models allow us to correctly predict what the system will do when we make a given change to it, we can change it safely.
+###### Each of the techniques in this book helps with at least one of four things: understanding programs (building models), designing programs so they can be modeled more effectively, predicting the results of changes, and changing programs.
 ## The Goal
 ###### The first goal of software engineering is to make software that does what we intend. 
 
@@ -95,37 +107,11 @@ It's easy to lose sight of this while coding, because code is easy to change. Th
 ###### With this in mind, it is obvious why Brooks' Law—that adding staff to a late software project makes it later—is true.
 ###### Most of our job is _understanding_—and 10 people can't understand something faster than one person can.
 Given that learning and understanding are so fundamental to programming, let's spend a few pages considering the nature of understanding. The next chapter, on mental models, delves into this issue.
-## Mental Models
-###### To make any prediction or inference about the external world, we use a three-step process. First, we abstract the incoming sensory data into a model—a toy virtual universe in our minds.
-###### Then, we reason about this model to draw conclusions. We can use the model to "simulate" possible futures and find out what might happen in the external world.
-###### Finally, we map our model back onto the world to figure out what we should do or say to get the outcome we want.
-###### Programming is hard, in part, because all of our reasoning takes place in the abstracted universe of mental models, which never completely match reality.
-The map is not the territory.
-
-This is true even of the hard sciences like physics—observe the apparent contradiction between relativity and quantum mechanics, both of which make correct and useful predictions and without both of which certain phenomena would be inexplicable.
-
-It seems we may always need multiple models to explain our universe—and a _complete_ set of models may always present internal contradictions.
-
-###### Our first technique for dealing with this is to make our models match reality as closely as possible.
-Testing software gets us closer to this goal. By testing the software, we can form a better picture for ourselves of how it works.
-###### Our second, more powerful technique is to make _reality match the model_ as closely as possible. 
-To make a program do what we intend, we have to establish a clea
-mapping between the parts of the program and the parts of our mental models of it.
-
-This is one of the claimed benefits of object-oriented design and domain-driven design. Our mental model of the program uses certain concepts, so why not use technologies that let us put those concepts directly into the code?
-###### Our third technique, which saves the day when all else fails (as it often does), is to bring multiple, complementary models to bear.
-
-###### This description of the engineering task is, itself, a partial and simplified model.
-###### The OODA loop is one model of the model-creation process
-The "orient" step is where models get created.
-
-"Decide" could also be phrased "ask a question" (as in, formulate the question to yourself), and "Act" as "do an experiment to answer the question". You then "observe" the results of the experiment, and around the loop you go again.
 
 ## Starting with a test
 At some point in this book, I'm going to have to show you code. Since we've talked about the behavior model of software systems, writing a test that expreses the behavior of some piece of software seems like as good a place as any to begin.
 
 ###### A test is a self-verifying example of correct behavior.
-###### 
 
 ## Testing the tests
 ###### Code expresses a theory about how to solve a problem.
