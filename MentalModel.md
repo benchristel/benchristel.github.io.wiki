@@ -22,3 +22,11 @@ From [[ZenAndTheArtOfMotorcycleMaintenance]]:
 > "And _what that means_," I say before he can interrupt, "and _what that means_ is that the law of gravity exists _nowhere_ except in people's heads! It's a ghost!" [. . .]
 > "Laws of nature are human _inventions_, like ghosts. Laws of logic, of mathematics are also human inventions, like ghosts. The whole blessed thing is a human invention, including the idea that it _isn't_ a human invention."
 > —pp. 41–42
+
+I spotted [this question on StackExchange](https://physics.stackexchange.com/questions/732946/how-does-an-electric-field-apply-force-to-charged-particles): "How does an electric field apply force to charged particles". The author expresses their confusion better than I can:
+
+> Im curious as how exactly a “field” (in this case the electric field) physically applies a force to positive and negative charges within its field. What interact action takes place? Does a charge simply “touch” the field and experiences a force at the point of contact? I understand this may not be the correct terminolgy but any clarification that can help me visualize this would be greatly appreciated!
+
+The author seems to believe that "electric fields" and "charges" are noumenal objects, which scientific investigation has discovered by _sensing them directly_, and that the nature of their interaction is similarly noumenal and directly observable.
+
+All of the answers to the question approach, with varying degrees of clarity, the idea that fields and charges are not noumenal objects, but human-invented mental models. They're just mental models that help us map reality to something mathematically tractable, in order to predict certain phenomena.
