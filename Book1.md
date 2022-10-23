@@ -83,8 +83,12 @@ Some people worry that if programming becomes engineering, all the fun will be t
 While some might believe engineering is all about tradeoffs, I think that the best solutions come from transcending tradeoffs ([[GoUpALevel]]), which often represent false dichotomies. E.g. in a healthy software project, there is no tradeoff between cost and quality. My experience is that low quality is such a strong driver of increased costs that efforts to improve quality actually speed up the overall pace of feature delivery.
 
 ###### Accordingly, this book does not present a "process" or "method" that you can follow step by step.
-###### Rather, it presents a set of heuristics and "views" of programming—techniques for understanding existing software and making it do what you want.
-These techniques may or may not be applicable in your situation. The important thing is not just to learn the techniques, but to understand when and why they're useful.
+###### Rather, it presents a set of heuristics, mental models, and techniques.
+These techniques may or may not be applicable in your situation. The important thing is not just to learn the techniques, but to understand when and why they're useful. Most of the bad software I have worked on was created by applying the wrong "best practices" in situations where those practices weren't appropriate. Don't let your systems meet the same fate they did!
+
+The mental models of software and software development presented in this book, like all mental models, are incomplete. To quote George Box, "All models are wrong, but some models are useful." Throughout this book, as I refer to various models, I point out the situations where I know them to be wrong or incomplete. They may, of course, have other flaws that I don't know about. But I hope that by calling your attention to the known flaws, I'll prepare you to spot the ones I don't know about yet.
+
+Although all of the models are wrong, they are wrong in different ways, so they complement each other. Each fills gaps left by the others. By learning to use all of the models you can get a comprehensive picture of your software systems.
 
 <!--
 ## Why we need engineering
@@ -115,8 +119,10 @@ It might also mean predictability of the cost to develop software, but alas, I c
 ###### All models have flaws, because they're simplifications. But if our models are good enough, our predictions generally will be, too.
 ###### If our models allow us to correctly predict what the system will do when we make a given change to it, we can change it safely.
 ###### Each of the techniques in this book helps with at least one of four things: understanding programs (building models), designing programs so they can be modeled more effectively, predicting the results of changes, and changing programs.
-## The Goal
-###### The first goal of software engineering is to make software that does what we intend. 
+###### Remember, always, that the map is not the territory. Models are not reality.
+
+## Model 1: The Behavior of a Software System
+###### The first goal of software engineering is to make software that does what we intend.
 
 Define [[SoftwareSystem]]
 
@@ -125,6 +131,25 @@ Code that [[DoesWhatYouIntend]].
 This is an easier goal to agree on than code that is "correct" or "high-quality". What "correct" and "high-quality" mean will depend on your context. But we can all agree that if code doesn't do what we intended it to do, it's no good.
 
 Definitions of [[SoftwareQuality]] often focus on conformance to requirements. For application software, this is problematic, because we almost never have a complete and correct description of "requirements" before we start writing code. We discover "requirements" as we build the software and observe people using it. Furthermore, the "requirements" are not really requirements, in the sense of "behaviors the software must exhibit to be considered a success". They're more like options: "this is one possible way of solving the user's problem". We're constantly weighing the cost and value of these options, some of which may be incompatible with each other, to design the product.
+
+
+
+###### In order to know if a software system does what we intend, we first have to be able to describe what the system does. "What the system does" is called its _behavior_.
+###### To model the behavior of a system, we first divide the system into _components_. Services, processes, devices, and users might all be modeled as components.
+###### The behavior of the system is the set of possible _interactions_ among those components. An interaction is a sequence of discrete _messages_.
+###### As an example, consider the behavior of a pocket calculator—the kind that a grade-school student might use.
+###### In general, the behavior is an infinite set of possible interactions.
+This is part of why developing software is so hard. If we model the set of all message-sequences as a hyperdimensional space, then the task of defining the software's behavior is equivalent to sculpting a very complicated, infinitely large "shape" in that hyperdimensional space. That "shape" is the boundary separating desirable interactions from undesirable ones. We have to describe this shape indirectly, by writing code that will generate it, and that code has to be simple enough to fit in our heads.
+
+The task sounds impossible, and perhaps it is. But even if we cannot achieve perfection, we can get close.
+
+###### The "behavior" model is useful, first of all, because it allows us to communicate with some precision about what the software should and should not do.
+
+###### Second, the behavior model is useful because we can translate interactions directly into automated tests. These tests demonstrate that, at least in the few situations we've tested, the software does exactly what we intended it to do.
+
+Of course, without knowing how the software is structured internally, we have no way of knowing if those tests say anything _in general_ about the correctness of our code. If we have a test demonstrating that typing  `1 + 1 =`  into our calculator produces `2`, we can't necessarily conclude that `2 + 2 = 4` is working correctly. Ben Moseley and Peter Marks, in "Out of the Tar Pit", remark that "testing for one set of inputs tells you nothing at all about the behaviour with a different set of inputs," but I think they overstate their case. While their statement is formally true, in practice the situation is not quite as bleak as that. When code is _simple_, we can convince ourselves that it is correct without exhaustively testing every possible set of inputs. The importance of simplicity cannot be overstated. It is vital to science—in fact, we need simplicity to be able to form any kind of general picture of reality at all. The next section, which compares test-driven development to the scientific method, explains exactly how simplicity operates in the context of software development.
+
+## The Goal
 
 ###### Our second goal is to be able to explain, rationally, why we believe that the software does what we intend.
 If we can't explain why the system works, to ourselves and others, with evidence and arguments, then we have no firm basis for asserting _that_ it works. Other people are likely to look at the code and see an unintelligible mess—legacy code. We certainly are going to have a hard time keeping it working as we change it....
@@ -142,8 +167,7 @@ Worth emphasizing: there is no contradiction between sound design / traceable de
 A project that rushes forward without any foresight will have no provisions for change. Effective design and engineering _enable_ change. They don't obstruct it. The techniques described in this book are largely about change-enablement.
 
 ## Modeling Software Systems' Behavior
-###### In order to know if a software system does what we intend, we first have to be able to describe what the system does. "What the system does" is called its _behavior_.
-###### To grasp the behavior of a system, we first divide the system into _components_. The behavior of the system is the set of possible _interactions_ among those components. An interaction is a sequence of discrete _messages_.
+
 ###### Creating systems that do what we intend is hard in two ways. First we have to define, even imprecisely, what the system is supposed to do.
 
 [[TheTaskOfProgramming]]
