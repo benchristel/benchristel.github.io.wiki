@@ -7,12 +7,88 @@ _How to Write Code You Know Will Work_
 As you try to put these ideas into practice, you'll undoubtedly have questions. That is a good time to come back to the book and thoroughly understand the details.
 
 ###### The programming language used in this book is TypeScript.
-## What is this book about?
-###### *Engineering* means applying science and mathematics to the design of practical things, in order to make them more human-friendly, reliable, and economical.
+## What is Software Engineering?
+###### *Engineering* means applying science and mathematics to the design of practical things, in order to make them a better fit for the contexts of their creation, distribution, use, (and retirement).
+
+The goal of software engineering is to create systems that are free of errors and annoyances, easy to change, and satisfying to work on and use. This book explains how to write code that has these attributes.
+
+The fundamental techniques are **test-driven development** and **type-driven design**. These techniques aid the creation of **multi-paradigm code** that can be **mentally modeled** and therefore **known to behave a certain way**. When we understand what code does, how, and why, we can **change it without fear of breaking it**. That makes the system **satisfying to work on** because the outcomes we produce are in proportion to our effort: working on the software creates value reliably and steadily, without turmoil, catastrophe, or heroism. All these qualities enable us to adapt the system to the changing needs of its users, so it stays **useful and usable** in the long run.
 
 The term **software engineering** is a controversial one in 2022. Programmers, and others involved in the software trade, sometimes muse doubtfully about whether software engineering is a "real" engineering field. I contend that, while much of the software-making that takes place today is not engineering, some of it is, and software could indeed become an engineering discipline in the not-too-distant future. I hope this book will give you a good sense of what such a shift might look like, and get you excited about being involved in it.
 
 ###### We apply the scientific method to programming by testing our software. We apply mathematics by using type algebra.
+
+I used to think that there wasn't much science in computer science, and not much interesting math in your average web application. What do science and math have to do with building better software?
+
+A lot, it turns out. While "science" in the sense of "the study of the natural world" isn't really applicable to software, we can use a version of the scientific method to help us develop simple programs that exhibit the behavior required of them. That scientific method is called **test-driven development**.
+
+A note on test-driven development: TDD is one of the most misused and maligned buzzwords in the software field today. If you've learned it from a source other than Kent Beck's original book _Test Driven Development by Example_, you've likely been exposed to some unhelpfully dogmatic ideas along with the good stuff. If you've tried TDD and hated it, well... I hope this book will convince you to give it a second chance. To clarify what I think TDD is *not*, here is a short list:
+
+Test-driven development is **NOT**:
+- writing tests for every method of every class
+- automated testing through the UI
+- always writing tests before the production code
+- 100% test coverage
+- testing units of code in isolation by mocking out all their dependencies
+- having to wait more than a fraction of a second for your tests to run
+
+If these are the things about "TDD" that have vexed you (or your coworkers), you might like this book.
+
+Math enters the picture in the form of **type algebra**, which is a system of logical rules for reasoning about types. A **type** is a set of possible values. So, for example, when we talk about the _type_ of a variable, we're talking about the set of values that could be stored in that variable.
+
+A **type system** is a language for expressing theorems about a program—statements like "the `concat` function is always called with two strings as arguments, and always returns a string". A **type checker** is a program we can run on our code, which tries to prove that all the theorems we've stated are true. If it can't prove some of them, we get a **type error**. 
+
+A note on type systems: many programmers' only exposure to types is via Java and C, which I think is dreadfully unfortunate. These languages have horrible, bungled type systems that are hardly deserving of the name. Their type annotations exist mainly to help the compiler optimize the code, not to help the programmer.
+
+Much better type systems—ones that _do_ substantially help the programmer—exist, and this book focuses on those. **TypeScript** is one of the good ones. It is an **algebraic type system**, which means its types can be **composed** to form more sophisticated types. For instance, you can have so called **union types** like this, which allow a value to be any of a set of alternatives:
+
+```ts
+// The httpResponse variable can contain either the exact string
+// "pending", an Error object, or a response object with a `data`
+// property.
+let httpResponse: "pending" | Error | {data: string}
+```
+
+Unlike the type systems of Java and C, which are riddled with opportunities for NullPointerExceptions and segmentation faults, TypeScript can effectively rule out the equivalent errors from JavaScript code. What this means is that if the type checker accepts your code, you do not have to worry about those kinds of errors. That dramatically simplifies the process of reasoning about the software.
+
+Even with good tests and good type systems, many programmers still see them as an annoying stumbling block—just one more thing they have to deal with before they can ship their code. I used to have this adversarial relationship with tests and types, but over time I discovered that, with the right approach, they can be extremely useful. The test failures and type errors cease to be annoying once you gain intellectual control over them and begin to wield them as a tool. The error messages can form a kind of self-checking to-do list, reminding you what still needs to be fixed up after your last change. And there are subtler and more powerful benefits too, which will be explored in depth throughout the rest of this book.
+
+<!--
+###### The main purpose of these techniques is to make the software easier for programmers to understand and change.
+
+Ease of understanding and change serve the larger goal given above in my definition of "engineering": making the software fit its context.
+
+To fit the context of its production, software must be profitable to its producers, easy and inexpensive to change, and pleasant and satisfying to work on.
+
+To fit the context of its distribution, software must be easy to deploy and release. It often needs to be backward- and forward-compatible with other versions of itself as well.
+
+To fit the context of its use, free of bugs, acccommodating of its users' needs and expectations, and pleasant and satisfying to use. Of course, it also needs to be useful, but that is mainly a product design problem, and outside the scope of this book. Better engineering cannot generally turn a useless software product into a useful one.
+
+To fit the context of its retirement, software TODO
+-->
+
+###### This book is about engineering *software applications*—software that people can use to solve particular problems.
+
+I call this book _Software **Application** Engineering_ because I do not have enough experience with systems programming to feel confident saying anything about it, or giving examples from it. The ideas and techniques in this book may not be applicable to, say, the engineering of operating systems. That said, I would be very surprised if they were not applicable _at all_ to such systems. Most likely they will just require adaptation or reinterpretation—reading between the lines, if you will. Principles still more general than the ones in this book might someday elucidate a comprehensive theory of information-systems engineering, one that includes applications and systems programming, and perhaps even hardware. That will have to wait for another book, though.
+
+
+###### Software engineering is not a matter of thinking or acting according to rigid, bureaucratic procedures, and never will be.
+
+When something is completely algorithmically solvable in software, we tend to automate it. Case in point: compilation. It is likely that more and more programming tasks will be automated, at least partially, as AI becomes more capable. However, to the extent that there is human work involved in software, it will always require intuition, holistic awareness, judgment, ethical values, and knowledge of the world outside the machine.
+
+Some people worry that if programming becomes engineering, all the fun will be taken out of it. I certainly hope not—and I don't think that's likely, anyway. At "worst," the superficial fun will be replaced by a much deeper _joy_. The worry seems to come from the idea—unfortunately reinforced by too much of the STEM curriculum in schools today—that math, science, and engineering are dry, soulless disciplines, lovable only by people who want to think like machines. That simply isn't accurate. Science and mathematics are, at their heart, the investigation of reality by engaged and curious minds—investigation that is made much easier by creativity and an appreciation of beauty. Nor is the reality that science reveals to us depressing. While twentieth-century philosophy has left us with the idea that reality is fundamentally machine-like and inhuman, closer investigation reveals this view to be miguided. There is nothing _fundamentally true_ about the view that the universe is like a machine—that view is an incomplete mental model, like any other. A deep understanding of software has the power to reveal this to you, through quasi-mystical insight. Once you grok that insight, science and mathematics become a window through which you can glimpse the awe-inspiring and inexpressible metapattern that generates all experience. So don't worry!
+
+###### In fact, curiosity, adaptability, and creativity are the core of the engineering mindset. You need good judgment, too.
+
+While some might believe engineering is all about tradeoffs, I think that the best solutions come from transcending tradeoffs ([[GoUpALevel]]), which often represent false dichotomies. E.g. in a healthy software project, there is no tradeoff between cost and quality. My experience is that low quality is such a strong driver of increased costs that efforts to improve quality actually speed up the overall pace of feature delivery.
+
+###### Accordingly, this book does not present a "process" or "method" that you can follow step by step.
+###### Rather, it presents a set of heuristics and "views" of programming—techniques for understanding existing software and making it do what you want.
+These techniques may or may not be applicable in your situation. The important thing is not just to learn the techniques, but to understand when and why they're useful.
+
+<!--
+## Why we need engineering
+###### The goal of software engineering is to make software systems that are satisfying to 
 
 ###### Human-friendliness includes safety, usability, accessibility, and aesthetics—that is, how the software makes you feel.
 This last is often neglected, but it is vitally important. Too many "engineered" systems seem to be perversely designed to make people confused, anxious, or alienated. This is unfortunate, because engineered systems are capable of the opposite: giving people autonomy, control over important parts of their lives, and a sense of deep joy and satisfaction.
@@ -29,31 +105,9 @@ Any surprising behavior can be perceived as a bug, even if it's the behavior the
 Reliability is an outcome of observability and testability.
 ###### Economy means lowering costs and making appropriate cost/value tradeoffs where required.
 It might also mean predictability of the cost to develop software, but alas, I cannot claim to have solved that problem. My hope—and it is only a hope—is that simply by lowering the cost of software development and adding functionality in small increments, predictability will cease to be a large concern.
+-->
 
-While some might believe engineering is all about tradeoffs, I think that the best solutions come from transcending tradeoffs, which often represent false dichotomies. E.g. in a healthy software project, there is no tradeoff between cost and quality. My experience is that low quality is such a strong driver of increased costs that efforts to improve quality actually speed up the overall pace of feature delivery.
-
-###### This book is about engineering *software applications*—software that people can use to solve particular problems.
-
-Topics covered in this book include:
-
-- How to design code to be defect-free, understandable, and reusable
-- How to use tests and types to construct an argument that code is correct
-- How to handle errors without sacrificing clarity of code
-
-The approach to software engineering described in this book unifies concepts from different subfields of programming that have historically been thought of as distinct. You'll learn how and when to approach a problem with [[ProceduralProgramming]], [[ObjectOrientedProgramming]], or [[FunctionalProgramming]], and how to combine these styles into a coherent software system. You'll learn when to prefer exceptions over error return values, when to design up-front and when to [[Refactor]], and the value of both [[AlgebraicType]]s and [[SoftwareTesting]]. Along the way, you'll gain a new appreciation for the scientific method, and you'll see how apparently incompatible [[MentalModel]]s can be reconciled as partial descriptions of the same ground truth. Ultimately, you'll learn how to create software that *reliably works*, and you'll be able to explain to yourself and others why you make the design and coding decisions you do.
-
-I call this book _Software **Application** Engineering_ because I do not have enough experience with systems programming to feel confident saying anything about it, or giving examples from it. The ideas and techniques in this book may not be applicable to, say, the engineering of operating systems. That said, I would be very surprised if they were not applicable _at all_ to such systems. Most likely they will just require adaptation or reinterpretation—reading between the lines, if you will. Principles still more general than the ones in this book might someday elucidate a comprehensive theory of information-systems engineering, one that includes applications and systems programming, and perhaps even hardware. That will have to wait for another book, though.
-
-###### "Engineering" does not mean you have to think or act according to rigid, bureaucratic procedures.
-
-Some people worry that if programming becomes engineering, all the fun will be taken out of it. I certainly hope not—and I don't think that's likely, anyway. At "worst," the superficial fun will be replaced by a much deeper _joy_. The worry seems to come from the idea—unfortunately reinforced by too much of the STEM curriculum in schools today—that math, science, and engineering are dry, soulless disciplines, lovable only by people who want to think like machines. That simply isn't accurate. Science and mathematics are, at their heart, the investigation of reality by engaged and curious minds—investigation that is made much easier by creativity and an appreciation of beauty. Nor is the reality that science reveals to us depressing. While twentieth-century philosophy has left us with the idea that reality is fundamentally machine-like and inhuman, closer investigation reveals this view to be miguided. There is nothing _fundamentally true_ about the view that the universe is like a machine—that view is an incomplete mental model, like any other. A deep understanding of software has the power to reveal this to you, through quasi-mystical insight. Once you grok that insight, science and mathematics become a window through which you can glimpse the awe-inspiring and inexpressible metapattern that generates all experience. So don't worry!
-
-###### In fact, curiosity, adaptability, and creativity are the core of the engineering mindset. You need good judgment, too.
-###### This book does not present a "process" or "method" that you can follow step by step.
-When something is perfectly algorithmically solvable in computing, we tend to automate it. E.g. compilation.
-###### Rather, it presents a set of heuristics and "views" of programming—techniques for understanding existing software and making it do what you want.
-These techniques may or may not be applicable in your situation. The important thing is not just to learn the techniques, but to understand when and why they're useful.
-## The Problem
+## Mental Models
 ###### As programmers, we're generally tasked with making changes to an existing software system.
 ###### The first thing we have to do is understand that existing system.
 ###### The code for large systems is too complex to understand in minute detail, so we build simplified mental models.
