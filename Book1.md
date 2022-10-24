@@ -79,11 +79,11 @@ To fit the context of its use, free of bugs, acccommodating of its users' needs 
 To fit the context of its retirement, software TODO
 -->
 
-###### But tests and types are not cure-alls. They're most effective when paired with particular design approaches.
+###### But tests and types are not cure-alls. They provide more value for their cost when paired with particular design approaches.
 
 GeePaw Hill calls this the [[DrivenPremise]].
 
-###### Designs that maximize the effectiveness of tests and types have another benefit as well: they are easier to reason about than typical designs.
+###### Designs that maximize the value of tests and types have another benefit as well: they are easier to reason about than typical designs.
 ###### In this book I present several mental models for reasoning about test-driven and type-driven code.
 ###### These models are the software equivalent of the plans and schematics that engineers in other fields draw.
 ###### I don't want UML, though. Software engineering is not a matter of thinking or acting according to rigid, bureaucratic procedures, and never will be.
