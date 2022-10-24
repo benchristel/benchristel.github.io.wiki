@@ -1,6 +1,6 @@
 A corollary to [[KranzsLaw]]:
 
-**Any fact that can be known will come to be depended on.**
+**Any knowable fact about a system will eventually be depended on by someone.**
 
 XKCD noted a consequence of this idea: that "every change breaks someone's workflow".
 
