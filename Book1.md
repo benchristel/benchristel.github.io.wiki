@@ -1,11 +1,15 @@
 # Software Application Engineering
 _How to Write Code You Know Will Work_
 
+## About This Book
 ###### In this book, bold headlines alternate with supporting details.
 
 ###### To get the gist, you can just read the headlines.
 As you try to put these ideas into practice, you'll undoubtedly have questions. That is a good time to come back to the book and thoroughly understand the details.
 
+###### This book is for application programmers. My experience is primarily with web applications, so I will focus on those.
+- frontend, backend, or fullstack
+- greenfield or legacy
 ###### The programming language used in this book is TypeScript.
 ## What is Software Engineering?
 ###### *Engineering* means applying science and mathematics to the design of practical things, in order to make them a better fit for the contexts of their creation, distribution, use, (and retirement).
@@ -18,7 +22,7 @@ The term **software engineering** is a controversial one in 2022. Programmers, a
 
 ###### We apply the scientific method to programming by testing our software. We apply mathematics by using type algebra.
 
-I used to think that there wasn't much science in computer science, and not much interesting math in your average web application. What do science and math have to do with building better software?
+I used to think that there wasn't much science in computer science, and not much interesting math in the average web application. What do science and math have to do with building better software?
 
 A lot, it turns out. While "science" in the sense of "the study of the natural world" isn't really applicable to software, we can use a version of the scientific method to help us develop simple programs that exhibit the behavior required of them. That scientific method is called **test-driven development**.
 
@@ -90,6 +94,12 @@ The mental models of software and software development presented in this book, l
 
 Although all of the models are wrong, they are wrong in different ways, so they complement each other. Each fills gaps left by the others. By learning to use all of the models you can get a comprehensive picture of your software systems.
 
+###### At least 10% of the ideas in this book are overblown or wrong.
+
+Why didn't I just take the bad ideas out, then? The problem is, I don't yet know which ones they are.
+
+I've read a lot of books on software. I've noticed that even in the brilliant ones, there are a few ideas that are oversimplified or just haven't stood the test of time. I'd be pretty foolish and arrogant if I thought this book were any different.
+
 <!--
 ## Why we need engineering
 ###### The goal of software engineering is to make software systems that are satisfying to 
@@ -116,8 +126,8 @@ It might also mean predictability of the cost to develop software, but alas, I c
 ###### The first thing we have to do is understand that existing system.
 ###### The code for large systems is too complex to understand in minute detail, so we build simplified mental models.
 ###### Then we reason deductively from those models to predict what will happen in a given situation.
-###### All models have flaws, because they're simplifications. But if our models are good enough, our predictions generally will be, too.
-###### If our models allow us to correctly predict what the system will do when we make a given change to it, we can change it safely.
+###### All models have flaws, because they're simplified views of reality. But if our models capture the important aspects of reality well enough, our  predictions will generally be good.
+###### If our models allow us to correctly predict what the system will do when we make a given change to it, we can change it easily and reliably.
 ###### Each of the techniques in this book helps with at least one of four things: understanding programs (building models), designing programs so they can be modeled more effectively, predicting the results of changes, and changing programs.
 ###### Remember, always, that the map is not the territory. Models are not reality.
 
@@ -139,16 +149,92 @@ Definitions of [[SoftwareQuality]] often focus on conformance to requirements. F
 ###### The behavior of the system is the set of possible _interactions_ among those components. An interaction is a sequence of discrete _messages_.
 ###### As an example, consider the behavior of a pocket calculator—the kind that a grade-school student might use.
 ###### In general, the behavior is an infinite set of possible interactions.
-This is part of why developing software is so hard. If we model the set of all message-sequences as a hyperdimensional space, then the task of defining the software's behavior is equivalent to sculpting a very complicated, infinitely large "shape" in that hyperdimensional space. That "shape" is the boundary separating desirable interactions from undesirable ones. We have to describe this shape indirectly, by writing code that will generate it, and that code has to be simple enough to fit in our heads.
+This is part of why developing software is so hard. If we imagine the set of all message-sequences arranged in a hyperdimensional space, then the task of defining the software's behavior is equivalent to sculpting a very complicated, infinitely large "shape" in that hyperdimensional space. That "shape" is the boundary separating desirable interactions from undesirable ones. We have to describe this shape indirectly, by writing code that will generate it, and that code has to be simple enough to fit in our heads.
 
-The task sounds impossible, and perhaps it is. But even if we cannot achieve perfection, we can get close.
+The task sounds impossible, and perhaps it is, in general. But the saving grace is usually that our software's _users_ are human, too, and so the behavior has to fit in _their_ heads. This means that (if the user experience is well-designed) it should always be possible to _intuitively_ grasp the software's behavior. Formally defining the behavior is the part that takes a bit more work.
 
 ###### The "behavior" model is useful, first of all, because it allows us to communicate with some precision about what the software should and should not do.
 
 ###### Second, the behavior model is useful because we can translate interactions directly into automated tests. These tests demonstrate that, at least in the few situations we've tested, the software does exactly what we intended it to do.
 
-Of course, without knowing how the software is structured internally, we have no way of knowing if those tests say anything _in general_ about the correctness of our code. If we have a test demonstrating that typing  `1 + 1 =`  into our calculator produces `2`, we can't necessarily conclude that `2 + 2 = 4` is working correctly. Ben Moseley and Peter Marks, in "Out of the Tar Pit", remark that "testing for one set of inputs tells you nothing at all about the behaviour with a different set of inputs," but I think they overstate their case. While their statement is formally true, in practice the situation is not quite as bleak as that. When code is _simple_, we can convince ourselves that it is correct without exhaustively testing every possible set of inputs. The importance of simplicity cannot be overstated. It is vital to science—in fact, we need simplicity to be able to form any kind of general picture of reality at all. The next section, which compares test-driven development to the scientific method, explains exactly how simplicity operates in the context of software development.
+Of course, without knowing how the software is structured internally, we have no way of knowing if those tests say anything _in general_ about the correctness of our code. If we have a test demonstrating that typing  `1 + 1 =`  into our calculator produces `2`, we can't necessarily conclude that `2 + 2 = 4` is working correctly. Ben Moseley and Peter Marks, in "Out of the Tar Pit", remark that "testing for one *set of inputs* tells you *nothing at all* about the behaviour with a different *set of inputs*," but I think they overstate their case. While their statement is formally true, in practice the situation is not quite as bleak as that. When code is _simple_, we can convince ourselves that it is correct without exhaustively testing every possible set of inputs. The importance of simplicity cannot be overstated. It is vital to science—in fact, we need simplicity to be able to form any kind of general picture of reality at all. The next section, which compares test-driven development to the scientific method, explains exactly how simplicity operates in the context of software development.
 
+## Model 2: Test-Driven Development Is the Scientific Method
+
+###### Code expresses a theory about how to solve a problem.
+###### A test is a reproducible experiment that can disprove the theory expressed by the code.
+In other words, a test can quickly, reliably, and automatically tell you, "no, that won't work".
+###### In order for a test to be valuable, it must be possible for the test to fail.
+###### Tests are worth more when they give understandable failure messages.
+###### Therefore, test your tests by watching them fail when the code is broken.
+###### Beware, though, of writing incorrect tests.
+While the analogy between TDD and science is illuminating, it would be a mistake to take it too literally. Scientists investigate nature, which always truthfully answers questions that are put to it by experiment. But in TDD, the "nature" for which we are developing theories is our understanding of what users expect the software to do. If this understanding is wrong, we'll write the wrong test assertions. The resulting "theory"—the code generated from the tests—would then be wrong, in the sense that even though it passes all the tests, it doesn't do what the users want. TODO: revise this section; it's confusing. Mention oracles. Cite [[WhyMostUnitTestingIsWaste]]
+
+## Example: Testing the Calculator
+
+## Model 3: The Set of Messages Exchanged By Two Components Is a Type
+
+This model is incomplete in the sense that there are often restrictions on the valid values that can be exchanged—restrictions that cannot be expressed in the type system. E.g. `{items: Array<Item>, activeItem: number}` may have the additional restriction that `activeItem` must be a valid index into the `items` array.
+
+## Model 4: Processes
+
+Processes are a useful model for computation—so useful that they are reified in our operating systems. So as a step toward discussing computational processes generally, we will discuss Unix processes as an example.
+
+A process is the dynamic instantiation of a static program. A process is born when you start the program running, and dies when the program finishes. In Unix-like OSes, you can also kill processes, forcing them to stop. Many processes created from the same program can be running at the same time on one computer.
+
+The **state** of a process consists of an instruction pointer, which indicates which piece of code is to be executed next, and the information the process is storing in memory. (Strictly speaking, the state also includes the values stored in CPU registers, but when programming in TypeScript, we almost never have to think about that.)
+
+Processes are deterministic. If you know the state of a process, and the program it spawned from, you can flawlessly predict what it will do in the future, up until the point where it receives information from some external source. That source could be a file it's reading from, the output of some other process, the current time, or input from the user.
+
+## Model Q: The Dependency Graph
+- [[DependencyGraph]], [[CallGraph]], [[TheDependencyGraphIsNotTheCallGraph]]
+## Model 4.1 Component Capabilities
+
+###### This model is flawed because some things, like logging and performance monitoring, have effects on the world outside the process, but are allowed to occur in "pure" functions.
+
+<!--BACKREF this section refers to process-external effects, so it should come after the section on processes-->
+
+I call these special-case effects "instruments" since their purpose is almost always to probe the running system and get information about it.
+
+In some circumstances, we might also model effectful components as merely stateful—such as when a component reads and writes a file on disk, but we can be reasonably certain that it is the _only_ thing that will ever write to that file.
+
+In all cases, the model of a given component's capabilities must be chosen based on how we want to reason about the system, not based on nitpicking about what the code is really doing.
+
+## Heuristic: Do Not Mutate Data
+_Data_, properly speaking, are records of observed facts. Changing a data value doesn't semantically make sense. It also doesn't make sense practically. The TypeScript type checker simplifies its work by assuming that objects that are simply sets of key-value pairs are immutable. If you want mutability, use an **object** as defined in the Component Capabilities model<!--BACKREF-->, which only reveals its internal state in response to messages (realized in TS as method calls).
+
+## Model 4.2 Time is a Message
+
+An assumption required by this model: synchronous code runs so fast we can consider it instantaneous. For many applications, this is an okay assumption. In JavaScript, which is single-threaded, this way of thinking about time is almost forced on us: since synchronous computation blocks UI interaction, long-running computations must either be offloaded to worker threads (which the main thread communicates with asynchronously) or broken up into small chunks of work that yield control back to the browser every few milliseconds.
+
+## Example: Oven Timer
+
+## Example: Game with a time limit
+
+## Example: Static Core Microprocessor
+
+[[StaticCore]]
+
+## Model 5: Kinds of Tests
+
+[[SoftwareTesting]]
+
+## Model 6: Organizing Code
+
+## Model 6.1: Model-View-Controller
+
+## Model 6.2 Policy and Mechanism
+## Model 6.3 Application and Infrastructure
+## Model 6.4 Reactive Architectures
+## Model 7: Extract-Transform-Load (Input-Processing-Output)
+<!--BACKREF-->This model is based on [[ArchitecturalLayers]] and [[CodeCapability]]. The conceit of the extract-transform-load model is that we can divide all synchronous computation <!--BACKREF: time is an input--> into three distinct steps: get inputs (extract), process them to calculate some result (transform) and output that result somewhere (load).
+## Heuristic: separate input, parsing, processing, presentation, and output.
+
+## Heuristic: Domain Logic, Infrastructure, and Error Handling
+
+Use exceptions for infrastructural errors, and union types for domain errors (e.g. input and state validation).
+
+<!--
 ## The Goal
 
 ###### Our second goal is to be able to explain, rationally, why we believe that the software does what we intend.
@@ -166,6 +252,7 @@ Worth emphasizing: there is no contradiction between sound design / traceable de
 
 A project that rushes forward without any foresight will have no provisions for change. Effective design and engineering _enable_ change. They don't obstruct it. The techniques described in this book are largely about change-enablement.
 
+
 ## Modeling Software Systems' Behavior
 
 ###### Creating systems that do what we intend is hard in two ways. First we have to define, even imprecisely, what the system is supposed to do.
@@ -177,7 +264,9 @@ No one pays for code for code's sake—they pay for the behavior of the running 
 It's easy to lose sight of this while coding, because code is easy to change. The risk of making the _wrong_ change should give us pause—though too often it doesn't. It's easy to forge ahead with false confidence, thinking (or more soberly, hoping) that things will just work out. The reason this seems easy is that obtaining true confidence seems prohibitively _hard_. It would be nice if our systems had the simplicity and lucidity of textbook examples, but they don't, so we make do.
 
 ###### Then we have to encode an infinite set of potential behaviors in a compact form.
-## What do programmers actually do all day?
+-->
+## Model 9: Software Development Activities
+TODO: should this be model 1?
 ###### About half my programming time is spent learning.
 ###### A large chunk of the remaining time is spent communicating what I've learned.
 ###### The rest of the time I'm inventing new things—that is, solving novel problems computationally.
@@ -186,37 +275,7 @@ It's easy to lose sight of this while coding, because code is easy to change. Th
 ###### Most of our job is _understanding_—and 10 people can't understand something faster than one person can.
 Given that learning and understanding are so fundamental to programming, let's spend a few pages considering the nature of understanding. The next chapter, on mental models, delves into this issue.
 
-## Starting with a test
-At some point in this book, I'm going to have to show you code. Since we've talked about the behavior model of software systems, writing a test that expreses the behavior of some piece of software seems like as good a place as any to begin.
 
-###### A test is a self-verifying example of correct behavior.
-
-## Testing the tests
-###### Code expresses a theory about how to solve a problem.
-###### A test is a reproducible experiment that can disprove the theory expressed by the code.
-In other words, a test can quickly, reliably, and automatically tell you, "no, that won't work".
-###### In order for a test to be valuable, it must be possible for the test to fail.
-###### Tests are worth more when they give understandable failure messages.
-###### Therefore, test your tests by watching them fail when the code is broken.
-## The Means
-What we seek is a workable mental model of our software—what [[PeterNaur]] in [[ProgrammingAsTheoryBuilding]] calls a _theory_ of the software. Actually, we need several mental models. Each model will give us a wrong or incomplete impression of some details, so having multiple models is necessary to fill the gaps.
-
-
-A set of techniques that can help solve problems that you might run into while programming. Emphasis on _you_. Writing code that does what you intend is largely a matter of the experience that _you_ have while programming.
-
-Example problems: Some behavior of your code is hard to test. The test output is hard to understand. You get lost while navigating the codebase and trying to understand what calls what. There are techniques that address all of these problems.
-
-This book is not a set of rules to follow. Not everything in here is appropriate for every situation. Some of it is only appropriate very rarely. The point is not to do what the book says, the point is to use these techniques if and when they improve your experience of programming.
-
-## The Shape of the Solution
-Though the [[Wholeness]] of the system is [[Ineffable]] (not amenable to rule-based explication) that doesn't mean it can't be communicated or understood. We can use multiple complementary [[MentalModel]]s ([[36Views]]) to communicate about, and eventually reach a shared understanding of, what we can't explicitly teach.
-
-## Mental Models of Programs
-- [[CodeCapability]]: [[Effect]], [[Object]], [[Function]]
-	- A note on "programming paradigms"—tl;dr they're silly
-- [[SoftwareSystem]], [[Component]], [[Collaborator]], [[Behavior]]
-- Architectures: [[ElmArchitecture]], [[OnionArchitecture]], [[LayeredArchitecture]]
-- [[DependencyGraph]], [[CallGraph]], [[TheDependencyGraphIsNotTheCallGraph]]
 
 ## Sources of Confidence
 - [[InformalReasoning]] - c.f. [[OutOfTheTarPit]]
