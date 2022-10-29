@@ -1,108 +1,111 @@
-# Software Application Engineering
-_How to Write Code You Know Will Work_
+# The Timeless Way of Programming
+_Confidence • Satisfaction • Joy_
 
-## About This Book
 ###### In this book, bold headlines alternate with supporting details.
 
 ###### To get the gist, you can just read the headlines.
 As you try to put these ideas into practice, you'll undoubtedly have questions. That is a good time to come back to the book and thoroughly understand the details.
 
-###### This book is for application programmers. My experience is primarily with web applications, so I will focus on those.
+## Should You Read This Book?
+
+###### This book is for application programmers working in most any modern language.
+
+My experience is primarily with web applications, so I will focus on those.
+
 - frontend, backend, or fullstack
 - greenfield or legacy
+
+###### This book covers the most useful ideas from the last 70 years of computing, distilling them into practical techniques.
+
+Computers have changed a lot since the 1950s. But people haven't. We still have the same psychological needs, the same strengths and weaknesses, and the same habits of thought that we had then. These unchanging human factors are the thing that makes programming really challenging. Phrasing code for the machine, once we know what code to write, is the easy part. The hard part is learning about the system, organizing our thoughts, and communicating with each other.
+
+So, even though almost everything about the technology—programming language, architecture, user experience—has changed, old ideas about how to make software are often still good, if you distill them to their essence.
+
+This book covers the following topics:
+
+- Programming paradigms and when to use each. Good and bad ways to approach OOP.
+- Software architecture
+- Organizing code
+- Test-driven development
+- Type-driven design
+- Creating good abstractions
+- Domain modeling
+
 ###### The programming language used in this book is TypeScript.
-## What is Software Engineering?
-###### *Engineering* means applying science and mathematics to the design of practical things, in order to make them a better fit for the contexts of their creation, distribution, and use (and retirement).
 
-The goal of software engineering is to create human+computer systems that are free of errors and annoyances, easy to change, and satisfying to work in. This book explains how to write code that promotes these qualities.
+TypeScript is the most popular programming language in 2022. It has an extremely expressive type system that makes it suitable for doing *type-driven design*, an idea that appears in the second half of this book. It also supports the three major programming paradigms, so it is ideal for exploring the tradeoffs and synergies among them.
 
-The fundamental techniques covered in this book are **test-driven development** and **type-driven design**. These techniques aid the creation of **multi-paradigm code** that can be **mentally modeled** and therefore **known to behave a certain way**. When we understand what code does, how, and why, we can **change it without fear of breaking it**. That makes the system **satisfying to work on** because the outcomes we produce are in proportion to our effort: working on the software creates value reliably and steadily, without turmoil, catastrophe, or heroism. All these qualities enable us to adapt the system to the changing needs of its users, so it stays **useful and usable** in the long run.
+## Why You Should Read This Book
 
-The term **software engineering** is a controversial one in 2022. Programmers, and others involved in the software trade, sometimes muse doubtfully about whether software engineering is a "real" engineering field. I contend that, while much of the software-making that takes place today is not engineering, some of it is, and software could indeed become an engineering discipline in the not-too-distant future. I hope this book will give you a good sense of what such a shift might look like, and get you excited about being involved in it.
+###### I'm writing this book because I want you to be happy.
 
-###### We apply the scientific method to programming by testing our software.
+###### When people and computers interact, the result can be satisfaction or suffering. Too often, it is suffering.
 
-I used to think that there wasn't much science in computer science, and not much interesting math in the average web application. What do science and math have to do with building better software?
+(insert illustration of two human/computer systems: one with smooth information exchange (defect-free, clear, fast, focused, familiar, simple, self-verifying) producing satisfaction, joy, comfort, and mastery; and one with turbulent information exchange (buggy, opaque, slow, distracted, alienated, complex, "magic") producing doubt, loathing, exhaustion, and fear).
 
-A lot, it turns out. While "science" in the sense of "the study of the natural world" isn't really applicable to software, we can use a version of the scientific method to help us develop simple programs that exhibit the behavior required of them. That scientific method is called **test-driven development**.
+###### When programmers suffer, the software suffers—and vice versa. The resulting feedback loop destroys the system.
 
-A note on test-driven development: TDD is one of the most misused and maligned buzzwords in the software field today. If you've learned it from a source other than Kent Beck's original book _Test Driven Development by Example_, you've likely been exposed to some unhelpfully dogmatic ideas along with the good stuff. If you've tried TDD and hated it, well... I hope this book will convince you to give it a second chance. To clarify what I think TDD is *not*, here is a short list:
+When programmers hate the code, they stop taking care of it. They'll hold out hope for a rewrite and discount any possibility that things could be incrementally improved. Improving bad code is often mind-numbingly tedious, slow work—and a little bit better is nowhere near good enough. So why bother?
 
-Test-driven development is **NOT**:
-- writing tests for every method of every class
-- automated testing through the UI
-- always writing tests before the production code
-- 100% test coverage
-- testing units of code in isolation by mocking out all their dependencies
-- having to wait more than a fraction of a second for your tests to run
+The problem is, that rewrite may be a long time coming. In the meantime, programmers may simply leave the company so they don't have to deal with the code anymore. The only way out of this situation is catastrophe, or heroic effort.
 
-If these are the things about "TDD" that have vexed you (or your coworkers), you might like this book.
+###### But when the software is healthy, the programmers are happy. The system maintains and heals itself.
 
-###### We apply mathematics to programming by using type algebra.
+###### In the best case, programming feels simple, steady, down-to-earth, and nearly effortless.
 
-**Type algebra** is a system of logical rules for reasoning about types. A **type** is a set of possible values. So, for example, when we talk about the _type_ of a variable, we're talking about the set of values that could be stored in that variable.
+When I say "effortless", I don't mean to imply "boring". I mean the effortlessness of playing a piece of music or a video game that is exactly at your skill level. You have to be engaged in it, or you'll fail—but engaged is all you have to be. As you proceed through the task the information you need is ready to hand—it seems that things are just where you needed them to be. Each move you make is swift and sure. But you're not hyper-focused or in a trance. It feels like the most ordinary thing in the world.
 
-A **type system** is a language for expressing theorems about a program—statements like "the `concat` function is always called with two strings as arguments, and always returns a string". A **type checker** is a program we can run on our code, which tries to prove that all the theorems we've stated are true. If it can't prove some of them, we get a **type error**. 
+(quote from Zen and the Art of Motorcycle Maintenance?)
+(the ancient masters were profound and subtle...)
 
-A note on type systems: many programmers' only exposure to types is via Java and C, which I think is dreadfully unfortunate. These languages have unfriendly, rather restrictive type systems. Their type annotations exist mainly to help the compiler optimize the code, not to help the programmer.
+###### If we are trying to get this feeling, few things matter more than the shape of the code.
 
-Much better type systems—ones that _do_ substantially help the programmer—exist, and this book focuses on those. **TypeScript** is one of the good ones. It is an **algebraic type system**, which means its types can be **composed** to form more sophisticated types. For instance, you can have so-called **union types** like this, which allow a value to be any of a set of alternatives:
+If we are learning about an unfamiliar part of the codebase, the shape of the code dictates the shape of our (initial) thoughts. The concepts represented in the code, and the relationships among them, become the basis for our mental model of how the program works.
 
-```ts
-// The httpResponse variable can contain either the exact string
-// "pending", an instance of the Error class, or a response
-// object with a `data` property which holds a string.
-let httpResponse: "pending" | Error | {data: string}
-```
+Bad code stymies our efforts to understand it, while good code helps.
 
-Unlike the type systems of Java and C, which are riddled with opportunities for NullPointerExceptions and segmentation faults, TypeScript can effectively rule out the equivalent errors from JavaScript code. What this means is that if the type checker accepts your code, you do not have to worry about those kinds of errors. That dramatically simplifies the process of reasoning about the software, and unlocks many new techniques. For example, to find out if a particular property of an object is used anywhere, you can simply delete the property from the type of that object and see if the type checker complains.
+###### Guidelines for how to write good code often get treated as hard-and-fast *rules*, and therefore misapplied.
+There are many proposed guidelines for how to write "good code". But they're often misunderstood, and applied in ways that don't actually make the code easier to understand or change.
 
-Another common criticism leveled at typed languages is that type checking (or compilation, which is closely related) is too slow to give you timely feedback while programming. In dynamic languages like Python, Ruby, or JavaScript, programs start in the blink of an eye, and thousands of tests can run in under a second. By comparision, just compiling a moderately-sized Java app can take many seconds.
+I think this happens mainly because the "rules" for writing good code aren't context-sensitive enough. The person who comes up with the rule and publishes it has tried it, perhaps, in only a few situations. They don't anticipate all the ways in which their context is different from other programmers' contexts, and so the rule gets disseminated without the necessary warning labels.
 
-I'm happy to report that the TypeScript typechecker does not suffer from this problem. Typically, typechecking takes a fraction of a second. It can be so fast because it doesn't check the entire program on every change. Instead, it watches your code for changes and re-checks just the parts that changed.
+###### This book is different: it describes not rules, but tools.
 
-###### Tests and types are power tools for understanding and changing code.
+The truth is, there are no rules for how to write good code. There are only mental tools and techniques that are appropriate in certain contexts. This book makes those contexts explicit. For every guideline, I also list exceptions where it doesn't apply.
 
-Even with good tests and good type systems, many programmers still see them as an annoying stumbling block—just one more thing they have to deal with before they can ship their code. I used to have this adversarial relationship with tests and types, but over time I discovered that, with the right approach, they can be extremely useful. The test failures and type errors cease to be annoying once you gain intellectual control over them and begin to wield them as a tool. The error messages can form a kind of self-checking to-do list, reminding you what still needs to be fixed up after your last change. And there are subtler and more powerful benefits too, which will be explored in depth throughout the rest of this book.
+###### I also document the *mental models* of software that are enabled by certain coding patterns. This, I think, is crucial.
 
-<!--
-###### The main purpose of these techniques is to make the software easier for programmers to understand and change.
+The purpose of "good code" is to enable us to learn faster and structure our thoughts better. But most books on code quality stop at "good code" and don't discuss "good thoughts". This omission is the second reason I think coding guidelines get misapplied: the programmers applying them don't have a clear idea of what the guidelines are supposed to achieve, so they have no way of accurately judging if their efforts to improve the code have made it better or worse.
 
-Ease of understanding and change serve the larger goal given above in my definition of "engineering": making the software fit its context.
+This book goes beyond the code: it covers *ways of thinking about software* that will improve your ability to understand it, whatever its shape.
 
-To fit the context of its production, software must be profitable to its producers, easy and inexpensive to change, and pleasant and satisfying to work on.
+###### The result is more than the sum of its parts.
 
-To fit the context of its distribution, software must be easy to deploy and release. It often needs to be backward- and forward-compatible with other versions of itself as well.
+I call this book "The Timeless Way of Programming" because it really does describe a _way_ of programming: a coherent philosophy. That philosophy is a chorus of harmonious ideas from the annals of computing history and beyond, which is why I claim that it is _timeless_. The ideas transcend the boundaries of technology and language. I expect they'll remain relevant far into the future.
 
-To fit the context of its use, free of bugs, acccommodating of its users' needs and expectations, and pleasant and satisfying to use. Of course, it also needs to be useful, but that is mainly a product design problem, and outside the scope of this book. Better engineering cannot generally turn a useless software product into a useful one.
+I've used this way of programming in many languages and on many different projects. I hope this book helps you to do the same.
 
-To fit the context of its retirement, software TODO
--->
+## Interlude
 
-###### But tests and types are not cure-alls. They provide more value for their cost when paired with particular design approaches.
+Always remember: the code works for you.
+You don't work for the code.
+All software was written by people just like you
+and mostly, those people are trying to help you,
+though often (being human) they fall short.
+When you know that—really know it, deeply,
+you can grok the code.
+Having grokked it, you can change it.
+Having changed it, you can judge the results.
+If you don't like them... well, that's what undo is for.
+This is the beginning of being in control.
 
-GeePaw Hill calls this the [[DrivenPremise]].
+Make the code work *for you*.
 
-###### Designs that maximize the value of tests and types have another benefit as well: they are easier to reason about than typical designs.
-###### In this book I present several mental models for reasoning about test-driven and type-driven code.
-###### These models are the software equivalent of the plans and schematics that engineers in other fields draw.
-###### I don't want UML, though. Software engineering is not a matter of thinking or acting according to rigid, bureaucratic procedures, and never will be.
-
-The preceding description of *models* may, for some, call to mind unpleasant memories of enormous UML diagrams. The people who promulagated these diagrams seemed to think that programming could be "solved"—that with the right process, they could turn user requirements into diagrams which would turn into code, with very little creativity required on the part of the engineers. However, that is not what I have in mind at all. I don't think that totalitarian kind of approach will *ever* work for software engineering.
-
-When something is completely algorithmically solvable in software, we tend to automate it. Case in point: compilation. It is likely that more and more programming tasks will be automated, at least partially, as AI becomes more capable. However, to the extent that there is human work involved in software, the job requirements will always include: creative problem-solving and communication ability, intuition, holistic awareness, judgment, ethical values, and knowledge of the world outside the machine. Beyond technical skills, _those_ are the qualities a good engineer needs to possess.
-
-Some people worry that if programming becomes engineering, all the fun will be taken out of it. I certainly hope not—and I don't think that's likely, anyway. At "worst," the superficial fun will be replaced by a much deeper _joy_. The worry seems to come from the idea—unfortunately reinforced by too much of the STEM curriculum in schools today—that math, science, and engineering are dry, soulless disciplines, lovable only by people who want to think like machines. That simply isn't accurate. Science and mathematics are, at their heart, the investigation of reality by engaged and curious minds—investigation that is made much easier by creativity and an appreciation of beauty. Nor is the reality that science reveals to us depressing. While twentieth-century philosophy has left us with the idea that reality is fundamentally machine-like and inhuman, closer investigation reveals this view to be miguided. There is nothing _fundamentally true_ about the view that the universe is like a machine—that view is an incomplete mental model, like any other. A deep understanding of software has the power to reveal this to you, through quasi-mystical insight. Once you grok that insight, science and mathematics become a window through which you can glimpse the awe-inspiring and inexpressible metapattern that generates all experience. So don't worry!
-
-<!--###### In fact, curiosity, adaptability, and creativity are the core of the engineering mindset. You need good judgment, too.
-
-While some might believe engineering is all about tradeoffs, I think that the best solutions come from transcending tradeoffs ([[GoUpALevel]]), which often represent false dichotomies. E.g. in a healthy software project, there is no tradeoff between cost and quality. My experience is that low quality is such a strong driver of increased costs that efforts to improve quality actually speed up the overall pace of feature delivery.-->
-
-###### Accordingly, this book does not present a "process" or "method" that you can follow step by step.
-###### Instead, it presents mental models, heuristics for improving code, and techniques.
+# Part I: Science
+## Mental Models
 A mental model is your inner picture of some aspect of reality. It tells you what kinds of things exist, and the various ways they can relate to each other. Mental models are what allow us to make accurate predictions about the world. When I use the word *model* in this book, I usually mean "mental model" (I'll tell you if I mean the software kind). 
 
-The models you use change how you "see" the code. A good model can make the difference between finding a given piece of code confusing and finding it clear. When we can model code accurately, we can change it easily and reliably, without introducing bugs. Therefore, modeling is absolutely crucial to software engineering.
+The models you use change how you "see" the code. A good model can make the difference between finding a given piece of code confusing and finding it clear. When we can model code accurately, we can change it easily and reliably, without introducing bugs.
 
 This book also contains many **heuristics**, which are rough guidelines for improving code by making it easier to model. Beware, though—they aren't hard and fast rules, and they don't improve the code in every situation. The important thing is not just to learn the heuristics, but to understand when and why they're useful. Most of the bad software I have worked on was created by applying the wrong "best practices" in situations where those practices weren't appropriate. Don't let your systems meet the same fate they did!
 
@@ -221,6 +224,8 @@ In some circumstances, we might also model effectful components as merely statef
 
 In all cases, the model of a given component's capabilities must be chosen based on how we want to reason about the system, not based on nitpicking about what the code is really doing.
 
+# Part II: Mathematics
+
 ## Heuristic: Most messages sent to and from objects should contain only data, not object references.
 ## Heuristic: Do Not Alter Data
 _Data_, properly speaking, are records of observed facts. Changing a data value doesn't semantically make sense. It also doesn't make sense practically. The TypeScript typechecker simplifies its work by assuming that objects that are simply sets of key-value pairs are immutable. If you mutate these objects, you might introduce type errors that the typechecker won't catch! If you want mutability, use an **object** as defined in the Component Capabilities model<!--BACKREF-->, which only reveals its internal state in response to messages (realized in TS as method calls).
@@ -250,6 +255,8 @@ An assumption required by this model: synchronous code runs so fast we can consi
 ## Model 6.4 Reactive Architectures
 ## Model 7: Extract-Transform-Load (Input-Processing-Output)
 <!--BACKREF-->This model is based on [[ArchitecturalLayers]] and [[CodeCapability]]. The conceit of the extract-transform-load model is that we can divide all synchronous computation <!--BACKREF: time is an input--> into three distinct steps: get inputs (extract), process them to calculate some result (transform) and output that result somewhere (load).
+
+# Part III: Organization
 ## Heuristic: separate input, parsing, processing, presentation, and output.
 
 ## Heuristic: Domain Logic, Infrastructure, and Error Handling
