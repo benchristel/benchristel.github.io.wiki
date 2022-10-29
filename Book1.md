@@ -31,9 +31,16 @@ This book covers the following topics:
 - Creating good abstractions
 - Domain modeling
 
-###### The programming language used in this book is TypeScript.
+###### The main programming language used in this book is TypeScript.
 
-TypeScript is the most popular programming language in 2022. It has an extremely expressive type system that makes it suitable for doing *type-driven design*, an idea that appears in the second half of this book. It also supports the three major programming paradigms, so it is ideal for exploring the tradeoffs and synergies among them.
+TypeScript is the most popular programming language in 2022. It has an extremely expressive type system that makes it suitable for doing *type-driven design*, an idea that appears in Part III of this book<!--LOOSE_END-->. It also supports the three major programming paradigms, so it is ideal for exploring the tradeoffs and synergies among them.
+
+TypeScript isn't the only language in this book, though. I use examples from other languages, primarily Java, Go, and Ruby, to illustrate how these principles apply in other languages. I chose these other languages because:
+
+- They are rather different from TypeScript.
+- They have features (or, sometimes, lack features) that make them interesting case studies.
+- I know them well.
+- They are reasonably popular.
 
 ## Why You Should Read This Book
 
@@ -93,20 +100,129 @@ All software was written by people just like you
 and mostly, those people are trying to help you,
 though often (being human) they fall short.
 When you know that—really know it, deeply,
-you can grok the code.
+your code is truly yours.
+Once you own it, you can grok it.
 Having grokked it, you can change it.
 Having changed it, you can judge the results.
 If you don't like them... well, that's what undo is for.
-This is the beginning of being in control.
+This is the beginning of recovering control.
 
 Make the code work *for you*.
 
-# Part I: Science
+Credit for the phrase "the code works for you, you don't work for the code" goes to [[GeePawHill]].
+
+# Part I: Testing
+## Knowing If It Works
+###### I define "testing" as *running code to learn about what it does*.
+
+This definition encompasses all kinds of different activities: QA with a formal test plan, casual poking around a dev environment, automated testing for a single function, and even performance benchmarking. In the following chapters, I'll discuss all of these, and more.
+
+Testing is learning. Testing means gaining information about what the software is currently capable of, and integrating that information into our mental model of the system. Testing is sometimes about discovery and sometimes about checking what we already know, but it is _always_ about gaining information. A test that provides no information is a useless test.
+
+###### Most often, we test with a specific question in mind, and that question is usually "does it work?"
+
+When we test, whether as part of an automated continuous delivery pipeline or a manual QA process, we fundamentally want to know whether the software is suitable to be "promoted" to the next level of maturity—whether that means pushing to a shared Git branch, deploying to a staging environment, or releasing to users. Phrased in the inverse, we want to know if the software has any show-stopping bugs.
+
+###### Unfortunately, testing cannot definitively answer this question.
+
+No feasible amount of testing can prove that software is bug-free. This is because the number of possible inputs to a typical software system—the number of things that a user or a whole community of users can do to it, multiplied by the number of states it can be in when they do those things—is astronomically vast. Each of those possible inputs could potentially cause some undesirable thing to happen, and there is no way we could ever test all of them.
+
+Just to give a quick back-of-the-envelope example: suppose we have a function that takes two strings and returns a string, and we want to exhaustively test it. Suppose our language limits strings to be at most 4 gigabytes (2^32 bytes) in length.
+
+With 8 bits per byte, the number of possible strings is 2 ^ (8 * 2^32). The number of pairs of strings—that is, the number of possible inputs to our function—is the square of that. Written in decimal notation, that's a 1 with about 20 billion zeroes after it.
+
+This is why Edsger Dijkstra said:
+
+> Program testing can be used to show the presence of bugs, but never to show their absence!
+
+And why Ben Moseley and Peter Marks said:
+
+> [T]esting for one *set of inputs* tells you *nothing at all* about the behaviour with a different *set of inputs*
+> 
+> —[[OutOfTheTarPit]]
+
+And why Jim Coplien said:
+
+> Be humble about what your unit tests can achieve [. . .] Unit tests are unlikely to test more than one trillionth of the functionality of any given method in a reasonable testing cycle. Get over it.
+> 
+> —[[WhyMostUnitTestingIsWaste]]
+
+I call this _testing's epistemological (knowledge-related) problem_. Testing even a moderately complex software system tells us _almost nothing_ about it. It seems (at first glance) incredibly unlikely that our tests will ever catch a bug. Most bugs, the math tells us, will occur in some untested region of the input space, and sneak right past our tests.
+
+###### However, that doesn't mean testing is useless, or that we can skip it.
+
+###### The epistemological problem with testing is solvable if we can make certain assumptions about the code.
+
+Let's go back to the quote from Moseley and Marks:
+
+> Testing for one *set of inputs* tells you *nothing at all* about the behaviour with a different *set of inputs*.
+
+Is it really true? Is it true _in practice_?
+
+I think that in practice, we can draw reasonable conclusions about what code does, from even a small amount of testing. This is because we usually have access to the code. Even if we do not read it thoroughly, we can see how much of it there is, and based on that place an upper bound on its complexity.
+
+To go back to our example of a function that takes two strings: whatever that function does, we know that the output is not going to be *interestingly* different for all the 10^(10^10) possible inputs. We know this because we know that the function cannot possibly have 10^(10^10) "if" statements in it, which is what would be needed to make its behavior interestingly different for all of those inputs. Most likely, the function is only a few lines long.
+
+So, in practice, if we do a few tests and get a general picture of what the function does, most of the testing we do after that will simply confirm that picture. Which is to say, it will not tell us anything new or interesting about the code.
+
+This does not, however, excuse random or haphazard testing. It matters which tests we choose to do.
+
+###### The key is the assumption of _simplicity_: that the code being tested is the simplest solution that passes all the tests.
+
+Testing is useful in practice when we can assume that the code is in some way _general_: that it doesn't contain an astronomical number of "if" statements, but instead contains an algorithm that describes an infinity of possibilities with a comparatively small amount of text.
+
+This idea of _generality_, which is closely tied to the idea of _simplicity_, goes deep—very deep—and has its roots in the philosophy of science. We'll explore it thoroughly in the coming chapters.
+
+###### Test-driven development—writing code to pass the tests, rather than tests to "cover" the code—plus refactoring to keep the code simple and general, is how we solve the epistemological problem.
+
+Test-driven development is a process for writing code, (re)-discovered and popularized by Kent Beck. It's often described as a three-step-cycle:
+
+1. Write a test for functionality you wish you had. Watch it fail.
+2. Write the code to make the test pass.
+3. Refactor the code to simplify it (and make sure the test still passes).
+
+By only adding functionality to our code when a failing test forces us to, we ensure that all the functionality is tested. By refactoring code to remove hardcoded values and special-case "if" statements, we ensure that it generalizes beyond the specific cases we've tested.
+
+TDD is, unfortunately, one of the most misused and maligned buzzwords in the software field today. Over the last two decades, lots of people have published their own spin on it, often saddling it with unhelpfully dogmatic baggage. If you learned TDD from one of those sources, you might have found it... well, unhelpfully dogmatic.
+
+Even if you've hated your TDD experiences so far, I hope this book will convince you to give it a second chance. To clarify what I think TDD is *not*, here is a short list:
+
+Test-driven development is **NOT**:
+- writing tests for every method of every class
+- automated testing through the UI
+- always writing tests before the production code
+- 100% test coverage
+- testing units of code in isolation by mocking out all their dependencies
+- having to wait more than a fraction of a second for your tests to run
+
+If these are the things about "TDD" that have vexed you, you might like the way this book treats it. I believe this treatment is aligned with Kent Beck's vision of the practice. Here's the man himself:
+
+> I get paid for code that works, not for tests, so my philosophy is to test as little as possible to reach a given level of confidence (I suspect this level of confidence is high compared to industry standards, but that could just be hubris). If I don't typically make a kind of mistake (like setting the wrong variables in a constructor), I don't test for it. I do tend to make sense of test errors, so I'm extra careful when I have logic with complicated conditionals. When coding on a team, I modify my strategy to carefully test code that we, collectively, tend to get wrong.
+>
+> Different people will have different testing strategies based on this philosophy, but that seems reasonable to me given the immature state of understanding of how tests can best fit into the inner loop of coding. Ten or twenty years from now we'll likely have a more universal theory of which tests to write, which tests not to write, and how to tell the difference. In the meantime, experimentation seems in order.
+>
+> —Kent Beck on Stack Overflow (https://stackoverflow.com/a/153565)
+
+###### There is another problem with testing, though: in many cases, unit-testing a piece of code is somewhere between difficult and impossible.
+
+If you've written many unit tests, you've probably experienced this. In order to test some piece of logic lodged deeply in a hundred-line function, you have to churn out almost as many lines of test code. You have to create test data, get things into just the right state, set up mocks, call the function you're testing, and finally comb its output for the value you want to assert on. Testing like this is difficult, frustrating, and error-prone.
+
+In response to the frustration of unit testing, programmers often fall back to testing the whole system through the user interface. Such **system tests** have many drawbacks, but one of the big ones is that they take us right back to the epistemological problem. The behavior of the system, taken as a whole, is likely very complex, and it likely contains a huge amount of code. If the code for the whole system is beyond our comprehension, we can't reasonably claim to have tested a sufficient set of inputs to exercise all its different behaviors. Nor can we reasonably claim to have written the simplest code that passes all the tests. To rely on system testing alone, then, is to relinquish intellectual control over the system.
+
+So we apparently have a dilemma: hard-to-understand unit tests on the one hand, incomplete system testing on the other. How should we choose between these two poisons? Fortunately, we don't have to.
+
+###### Unit testing can be easy, confidence-building, and fun—but only if the code is designed, from the beginning, to make that possible.
+
+GeePaw Hill calls this the "steering premise". If we want our code to be easy to test, we have to *design* it that way. Testability must join correctness, maintainability, security, and performance as one of the criteria we use to evaluate software designs. If it can't be tested, it's no good—in the same way that "if it's not correct, it's no good" and "if it's too slow, it's no good".
+
+This is often, incidentally, where I lose people when trying to "sell" TDD to them. My impression is that they think that testability will ride roughshod over all those other design criteria, turning the code into a maze of tiny objects, dependency injectors, and mocks. But that's certainly not what I want my code to be like, and TDD doesn't mean it has to be that way. The approach in this book achieves testability while _improving_ the code as judged by those other criteria.
+
 ## Mental Models
 A mental model is your inner picture of some aspect of reality. It tells you what kinds of things exist, and the various ways they can relate to each other. Mental models are what allow us to make accurate predictions about the world. When I use the word *model* in this book, I usually mean "mental model" (I'll tell you if I mean the software kind). 
 
 The models you use change how you "see" the code. A good model can make the difference between finding a given piece of code confusing and finding it clear. When we can model code accurately, we can change it easily and reliably, without introducing bugs.
 
+<!--
 This book also contains many **heuristics**, which are rough guidelines for improving code by making it easier to model. Beware, though—they aren't hard and fast rules, and they don't improve the code in every situation. The important thing is not just to learn the heuristics, but to understand when and why they're useful. Most of the bad software I have worked on was created by applying the wrong "best practices" in situations where those practices weren't appropriate. Don't let your systems meet the same fate they did!
 
 The **techniques** in this book are specific tricks you can use when programming to accomplish some short-term goal. Each of the techniques in this book helps with at least one of four things:
@@ -114,11 +230,11 @@ The **techniques** in this book are specific tricks you can use when programming
 - understanding programs (that is, building models)
 - designing programs so they can be modeled more effectively
 - predicting the results of changes to the code, or
-- changing the code.
+- changing the code.-->
 
 ###### The models in this book are incomplete, but they're all useful
 
-To quote George Box, "All models are wrong, but some models are useful." Models are _simplified, artificial_ views of reality. The simplification and artifice are what make the models useful, but they also mean that a given model won't accurately describe every situation. Throughout this book, as I refer to various models, I point out the situations where I know them to be wrong or incomplete. They may, of course, have other flaws that I don't know about. But I hope that by calling your attention to the known flaws, I'll prepare you to spot the ones I don't know about yet.
+To quote George Box, "All models are wrong, but some models are useful." Models are _simplified, artificial_ views of reality. The simplification and artifice are what make the models comprehensible, and therefore useful, but they also mean that a given model won't accurately describe every situation. Throughout this book, as I refer to various models, I point out the situations where I know them to be wrong or incomplete. They may even have other flaws that I don't know about. But I hope that by calling your attention to the known flaws, I'll prepare you to spot the ones I don't know about yet.
 
 Although all of the models are wrong, they are wrong in different ways, so they complement each other. Each fills gaps left by the others. By learning to use all of the models you can get a comprehensive picture of your software systems.
 
@@ -151,8 +267,15 @@ Reliability is an outcome of observability and testability.
 It might also mean predictability of the cost to develop software, but alas, I cannot claim to have solved that problem. My hope—and it is only a hope—is that simply by lowering the cost of software development and adding functionality in small increments, predictability will cease to be a large concern.
 -->
 
+## Model 1: A Software System
+A **system** is a collection of interacting parts. I define a **software system** as one in which some of the parts are made out of computer code.
+
+The parts of a software system, which I call **software system components**, can be **people** (usually the users of the software), **processes** (running programs), **services** (like a search engine, or a filesystem), hardware **devices** (like disk drives, cameras, keyboards, and printers), or aggregates of all of these. The way we divide up the system into parts is, to some extent, arbitrary, and depends on what aspects of it we care about modeling.
+
+The simplest division of a software system is into two parts:
+
 ## Model 1: The Behavior of a Software System
-###### The first goal of software engineering is to make software that does what we intend.
+###### Our primary goal when programming is to make the program do what we intend.
 
 Define [[SoftwareSystem]]
 
@@ -224,7 +347,7 @@ In some circumstances, we might also model effectful components as merely statef
 
 In all cases, the model of a given component's capabilities must be chosen based on how we want to reason about the system, not based on nitpicking about what the code is really doing.
 
-# Part II: Mathematics
+# Part II: Organization
 
 ## Heuristic: Most messages sent to and from objects should contain only data, not object references.
 ## Heuristic: Do Not Alter Data
@@ -256,7 +379,7 @@ An assumption required by this model: synchronous code runs so fast we can consi
 ## Model 7: Extract-Transform-Load (Input-Processing-Output)
 <!--BACKREF-->This model is based on [[ArchitecturalLayers]] and [[CodeCapability]]. The conceit of the extract-transform-load model is that we can divide all synchronous computation <!--BACKREF: time is an input--> into three distinct steps: get inputs (extract), process them to calculate some result (transform) and output that result somewhere (load).
 
-# Part III: Organization
+# Part III: Types
 ## Heuristic: separate input, parsing, processing, presentation, and output.
 
 ## Heuristic: Domain Logic, Infrastructure, and Error Handling
