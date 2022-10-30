@@ -17,7 +17,15 @@ My experience is primarily with web applications, so I will focus on those.
 
 ###### This book covers the most useful ideas from the last 70 years of computing, distilling them into practical techniques.
 
-Computers have changed a lot since the 1950s. But people haven't. We still have the same psychological needs, the same strengths and weaknesses, and the same habits of thought that we had then. These unchanging human factors are the thing that makes programming really challenging. Phrasing code for the machine, once we know what code to write, is the easy part. The hard part is learning about the system, organizing our thoughts, and communicating with each other.
+Computers have changed a lot since the 1950s. But people haven't. We still have the same psychological needs, the same strengths and weaknesses, and the same habits of thought that we had then. These unchanging human factors are what make programming really challenging. Phrasing code for the machine, once we know what code to write, is the easy part. The hard part is learning about the system, organizing our thoughts, and communicating with each other.
+
+Early software pioneers were well aware of these difficulties, and developed ways to address them. John McCarthy's LISP, the first functional programming language, arrived on the scene in 1958. Alan Kay innovated Object-Oriented Programming based, in part, on a technique U.S. Army engineers used in the 1960s. And Tony Hoare, a veteran of early operating system projects, wrote this about a successful development process:
+
+> First, we classified our [Elliot 503 Mark II] customers into groups, according to the nature and size of the hardware configurations which they had bought [. . .]. We assigned to each group of customers a small team of programmers and told the team leader to visit the customers to find out what they wanted; to select the easiest request to fulfill, and to make plans (but no promises) to implement it. In no case would we consider a request for a feature that would take more than three months to implement and deliver. The project leader would then have to convince me that the customers’ request was reasonable, that the design of the new feature was appropriate, and that the plans and schedules for implementation were realistic. Above all, I did not allow anything to be done which I did not myself understand. It worked! The software requested began to be delivered on the promised dates.
+> 
+> —Tony Hoare, _The Emperor's Old Clothes_
+
+In other words, they succeeded by using agile software development techniques. The year was 1965.
 
 So, even though almost everything about the technology—programming language, architecture, user experience—has changed, old ideas about how to make software are often still good, if you distill them to their essence.
 
@@ -113,11 +121,58 @@ Credit for the phrase "the code works for you, you don't work for the code" goes
 
 # Part I: Testing
 ## Knowing If It Works
-###### I define "testing" as *running code to learn about what it does*.
+###### I define "testing" as *the art of running code to learn about what it does*.
 
-This definition encompasses all kinds of different activities: QA with a formal test plan, casual poking around a dev environment, automated testing for a single function, and even performance benchmarking. In the following chapters, I'll discuss all of these, and more.
+This definition encompasses all kinds of different activities: QA with a formal test plan, casual poking around a dev environment, automated testing for a single function, and even performance benchmarking.
 
-Testing is learning. Testing means gaining information about what the software is currently capable of, and integrating that information into our mental model of the system. Testing is sometimes about discovery and sometimes about checking what we already know, but it is _always_ about gaining information. A test that provides no information is a useless test.
+I divide testing along two axes, making four main branches:
+
+&nbsp;   | Manual | Automated
+-------- | ------ | ---------
+**Formal**   | Traditional QA | "tests"
+**Informal** | Poking around the UI,<br>[[ExploratoryTesting]],<br>[[GAKTest]] | test scripts
+
+A [[FormalTest]] specifies what is expected of the [[SystemUnderTest]] and unambiguously signals failure if those expectations aren't met. An [[InformalTest]] relies on human observation and judgment to determine if the software's [[Behavior]] is [[Acceptable|Acceptance]].
+
+Other ways of categorizing testing practices include:
+
+By goal:
+
+- [[ExploratoryTesting]]
+- [[RegressionTesting]]
+- [[TestDrivenDevelopment]]
+
+By granularity:
+
+- [[UnitTest]]ing
+- [[SystemTesting]]
+- [[IntegratedTesting]]
+
+By the type of requirement verified:
+
+- [[FunctionalTesting]]
+- [[IntegrationTesting]]
+- [[PerformanceTesting]]
+- [[LoadTesting]]
+- [[StressTesting]]
+- [[PenetrationTesting]]
+- [[MigrationTesting]]
+- [[RecoveryTesting]]
+- [[ContractTesting]]
+- [[ScreamTest]]
+
+By verification strategy:
+
+- [[StateBasedVerification]]
+- [[MessageBasedVerification]]
+- [[PropertyBasedTesting]]
+
+By technique:
+
+- [[DetroitTDD]]
+- [[LondonTDD]]
+
+Testing of any kind is learning. Testing means gaining information about what the software is currently capable of, and integrating that information into our mental model of the system. Testing is sometimes about discovery and sometimes about checking what we already know, but it is _always_ about gaining information. A test that provides no information is a useless test.
 
 ###### Most often, we test with a specific question in mind, and that question is usually "does it work?"
 
@@ -159,7 +214,7 @@ Let's go back to the quote from Moseley and Marks:
 
 Is it really true? Is it true _in practice_?
 
-I think that in practice, we can draw reasonable conclusions about what code does, from even a small amount of testing. This is because we usually have access to the code. Even if we do not read it thoroughly, we can see how much of it there is, and based on that place an upper bound on its complexity.
+I think that in practice, we can draw reasonable conclusions about what code does, from even a small amount of testing. This is because we usually have access to the code. Even if we do not read it thoroughly, we can see how much of it there is, and based on that place a qualitative upper bound on its complexity.
 
 To go back to our example of a function that takes two strings: whatever that function does, we know that the output is not going to be *interestingly* different for all the 10^(10^10) possible inputs. We know this because we know that the function cannot possibly have 10^(10^10) "if" statements in it, which is what would be needed to make its behavior interestingly different for all of those inputs. Most likely, the function is only a few lines long.
 
@@ -167,32 +222,32 @@ So, in practice, if we do a few tests and get a general picture of what the func
 
 This does not, however, excuse random or haphazard testing. It matters which tests we choose to do.
 
-###### The key is the assumption of _simplicity_: that the code being tested is the simplest solution that passes all the tests.
+###### The key assumption is that of _simplicity_: that we've written the simplest code that passes all the tests. Simplicity means generality, which means fewer special cases where bugs can hide.
 
-Testing is useful in practice when we can assume that the code is in some way _general_: that it doesn't contain an astronomical number of "if" statements, but instead contains an algorithm that describes an infinity of possibilities with a comparatively small amount of text.
+Testing is useful in practice when we know that the code is in some way _general_: that it doesn't consist of an astronomical number of "if" statements, but rather an algorithm that handles its infinity of possible inputs with a comparatively small amount of text.
 
 This idea of _generality_, which is closely tied to the idea of _simplicity_, goes deep—very deep—and has its roots in the philosophy of science. We'll explore it thoroughly in the coming chapters.
 
-###### Test-driven development—writing code to pass the tests, rather than tests to "cover" the code—plus refactoring to keep the code simple and general, is how we solve the epistemological problem.
+###### Test-driven development—writing code to pass the tests, rather than tests to "cover" the code, plus refactoring to keep the code simple and general—is how we solve the epistemological problem.
 
-Test-driven development is a process for writing code, (re)-discovered and popularized by Kent Beck. It's often described as a three-step-cycle:
+Test-driven development is a process for writing code, (re-)discovered and popularized by Kent Beck. It's often described as a three-step-cycle:
 
 1. Write a test for functionality you wish you had. Watch it fail.
 2. Write the code to make the test pass.
-3. Refactor the code to simplify it (and make sure the test still passes).
+3. Refactor the code to simplify it, while keeping all the tests passing.
 
 By only adding functionality to our code when a failing test forces us to, we ensure that all the functionality is tested. By refactoring code to remove hardcoded values and special-case "if" statements, we ensure that it generalizes beyond the specific cases we've tested.
 
 TDD is, unfortunately, one of the most misused and maligned buzzwords in the software field today. Over the last two decades, lots of people have published their own spin on it, often saddling it with unhelpfully dogmatic baggage. If you learned TDD from one of those sources, you might have found it... well, unhelpfully dogmatic.
 
-Even if you've hated your TDD experiences so far, I hope this book will convince you to give it a second chance. To clarify what I think TDD is *not*, here is a short list:
+Even if you've hated your TDD experiences so far, I hope this book will convince you to give it another chance. To clarify what I think TDD is *not*, here is a short list:
 
 Test-driven development is **NOT**:
 - writing tests for every method of every class
 - automated testing through the UI
 - always writing tests before the production code
 - 100% test coverage
-- testing units of code in isolation by mocking out all their dependencies
+- testing classes and functions in isolation by mocking out all their dependencies
 - having to wait more than a fraction of a second for your tests to run
 
 If these are the things about "TDD" that have vexed you, you might like the way this book treats it. I believe this treatment is aligned with Kent Beck's vision of the practice. Here's the man himself:
@@ -201,21 +256,69 @@ If these are the things about "TDD" that have vexed you, you might like the way 
 >
 > Different people will have different testing strategies based on this philosophy, but that seems reasonable to me given the immature state of understanding of how tests can best fit into the inner loop of coding. Ten or twenty years from now we'll likely have a more universal theory of which tests to write, which tests not to write, and how to tell the difference. In the meantime, experimentation seems in order.
 >
-> —Kent Beck on Stack Overflow (https://stackoverflow.com/a/153565)
+> —Kent Beck on Stack Overflow (2008, https://stackoverflow.com/a/153565)
 
-###### There is another problem with testing, though: in many cases, unit-testing a piece of code is somewhere between difficult and impossible.
+###### But there is a second, more practical problem with testing: in many cases, testing a piece of code is somewhere between difficult and impossible.
 
-If you've written many unit tests, you've probably experienced this. In order to test some piece of logic lodged deeply in a hundred-line function, you have to churn out almost as many lines of test code. You have to create test data, get things into just the right state, set up mocks, call the function you're testing, and finally comb its output for the value you want to assert on. Testing like this is difficult, frustrating, and error-prone.
+If you've written many unit tests, you've probably experienced this. In order to test some piece of logic lodged deep in a hundred-line function, you have to churn out almost as many lines of test code. You have to create test data, get things into just the right state, set up mocks, call the function you're testing, and finally comb through its output for the value you want to assert on. Testing like this is difficult, frustrating, and error-prone.
 
-In response to the frustration of unit testing, programmers often fall back to testing the whole system through the user interface. Such **system tests** have many drawbacks, but one of the big ones is that they take us right back to the epistemological problem. The behavior of the system, taken as a whole, is likely very complex, and it likely contains a huge amount of code. If the code for the whole system is beyond our comprehension, we can't reasonably claim to have tested a sufficient set of inputs to exercise all its different behaviors. Nor can we reasonably claim to have written the simplest code that passes all the tests. To rely on system testing alone, then, is to relinquish intellectual control over the system.
+In response to the frustration of unit testing, programmers often fall back to testing the whole system through the user interface. Such **system tests** have many downsides, but one of the big ones is that they take us right back to the epistemological problem. The system likely exhibits very complex behavior, and it likely contains a huge amount of code. If the code for the whole system is beyond our comprehension, we can't reasonably claim to have performed enough tests to cover all its interestingly different behaviors. Nor can we reasonably claim that the code for the whole system is the simplest code that passes all the tests. To rely on system testing alone, then, is to relinquish intellectual control over the system.
 
-So we apparently have a dilemma: hard-to-understand unit tests on the one hand, incomplete system testing on the other. How should we choose between these two poisons? Fortunately, we don't have to.
+So we apparently have a dilemma: complicated unit tests on the one hand, incomplete system testing on the other. How should we choose between these two poisons? Fortunately, we don't have to.
 
-###### Unit testing can be easy, confidence-building, and fun—but only if the code is designed, from the beginning, to make that possible.
+###### Unit testing can be easy, confidence-building, and fun—but only if the code is designed to make it so.
 
-GeePaw Hill calls this the "steering premise". If we want our code to be easy to test, we have to *design* it that way. Testability must join correctness, maintainability, security, and performance as one of the criteria we use to evaluate software designs. If it can't be tested, it's no good—in the same way that "if it's not correct, it's no good" and "if it's too slow, it's no good".
+GeePaw Hill calls this the "steering premise": the need for testability has to steer the evolution of the code. If we want our code to be easy to test, we have to *design* it that way. Testability must join correctness, maintainability, security, and performance as one of the criteria we use to evaluate software designs. If it can't be tested, it's no good—in the same way that "if it's not correct, it's no good" and "if it's too slow, it's no good".
 
-This is often, incidentally, where I lose people when trying to "sell" TDD to them. My impression is that they think that testability will ride roughshod over all those other design criteria, turning the code into a maze of tiny objects, dependency injectors, and mocks. But that's certainly not what I want my code to be like, and TDD doesn't mean it has to be that way. The approach in this book achieves testability while _improving_ the code as judged by those other criteria.
+This is often, incidentally, where I lose people when trying to "sell" TDD to them. My impression is that they think that testability will ride roughshod over all those other design criteria, turning the code into a maze of tiny objects, dependency injectors, and mocks. But that's certainly not what I want my code to be like, and TDD doesn't mean it has to be that way. The approach in this book achieves testability while _improving_ readability—and often, security and performance as well.
+
+###### The third problem with testing—unit testing, specifically—is that correctness of the parts does not imply correctness of the whole.
+
+Even if we have a passing suite of unit tests showing that every part of the system is doing what we intended it to do, we can't conclude that the system as a whole is behaving correctly, or even working at all. After all, we might have put the pieces together wrong. If the pieces are incompatible, there might not _be_ a right way to put them together. It seems that, even if we have comprehensive unit tests, we still need comprehensive system tests, too!
+
+While it never hurts to have a *few* system tests (as in, a single-digit number of them), I prefer to rely on other strategies for verifying that I've assembled the pieces of my system correctly. Attempting _comprehensive_ system testing is a losing game, thanks to the epistemological problem.
+
+###### To verify the whole system, we need to complement the empirical spot-checking of testing with other, more mathematical approaches.
+
+My approach to verifying system correctness is two-pronged:
+
+- Use **type checking** to prove that the pieces can at least talk to each other, and **type-driven design** to rule out inconsistent or otherwise undesirable system states.
+- Use **compositional reasoning** to convince myself that the aggregate of the pieces has the behavioral properties I desire.
+
+The nice thing about type checking is that it's almost free: the TypeScript compiler (like compilers and typecheckers for many other languages) can infer the types of most variables and functions, so you don't have to write them explicitly. And typechecking, unlike testing, doesn't put you through hell if you don't design your code a specific way. You can add TypeScript types to JavaScript code of almost any shape or size.
+
+Compositional reasoning is a little more nuanced. Imagine reading a very simple, but untested function, and believing it to be correct just on the basis of reasoning about the code. Essentially, compositional reasoning is the same, but at the system level. With compositional reasoning, we can look at a boxes-and-lines diagram of all the parts and how they interact, and be confident that, if each part is correct, the whole system works. This demands that we design the parts of the system to fit together in a certain way which makes the system _self-evidently_ correct.
+
+Compositional reasoning isn't just a fancy way of saying "cross your fingers and ship it". It means characterizing, quasi-mathematically, the way the parts of the system interact, and logically drawing conclusions about the behavior of the system as a whole.
+
+Type-driven design and compositional reasoning will be fully covered in later chapters. For now, let's focus on testing.
+
+###### The fourth and final problem with testing is that we can never be completely sure we've performed all the necessary tests.
+Even when we bring to bear all of the techniques I've outlined above, we still can never be completely sure that our software is correct.
+
+We just cannot be sure.
+
+Every few months or so, I write a bug. Even though I used TDD. Even though my tests were passing and the typechecker was happy. Something hiding in one of my blind spots—something I didn't even know was possible—causes my code to do the wrong thing in production.
+
+The silver lining is that the cause of the bug is nearly always obvious to me when I see the bug report, I can nearly always write a failing unit test to reproduce it, and fixing it usually takes less than an hour. When you have a comprehensive understanding of your software, "debugging" ceases to be part of your vocabulary. That comprehensive understanding is what the techniques in this book can give you. Then, when there's a problem, it's no big deal. You just fix it.
+
+As Jim Coplien points out above<!--BACKREF-->, it behooves us to be humble about what our tests can achieve. We may feel confident in our passing test suite, but... how do we know we've written all the tests?
+
+From the _Dàodé Jīng_:
+
+> When [the master] makes a mistake, he realizes it.  
+> Having realized it, he admits it.  
+> Having admitted it, he corrects it.  
+> He considers those who point out his faults  
+> as his most benevolent teachers.  
+> He thinks of his enemy  
+> as the shadow that he himself casts.
+
+###### In spite of all its pitfalls, testing tells us something very valuable: that the software does what we meant it to do—at least in the cases we tested.
+
+Ultimately, the answers to "have we tested enough?" and "Can we ship?" come down to human judgment. We make the decision to ship, or not, based on our incomplete knowledge of what the system currently does. Tests are one side of the "scaffolding" that we stand on to build that knowledge. Types are the other side.
+
+Tests and types make orthogonal statements about the system. Tests demonstrate that the software **does the right thing in specific cases**, while types prove that the software **always does something** (that is, every input has a well-defined output). Neither tests nor types, or even both together, can prove that the software *always* does the right thing. But they can strongly *hint* at it. Tests and types put definite bounds on what could go wrong—and that is immensely helpful.
 
 ## Mental Models
 A mental model is your inner picture of some aspect of reality. It tells you what kinds of things exist, and the various ways they can relate to each other. Mental models are what allow us to make accurate predictions about the world. When I use the word *model* in this book, I usually mean "mental model" (I'll tell you if I mean the software kind). 
