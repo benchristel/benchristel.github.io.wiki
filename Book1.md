@@ -42,7 +42,7 @@ Which ideas do I think are timeless? Here's a short list:
 
 Each of these is a deep topic, about which many volumes have been written. The best I can hope to achieve in this book is a summary. The road to mastering them is long, and demands diligent practice; the purpose of this book is to point you in a good direction, and show you how these seemingly disparate ideas can complement each other.
 
-###### There's no hype here. Just practical techniques distilled from 70 years of computing history, and my own decade of industry experience.
+###### There's no hype here. Just practical techniques distilled from 70 years of computing history, and filtered through my own decade of industry experience.
 
 Computers have changed a lot since the 1950s. But people haven't. We still have the same psychological needs, the same strengths and weaknesses, and the same habits of thought that we had then. These unchanging human factors are what make programming really challenging. Phrasing code for the machine, once we know what code to write, is the easy part. The hard part is learning about the context in which our code will run, organizing our thoughts, designing for portability and longevity, and communicating with each other.
 
