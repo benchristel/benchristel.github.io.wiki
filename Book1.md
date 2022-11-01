@@ -56,11 +56,7 @@ In other words, they succeeded by using agile software development techniques. T
 
 So, even though almost everything about the technology—programming language, architecture, user experience—has changed, old ideas about how to make software are often still good, if you distill them to their essence.
 
-
-
 ###### The main programming language used in this book is TypeScript.
-
-
 
 ## Why You Should Read This Book
 
@@ -148,11 +144,50 @@ A [[FormalTest]] specifies what is expected of the [[SystemUnderTest]] and unamb
 
 Automated tests run start-to-finish with no human intervention. Manual tests rely completely on a person interacting with the software. There's a grey area in between these extremes—semi-automated testing?—where a test might do some steps automatically but require human intervention for other steps.
 
-When programmers in 2022 talk about "tests", we generally mean _formal automated tests_. That is the sense in which I use the word "test" in this book.
+Most of the testing that programmers do is **functional testing**—testing _what the application does,_ or whether it gives the right output for each input. Other types of testing measure "non-functional" attributes of the software, like performance, usability, security, and compatibility. This book briefly touches on performance testing, but other non-functional testing is beyond its scope. Both functional and non-functional tests may fall under any of the four branches of testing above.
+
+When programmers in 2022 talk about "tests", we generally mean _formal automated functional tests_. That is the sense in which I use the noun "test" in this book.
+
+**System testing** means any testing performed on a whole, running application. In system testing, the application is first compiled, installed, or deployed, and then run in an environment where a person could potentially interact with it. Often a person _does_ interact with it, in the case of *manual* system testing. But system testing can also be automated, using tools like Selenium and ChromeDriver that simulate human interaction. **End-to-end testing** is a synonym for system testing. **Acceptance testing** and **smoke testing** are also sometimes treated as synonyms for system testing, although properly they are subsets of system testing which have specific goals.
+
+**Acceptance testing** means testing performed by the customer—the person or group who writes the software team's paychecks. The purpose of acceptance testing is to answer the question "does it do what the customer wants?" Usually, **acceptance tests** are automated. The idea is that the customer phrases test cases in an English-like language, and programmers work behind the scenes to link the English statements to runnable test code. A typical acceptance test, written in the Gherkin language, might look like this:
+
+```gherkin
+Feature: login
+  Scenario: Alicia logs in
+	Given the user Alicia exists
+	And I am on the "/login" page
+	And I have entered "alicia@example.com" in the "email" field
+	And I have entered "password123" in the "password" field
+	When I click "Log in"
+	Then I see the "/me" page
+	And I see the text "Hello, Alicia"
+```
+
+Acceptance tests were popular in the early 2000s, largely because practitioners of Extreme Programming were pushing for closer collaboration between programmers and customers. The problem with acceptance tests, and the reason you don't see them much anymore, was that the customers didn't care about them. On the teams I worked on that used testing languages like Gherkin, the programmers wrote and maintained the "acceptance" tests. Non-technical people never looked at them. These types of "acceptance" tests are just system tests written in a funny-looking language.
+
+**Smoke testing** is system testing done with few or no specific assertions about the application's functionality. The purpose of smoke testing is simply to check that the application works at all. A smoke test is thus more of a test of the build and deployment process than it is of the application. The term comes from electrical engineering: a "smoke test" is when you hook up the power to your device and see if any smoke comes out.
+
+I use the term **unit test** to mean any formal automated functional test that isn't a system test. A unit test does _not_ interact with a whole, deployed application, but instead calls bits and pieces of the application's code _directly_. I acknowledge that this definition is controversial, but it's the most useful one I've come up with, and aligns with colloquial usage of the term in 2022.
+
+Some other definitions of "unit test" include:
+
+- a test that is isolated from other tests. A unit test should be able to run on its own without depending on other tests for setup. Nor should it interfere with tests that may be run after it. [Matt K. Parker points out](https://tanzu.vmware.com/content/blog/what-is-a-unit-test-the-answer-might-surprise-you) that this is the original definition of the term "unit test". However, I find originalist arguments uncompelling if the original meaning of a term is not useful in the present day.
+    -   I like test isolation and agree that a unit test ought to be isolated. The problem is, _every_ type of testing benefits from isolation, making this definition so all-encompassing as to be useless. In most modern software dev shops, test isolation goes without saying.
+-   a test that invokes a relatively small amount of code when it runs
+    -   I agree that it's often good to keep unit tests "small", but I think this definition is too vague about what a "small" amount of code is.
+-   a test that interacts with a single object, with all other objects replaced by mocks
+    -   I find this definition harmful because it implies that in order to do unit testing properly you cannot refactor one object into many unless you also split up its tests and mock each object's collaborators. That makes refactoring laborious and error prone (since it is no longer covered by tests).
+-   a test that only invokes a single method of an object.
+    -   This definition effectively prohibits object-oriented programming, because the only reason to have methods and objects is if the methods interact in an interesting way (via the object's state). To test the interesting behavior of an object, you need tests that invoke multiple methods.
+
+I explicitly do not draw a distinction between unit tests and **integrated tests**—in fact, I don't use the term "integrated test" at all in this book, outside this paragraph. People who draw the distinction often use "unit test" to mean "a test for a single object or function" and "integrated test" to mean "a test which involves multiple objects and functions and which is therefore slow, brittle, and difficult to debug". The pejorative implications are unearned: I can point to quite a few "integrated" tests that don't suffer from these problems. But then again, I consider them to be unit tests.
+
+**"Integration test"**, on the other hand, is a useful term. An integration test is a non-functional test that verifies that the various modules, processes, or services that make up an application can talk to each other. While it may appear to be a functional test because it makes  *some* assertions about behavior, its purpose is not to test functionality, but to check that things are "wired up" more or less correctly. While I think integration tests have an essential role to play in dynamically-typed systems, in well-designed TypeScript systems they are all but obsolete. The typechecker does a much more thorough job of verifying the wiring between components.
 
 Other ways of categorizing testing practices include:
 
-By who writes them:
+By who writes the tests:
 
 - Programmer tests
 - QA tests
@@ -202,7 +237,7 @@ When we test, whether as part of an automated continuous delivery pipeline or a 
 
 ###### Unfortunately, testing cannot definitively answer this question.
 
-No feasible amount of testing can prove that software is bug-free. This is because the number of possible inputs to a typical software system—the number of things that a user or a whole community of users can do to it, multiplied by the number of states it can be in when they do those things—is astronomically vast. Each of those possible inputs could potentially cause some undesirable thing to happen, and there is no way we could ever test all of them.
+No feasible amount of testing can prove that software is bug-free. This is because the number of possible inputs to a typical software application—the number of things that users can do to it, multiplied by the number of states it can be in when they do those things—is astronomically vast. Each of those possible inputs could potentially cause some undesirable thing to happen, and there is no way we could ever test all of them.
 
 Just to give a quick back-of-the-envelope example: suppose we have a function that takes two strings and returns a string, and we want to exhaustively test it. Suppose our language limits strings to be at most 4 gigabytes (2^32 bytes) in length.
 
@@ -224,7 +259,7 @@ And why Jim Coplien said:
 > 
 > —[[WhyMostUnitTestingIsWaste]]
 
-I call this _testing's epistemological (knowledge-related) problem_. Testing even a moderately complex software system tells us _almost nothing_ about it. It seems (at first glance) incredibly unlikely that our tests will ever catch a bug. Most bugs, the math tells us, will occur in some untested region of the input space, and sneak right past our tests.
+I call this _testing's epistemological (knowledge-related) problem_. Testing even a moderately complex software system tells us _almost nothing_ about it. It seems (at first glance) incredibly unlikely that our tests will ever catch a bug. Most bugs, the math seems to tell us, will occur in some untested region of the input space, and sneak right past our tests.
 
 ###### However, that doesn't mean testing is useless, or that we can skip it.
 
@@ -240,11 +275,17 @@ I think that in practice, we can draw reasonable conclusions about what code doe
 
 To go back to our example of a function that takes two strings: whatever that function does, we know that the output is not going to be *interestingly* different for all the 10^(10^10) possible inputs. We know this because we know that the function cannot possibly have 10^(10^10) "if" statements in it, which is what would be needed to make its behavior interestingly different for all of those inputs. Most likely, the function is only a few lines long.
 
+TODO: what about hash functions? Clarify what "interestingly different" means?
+
 So, in practice, if we do a few tests and get a general picture of what the function does, most of the testing we do after that will simply confirm that picture. Which is to say, it will not tell us anything new or interesting about the code.
 
 This does not, however, excuse random or haphazard testing. It matters which tests we choose to do.
 
-###### The key assumption is that of _simplicity_: that we've written the simplest code that passes all the tests. Simplicity means generality, which means fewer special cases where bugs can hide.
+TODO: is now the right time to talk about test coverage?
+
+
+
+###### The key assumption is that of _simplicity_: that the code is the simplest implementation that passes all the tests. Here, simplicity means generality, which means fewer special cases where bugs can hide.
 
 Testing is useful in practice when we know that the code is in some way _general_: that it doesn't consist of an astronomical number of "if" statements, but rather an algorithm that handles its infinity of possible inputs with a comparatively small amount of text.
 
@@ -284,7 +325,7 @@ If these are the things about "TDD" that have vexed you, you might like the way 
 
 If you've written many unit tests, you've probably experienced this. In order to test some piece of logic lodged deep in a hundred-line function, you have to churn out almost as many lines of test code. You have to create test data, get things into just the right state, set up mocks, call the function you're testing, and finally comb through its output for the value you want to assert on. Testing like this is difficult, frustrating, and error-prone.
 
-In response to the frustration of unit testing, programmers often fall back to testing the whole system through the user interface. Such **system tests** have many downsides, but one of the big ones is that they take us right back to the epistemological problem. The system likely exhibits very complex behavior, and it likely contains a huge amount of code. If the code for the whole system is beyond our comprehension, we can't reasonably claim to have performed enough tests to cover all its interestingly different behaviors. Nor can we reasonably claim that the code for the whole system is the simplest code that passes all the tests. To rely on system testing alone, then, is to relinquish intellectual control over the system.
+In response to the frustration of unit testing, programmers often fall back to testing the whole system through the user interface—often manually. Such **system tests** have many downsides, but one of the big ones is that they take us right back to the epistemological problem. The system likely exhibits very complex behavior, and it likely contains a huge amount of code. If the code for the whole system is beyond our comprehension, we can't reasonably claim to have performed enough tests to cover all its interestingly different behaviors. Nor can we reasonably claim that the code for the whole system is the simplest code that passes all the tests. To rely on system testing alone, then, is to relinquish intellectual control over the system.
 
 So we apparently have a dilemma: complicated unit tests on the one hand, incomplete system testing on the other. How should we choose between these two poisons? Fortunately, we don't have to.
 
