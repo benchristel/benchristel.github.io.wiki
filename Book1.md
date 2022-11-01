@@ -114,17 +114,17 @@ I've used this way of programming in many languages and on many different projec
 
 ## Interlude
 
-Always remember: the code works for you.
-You don't work for the code.
-All software was written by people just like you
-and mostly, those people are trying to help you,
-though often (being human) they fall short.
-When you know that—really know it, deeply,
-your code is truly yours.
-Once you own it, you can grok it.
-Having grokked it, you can change it.
-Having changed it, you can judge the results.
-If you don't like them... well, that's what undo is for.
+Always remember: the code works for you.<br>
+You don't work for the code.<br>
+All software was written by people just like you<br>
+and mostly, those people are trying to help you,<br>
+though often (being human) they fall short.<br>
+When you know that—really know it, deeply,<br>
+your code is truly yours.<br>
+Once you own it, you can grok it.<br>
+Having grokked it, you can change it.<br>
+Having changed it, you can judge the results.<br>
+If you don't like them... well, that's what undo is for.<br>
 This is the beginning of recovering control.
 
 Make the code work *for you*.
