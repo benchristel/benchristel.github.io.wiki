@@ -1,4 +1,4 @@
-# The Timeless Way of Programming
+# A Timeless Way of Programming
 _Confidence • Satisfaction • Joy_
 
 ###### In this book, bold headlines alternate with supporting details.
@@ -8,16 +8,43 @@ As you try to put these ideas into practice, you'll undoubtedly have questions. 
 
 ## Should You Read This Book?
 
-###### This book is for application programmers working in most any modern language.
+###### This book is for application programmers working in most any modern programming language. Most of the examples in this book are in TypeScript.
 
-My experience is primarily with web applications, so I will focus on those.
+My experience is primarily with web applications and command-line tools, so the examples will be drawn from those architectures. With a bit of adaptation, the concepts in this book  generalize to mobile and desktop apps as well.
 
 - frontend, backend, or fullstack
 - greenfield or legacy
 
-###### This book covers the most useful ideas from the last 70 years of computing, distilling them into practical techniques.
+The focus on modern web applications implies that there will be at least some JavaScript, or a language that compiles to JavaScript. In 2022, TypeScript is the most popular such language. It has an extremely expressive type system that makes it suitable for doing *type-driven design*, an idea that appears in Part III of this book<!--LOOSE_END-->. It also supports the three major programming paradigms, so it is ideal for exploring the tradeoffs and synergies among them. Additionally, because TypeScript is so close to being a superset of JavaScript, we can compare TypeScript and JavaScript code side-by-side to see the tradeoffs between statically- and dynamically-typed code.
 
-Computers have changed a lot since the 1950s. But people haven't. We still have the same psychological needs, the same strengths and weaknesses, and the same habits of thought that we had then. These unchanging human factors are what make programming really challenging. Phrasing code for the machine, once we know what code to write, is the easy part. The hard part is learning about the system, organizing our thoughts, and communicating with each other.
+TypeScript isn't the only language in this book, though. I use examples from other languages, primarily Java, Go, and Ruby, to illustrate how these principles apply in other languages. I chose these other languages because:
+
+- They are rather different from TypeScript.
+- They have feature sets that make for interesting case studies.
+- I know them well.
+- They are reasonably popular.
+- Their syntax is similar enough to TypeScript's that you can probably get something out of the examples even if you don't know the language.
+
+###### In this book, I describe a way of creating simple, maintainable, bug-free code that I claim is _timeless_.
+The very idea of a timeless way of programming may seem quaint or naive—certainly when viewed through the lens of web development, where seemingly every day sees new libraries and programming patterns vying for the limelight. Yet I claim that this turbid stream of novelty flows from an ancient source.
+
+Most of the recent innovations in software are based on ideas that have been around for decades, but are good enough to be recycled into new technology. If you grok these perennial ideas, you'll find that it's easy to pick up whatever new tech comes along, whenever you need to. The "timeless way" doesn't mean using old technology. It means going with the flow, choosing the best tools for the job, and building on approaches that have proven time and again to work.
+
+Which ideas do I think are timeless? Here's a short list:
+
+- The Unix philosophy (best described in Eric S. Raymond's _The Art of Unix Programming_)
+- Functional programming
+- Test-driven development (best described in Kent Beck's _Test-Driven Development by Example_)
+- Data normalization
+- Abstraction (see David Parnas' 1972 paper _On the Criteria To Be Used in Decomposing Systems into Modules_)
+- Message-passing, polymorphism, and encapsulation of state (i.e. object-oriented programming)
+- Domain modeling
+
+Each of these is a deep topic, about which many volumes have been written. The best I can hope to achieve in this book is a summary. The road to mastering them is long, and demands diligent practice; the purpose of this book is to point you in a good direction, and show you how these seemingly disparate ideas can complement each other.
+
+###### There's no hype here. Just practical techniques distilled from 70 years of computing history, and my own decade of industry experience.
+
+Computers have changed a lot since the 1950s. But people haven't. We still have the same psychological needs, the same strengths and weaknesses, and the same habits of thought that we had then. These unchanging human factors are what make programming really challenging. Phrasing code for the machine, once we know what code to write, is the easy part. The hard part is learning about the context in which our code will run, organizing our thoughts, designing for portability and longevity, and communicating with each other.
 
 Early software pioneers were well aware of these difficulties, and developed ways to address them. John McCarthy's LISP, the first functional programming language, arrived on the scene in 1958. Alan Kay innovated Object-Oriented Programming based, in part, on a technique U.S. Army engineers used in the 1960s. And Tony Hoare, a veteran of early operating system projects, wrote this about a successful development process:
 
@@ -29,26 +56,11 @@ In other words, they succeeded by using agile software development techniques. T
 
 So, even though almost everything about the technology—programming language, architecture, user experience—has changed, old ideas about how to make software are often still good, if you distill them to their essence.
 
-This book covers the following topics:
 
-- Programming paradigms and when to use each. Good and bad ways to approach OOP.
-- Software architecture
-- Organizing code
-- Test-driven development
-- Type-driven design
-- Creating good abstractions
-- Domain modeling
 
 ###### The main programming language used in this book is TypeScript.
 
-TypeScript is the most popular programming language in 2022. It has an extremely expressive type system that makes it suitable for doing *type-driven design*, an idea that appears in Part III of this book<!--LOOSE_END-->. It also supports the three major programming paradigms, so it is ideal for exploring the tradeoffs and synergies among them.
 
-TypeScript isn't the only language in this book, though. I use examples from other languages, primarily Java, Go, and Ruby, to illustrate how these principles apply in other languages. I chose these other languages because:
-
-- They are rather different from TypeScript.
-- They have features (or, sometimes, lack features) that make them interesting case studies.
-- I know them well.
-- They are reasonably popular.
 
 ## Why You Should Read This Book
 
@@ -73,7 +85,7 @@ When I say "effortless", I don't mean to imply "boring". I mean the effortlessne
 (quote from Zen and the Art of Motorcycle Maintenance?)
 (the ancient masters were profound and subtle...)
 
-###### If we are trying to get this feeling, few things matter more than the shape of the code.
+###### If we are trying to get this feeling, few things matter more than the shape of the code and the tools we have for making sense of it.
 
 If we are learning about an unfamiliar part of the codebase, the shape of the code dictates the shape of our (initial) thoughts. The concepts represented in the code, and the relationships among them, become the basis for our mental model of how the program works.
 
@@ -96,7 +108,7 @@ This book goes beyond the code: it covers *ways of thinking about software* that
 
 ###### The result is more than the sum of its parts.
 
-I call this book "The Timeless Way of Programming" because it really does describe a _way_ of programming: a coherent philosophy. That philosophy is a chorus of harmonious ideas from the annals of computing history and beyond, which is why I claim that it is _timeless_. The ideas transcend the boundaries of technology and language. I expect they'll remain relevant far into the future.
+I call this book "A Timeless Way of Programming"<!--BACKREF--> because it really does describe a _way_ of programming: a coherent philosophy. That philosophy is a chorus of harmonious ideas from the annals of computing history and beyond, which is why I claim that it is _timeless_. The ideas transcend the boundaries of technology and language. I expect they'll remain relevant far into the future.
 
 I've used this way of programming in many languages and on many different projects. I hope this book helps you to do the same.
 
@@ -130,11 +142,21 @@ I divide testing along two axes, making four main branches:
 &nbsp;   | Manual | Automated
 -------- | ------ | ---------
 **Formal**   | Traditional QA | "tests"
-**Informal** | Poking around the UI,<br>[[ExploratoryTesting]],<br>[[GAKTest]] | test scripts
+**Informal** | Poking around the UI,<br>[[ExploratoryTesting]],<br>[[GAKTest]] | test scripts,<br>most perf benchmarking
 
-A [[FormalTest]] specifies what is expected of the [[SystemUnderTest]] and unambiguously signals failure if those expectations aren't met. An [[InformalTest]] relies on human observation and judgment to determine if the software's [[Behavior]] is [[Acceptable|Acceptance]].
+A [[FormalTest]] specifies what is expected of the [[SystemUnderTest]] and unambiguously signals failure if those expectations aren't met. An [[InformalTest]] relies on human observation and judgment to determine if the software's [[Behavior]] is acceptable.
+
+Automated tests run start-to-finish with no human intervention. Manual tests rely completely on a person interacting with the software. There's a grey area in between these extremes—semi-automated testing?—where a test might do some steps automatically but require human intervention for other steps.
+
+When programmers in 2022 talk about "tests", we generally mean _formal automated tests_. That is the sense in which I use the word "test" in this book.
 
 Other ways of categorizing testing practices include:
+
+By who writes them:
+
+- Programmer tests
+- QA tests
+- Acceptance tests
 
 By goal:
 
