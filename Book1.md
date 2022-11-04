@@ -1,6 +1,11 @@
 # A Timeless Way of Programming
 _Confidence • Satisfaction • Joy_
 
+> To do anything well, one must eventually confront one's self.
+> For me, making is a process of self-discovery.
+>
+> —Adam Savage https://www.youtube.com/watch?v=16ctTeUJvSU&t=301s
+
 ###### In this book, bold headlines alternate with supporting details.
 
 ###### To get the gist, you can just read the headlines.
