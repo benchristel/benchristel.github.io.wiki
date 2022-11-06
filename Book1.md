@@ -6,6 +6,8 @@
 
 ### Confidence, Satisfaction, and Joy
 
+The code is not the product. It is a means to an end. The software must serve the customer, but the code must serve *you*. You're not only *allowed* to reshape the code to make it easier to work with, you are advised to do so.
+
 Two responses to a bug report...
 
 ### Test-Driven Development
