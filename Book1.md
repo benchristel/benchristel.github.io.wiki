@@ -1,40 +1,50 @@
 # Learning to Love Tests and Types
 
-## What Is This Book About?
+## The trouble with testing
 
-### The trouble with testing
+Most programmers I've talked to believe it's a good idea to write automated tests for all their code. There's a problem, though. Testing sucks!
 
-Most programmers I've talked to believe it's a good idea to write automated tests for all their code. But the fact is, real-world software is often quite difficult to test. When the production code makes network requests, checks the current time, or generates random data, testing it requires elaborate setup, including the creation of **mocks**. Tests for this kind of code tend to be long and complex. They rarely inspire confidence that the software is actually working. I've seen tests that have more bugs than the code they're testing. I've even seen tests that short-circuit themselves, and pass without testing any production code at all. To make matters worse, complicated tests—especially those that make heavy use of mocks—often have to be completely rewritten when we make improvements to the code.
+Let's count the ways:
 
-Because automated testing is so difficult, we often perform an informal cost/benefit analysis when we think of a test we "should" write. Does the likely value of this test to future maintainers outweigh the cost of writing it? Sometimes, the answer is "no". The software is so hard to test that the pragmatic option is simply to omit certain test cases.
+- Flaky tests
+- Slow tests
+- Changing the code causes tons of tests to fail
+- Hard-to-write tests
+- Hard-to-read tests
+- Mock boilerplate
+- Tautological tests
+- Cryptic failure messages
+- Hard-to-use testing tools
 
-Less testing, of course, means that more bugs escape into production. When code is hard to test, its quality suffers. But more importantly, _we_ suffer—and that suffering creates a detrimental feedback loop. When testing is an unpleasant chore—a to-do item we have to check off before the software can ship—we are less likely to engage fully with it. That leads to poorer test coverage, lower quality, and a worse experience for everyone involved with the software: users, customers, and developers.
+...and to top it all off:
 
-### A different view of testing
+- Bugs escape to production anyway!
 
-If we're to improve on the situation I've described, we need to reframe the idea of testing. 
+The good news is that all of these problems are avoidable. Simply put, this book shows you a way to test your software that doesn't suck.
 
-Testing is _not_ something we do to get the bugs out of our code. Rather, testing is something we can do to get objective feedback about our code, in real time, as we work. Testing is part of a programming process that lets us avoid putting bugs into the code in the first place.
+## Static types: problem or solution?
 
-Testing is _not_ an upfront cost that we pay to benefit some hypothetical future developer. Rather, it's an aid to our thinking that benefits _us_, at the moment we write the test.
+My impression is that many programmers feel the same way about **static types** as they do about tests. That is: static types are a sometimes-necessary evil. Sure, they help us write more "correct" code, but they also force us to write a lot of boilerplate in the process. In optionally-typed languages like JavaScript/TypeScript, it's easy to crank out a feature in a couple of hours—only to discover that we've introduced hundreds of type errors, each one a cryptic puzzle we have to solve before we can ship.
 
-The behavior of our software is _not_ inherently hard to test. We can rethink the design of our code so it's easy to test. Testable code is often more reusable, maintainable, and observable as well.
+This book—you guessed it—shows you a way to use static types that doesn't suck. It focuses on **algebraic type systems**, which are becoming more and more prevalent in modern languages. Algebraic type systems are the ones that let you "or" together types like this:
 
-### Confidence, satisfaction, and joy
+```ts
+type NetworkRequestResult<Data> = "loading" | "error" | {data: Data}
+```
 
-By adopting the view of testing above, we can reverse the destructive feedback loop of discouraging tests, poorly-tested code, and unhappy programmers. We can write simple, well-tested code that promotes feelings of confidence, satisfaction, and joy.
+## Tests and types are tools
 
-**Confidence** means knowing your code will work in production. Passing tests can boost our confidence, but the main factor in how confident we are is whether we grok how the code works. The primary benefit of tests is that they help us reach that deep understanding.
+Tests and types are tools designed for you, the programmer. Believe it or not, the people who invented these things were trying to help you! Not to help your manager, nor your software's users. You.
 
-**Satisfaction** comes from feeling that the value you produce is proportional to the effort you put in. When the code and tests are simple and reliable, the programming process becomes smooth and untroubled. There are fewer production issues, bugs, and other interruptions. Improving the software becomes a calm, step-by-step process, rather than a series of heroic feats and narrow escapes.
+There *is* a way that tests and types can be truly helpful. But you have to let them into your workflow. Embrace them. Play to their strengths. _Rely_ on them, even.
 
-**Joy** is more subtle. Joy comes from feeling connected to our work and to other people. When we feel that our code stands on the shoulders of giants—while also recognizing that those "giants" are people who struggle with the same things that we do—we can feel joy. When we're empowered to shape the code however it needs to be shaped, to do whatever we need it to do—that's joy, too. We can make deeper connections, too, by seeing our code not just as code, but as a contribution to the endless project of human knowledge. The Appendix on the scientific method might help you make this connection.
+Imagine you're a carpenter and you've only ever used hand tools. Then one day, someone hands you a skil saw. Are you going to keep it turned off, gripping the handle as you furiously push it back and forth, cursing its inability to make simple cuts? Probably not. But that is how many programmers use tests and types.
 
-Confidence, satisfaction, and joy are the human benefits that well-tested code provides.
-
-### How do we get there?
+These things are power tools, and to use them effectively, **you need to change how you work.** This book describes those changes.
 
 #### Test-Driven Development
+
+What changes, exactly, do you need to make to your workflow in order to use tests and types effectively? Let's start with tests.
 
 Test-driven development is a process for writing code, (re-)discovered and popularized by Kent Beck. It's often described as a three-step-cycle:
 
