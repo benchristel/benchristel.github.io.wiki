@@ -18,7 +18,7 @@ Similarly, I find it most natural to compose functions left-to-right, in the sty
 
 ```js
 function pass(subject, ...fns) {
-  return fns.reduce((subj, fn) => fn(subj), fns)
+  return fns.reduce((subj, fn) => fn(subj), subject)
 }
 ```
 
