@@ -36,7 +36,7 @@ Why is this better than the naive phrasing, `selectCol(validateColumns(parseCsv(
 
 Why is the deep hierarchy bad? Because humans are bad at parsing _center-embedded_ structures. Consider the following sentence, invented by linguist Steven Pinker:
 
-> The rapidity that the motion that the wing that the hummingbird has has has is incredible.
+> The rapidity that the motion that the wing that the hummingbird has has has is remarkable.
 
 This is a grammatical sentence, according to the formal syntax of English, but it's not something a human would ever say, and it probably took you a few moments to parse.
 
@@ -44,7 +44,7 @@ The syntax tree of the hummingbird sentence is center-embedded in exactly the sa
 
 Contrast this sentence:
 
-> The rapidity of the motion of the wing of the hummingbird is incredible.
+> The rapidity of the motion of the wing of the hummingbird is remarkable.
 
 Here, the formal structure of the syntax tree is almost the same, but the mental activity of parsing it is very different. Because the preposition `of` does not leave us in suspense waiting for a verb to complete the clause, it takes up no mental stack space. Our brains are effectively doing [[TailCallElimination]] on the "code" that parses this recursive structure.
 
