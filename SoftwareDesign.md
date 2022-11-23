@@ -11,6 +11,10 @@ At the same time, the design should not be simplistic—that is, it should not b
 
 However, complications should only be added if we can articulate why we're adding them. Knowing that a complication is needed and being able to articulate the reason is a skill that can be learned. It takes practice to recognize the _reasons_ why a design needs to be made more complex.
 
+### In [[TestDrivenDevelopment]]
+
+The way these two design maxims play out in TDD is: we first look for reasons to complicate the code we have—perhaps it has a bug, or doesn't do something that it needs to do, or isn't threadsafe, or whatever—and then we write a failing test to prove that the complication is needed. Then we update the code to make the test pass. Once all the tests are passing, we look for ways to simplify the code by refactoring. If we can make these simplifications without causing any test failures, we can be more confident that the simplified code is not simplistic.
+
 ## Design as Quality
 
 What makes a good software design?
