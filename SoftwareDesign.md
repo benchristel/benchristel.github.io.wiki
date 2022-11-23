@@ -1,3 +1,18 @@
+## Design as Process
+
+All of my advice about software design boils down to two bullet points:
+
+- Look for ways to simplify.
+- Look for reasons to complicate.
+
+The key here is: _ways_ to simplify, and _reasons_ to complicate. We all know we should keep our designs simple, but it's not always obvious which simplifications are possible. Simplification is a skill that can be learned.
+
+At the same time, the design should not be simplistic—that is, it should not be so simple that it can't do its job well. Just as everything that doesn't help the system must be left out, everything that _does_ help must be put in.
+
+However, complications should only be added if we can articulate why we're adding them. Knowing that a complication is needed and being able to articulate the reason is a skill that can be learned. It takes practice to recognize the _reasons_ why a design needs to be made more complex.
+
+## Design as Quality
+
 What makes a good software design?
 
 - Each [[Component]], at every level of detail, has a simple, easily described [[Behavior]].
