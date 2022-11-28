@@ -13,3 +13,7 @@ Adopting costly technologies can be worth it if they let you create valuable cod
 ## Implications
 
 In general, write code to depend on as few technologies as possible. Depending on a programming language is inevitable. Depending on a cloud provider is almost always avoidable.
+
+## See Also
+
+[[InformationIsAnAsset]]
