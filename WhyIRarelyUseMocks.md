@@ -6,7 +6,7 @@ Here is J. B.'s post:
 
 ## Test Doubles: Why the Hate?
 
-It's possible that I just discovered test doubles too early in my career, wrote a lot of bad code and bad tests using them (because I wasn't a very good programmer) and bounced off of them. According to this hypothesis, my more recent code is less buggy and easier to maintain not because it's tested without doubles, but because I'm better at programming now. Additionally, since I've developed a personal style and workflow that doesn't use doubles, and that makes me quite productive, I'm now loath to retrace my steps and learn to use doubles again. Hence, I still think that I don't like test doubles, though I might if I put in the effort to learn to use them well.
+It's possible that I just discovered test doubles too early in my career, wrote a lot of bad code and bad tests using them (because I wasn't a very good programmer) and bounced off of them. According to this hypothesis, my more recent code is less buggy and easier to maintain, not because it's tested without doubles, but because I'm better at programming now. Additionally, since I've developed a personal style and workflow that doesn't use doubles, and that makes me quite productive, I'm now loath to retrace my steps and learn to use doubles again. Hence, I still think that I don't like test doubles, though I might if I put in the effort to learn to use them well.
 
 While I think that's certainly possible, I also think there's an argument to be made for using test doubles sparingly and tactically, rather than as the default (where every collaborator of the object or function under test is mocked) or haphazardly (where there's no clear pattern to when a mock is used and when not).
 
@@ -23,4 +23,10 @@ The key differences that I see between London-school and Detroit-school TDD are:
 - In the London school, most test doubles use [[MessageBasedVerification]]—i.e. they're mocks or spies. In the Detroit school, which focuses on [[StateBasedVerification]], most doubles are dummies or fakes. Both schools sometimes use stubs.
 - In the London school, tests focus on the behavior of a single object. Any other objects to which that object talks (its [[Collaborator]]s) are replaced by doubles. In the Detroit school, programmers don't care, all else equal, if their tests involve one production object or several.
 
-At the risk of jumping to conclusions, I'll assume that the programmers who express "antipathy toward test doubles" are adherents to the Detroit school, and those who use test doubles ubiquitously are adherents to the London school. In other words, the debate between the pro-mock and anti-mock people that J. B. is talking about can be reframed as a debate between Detroit-school and London-school TDD without losing much fidelity.
+At the risk of putting words in people's mouths, I'll assume that the programmers who express "antipathy toward test doubles" are adherents to the Detroit school, and those who use test doubles ubiquitously are adherents to the London school. In other words, the debate between the pro-mock and anti-mock people that J. B. is talking about can be reframed as a debate between Detroit-school and London-school TDD without losing much fidelity.
+
+## State-based or message-based?
+
+First I want to talk about state-based verification versus message-based verification. I contend that most of the time, state-based verification is preferable. The advantages of state-based verification include:
+
+- Easier and safer refactoring - you don't have to rework a bunch of tests when you change your original implementation to an equivalent one.
