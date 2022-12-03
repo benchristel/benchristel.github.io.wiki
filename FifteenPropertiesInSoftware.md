@@ -68,13 +68,13 @@ Code is intensified by the boundary because then it can have better shape: a mor
 
 ### 4. Alternating Repetition
 
-Unix pipelines: the filter programs repeat, and so do the streams of data between them. Both form strong centers. One way of seeing the pipeline is to see the filters as primary. Another is to see the streams of data as primary.
+Unix pipelines: the filter programs repeat, and so do the streams of data between them. Both form positive space. One way of seeing the pipeline is to see the filters as primary. Another is to see the streams of data as primary.
 
 More generally, [[Routine]]s and data alternate throughout the structure of a program. Data types form the space "between" routines, since data are passed from routine to routine. I've seen too many programs
 where programmers only thought about the routines, and the data was neglected. In a well-designed program, the data is as coherent as the code that processes it. The code becomes _more_ coherent when the data is coherent.
 
 In [[TestDrivenDevelopment]], the rhythm of writing a test and then writing the code to make it pass repeats and
-alternates. Either the tests or the code can be viewed as primary; both are strong centers.
+alternates. Either the tests or the code can be viewed as primary; both are positively shaped.
 
 This property seems like a special case of Positive Space (below). Repetition is inevitable; it happens whenever it is necessary. It becomes
 _Alternating_ Repetition only when both alternating sequences of centers are positive.
