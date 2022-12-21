@@ -1,6 +1,12 @@
+## Pithy Aphorisms
+
+A bad abstraction makes you wonder if you've missed something. A good abstraction makes it obvious that you haven't.
+
 > The purpose of abstraction is not to be vague, but to create a new semantic level in which one can be absolutely precise.
 >
 > —Edsger Dijkstra
+
+## Discussion
 
 A good abstraction leaves out everything inessential while precisely specifying everything that *is* essential.
 
