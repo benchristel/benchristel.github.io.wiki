@@ -60,4 +60,6 @@ Zenna Tavares says, "the space of theories is a little bit like the space of pro
 >
 > Suppose we are given a button to match, from among a box of assorted but­tons. How do we proceed? We examine the buttons in the box, one at a time; but we do not look directly for a button which fits the first. What we do, actually, is to scan the buttons, rejecting each one in which we notice some discrepancy (this one is larger, this one darker, this one has too many holes, and so on), until we come to one where we can see no differences. Then we say that we have found a matching one. **Notice that here again it is much easier to explain the misfit of a wrong button than to justify the congruity of one which fits**.
 >
+> When we speak of bad fit we refer to a single identifiable property of an ensemble, which is immediate in experience, and describable. Wherever an instance of misfit occurs in an ensemble, we are able to point specifically at what fails and to describe it. It seems as though in practice the concept of good fit, describing only the absence of such failures and hence leaving us nothing concrete to refer to in explanation, can only be explained indirectly; it is, in practice, as it were, the dis­junction of all possible misfits.
+>
 > —p. 23, emphasis added
