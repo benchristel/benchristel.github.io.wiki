@@ -1,0 +1,1 @@
+Danil Suits runs a blog called [Cascade Faliure](http://cascadefaliure.vocumsineratio.com/) [sic].
