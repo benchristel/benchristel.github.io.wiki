@@ -1,3 +1,11 @@
+> Only a compound can be beautiful, never anything devoid of parts; and only a whole;<br>
+> the several parts will have beauty, not in themselves,<br>
+> but only as working together to give a comely total.<br>
+> Yet beauty in an aggregate demands beauty in details:<br>
+> it cannot be constructed out of ugliness; its law must run throughout.
+>
+> —[Plotinus](https://en.wikipedia.org/wiki/Plotinus), First Ennead
+
 The **wholeness** of a thing is related to its "big picture", overall arrangement, or _gestalt_. The term comes from [[ChristopherAlexander]]'s _[[NatureOfOrder]]_. Wholeness is robust to certain types of changes in the thing, which we'll call [[WholenessPreserving]] or [[WholenessExtending]]. On the other hand, [[WholenessDestroying]] changes disrupt the existing wholeness and replace it with a new one (which usually has less [[Life]] than the old one, due to the destruction).
 
 The drawings below, by [[ChristopherAlexander]], show various transformations of an octagon. 8 people were asked to judge each transformation as "structure-preserving", "structure-destroying", or "don't know". The tallies of their responses appear below each image.
