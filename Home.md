@@ -34,6 +34,10 @@ to indicate how fully-baked I think the ideas are. The levels go something like 
 
 RSS feed: `https://github.com/benchristel/benchristel.github.io/wiki.atom`
 
+## Questions? Comments?
+
+In general, I have more thoughts on these things than I've had time or inclination to write down. If you have questions or feedback about anything on the bliki, please email me, and we can chat about it! My GMail username is the same as my GitHub one.
+
 ## Cloning and Editing
 
 ```bash
