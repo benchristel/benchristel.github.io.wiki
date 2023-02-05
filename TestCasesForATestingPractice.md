@@ -1,7 +1,7 @@
 Some facts about how I design and test code:
 
 - I sketch the [[Interface]] of the code I'm going to test, before I write any tests. I think about the [AlgebraicProperties](AlgebraicProperty) I want the interface to have, and consider whether I can reuse [[UbiquitousInterfaces]].
-- If I'm starting a new project, I design the [[Architecture]] before writing any tests. I think about the [[Enneagram]] and try to push more of the interesting, test-worthy logic toward the bottom right. I try to flatten the dependency tree so my code remains comprehensible and I don't end up with [[Mock]]s, [[SystemTest]]s, or duplicate test coverage.
+- If I'm starting a new project, I design the [[Architecture]] before writing any tests. I think about the [[Ennead]] and try to push more of the interesting, test-worthy logic toward the bottom right. I try to flatten the dependency tree so my code remains comprehensible and I don't end up with [[Mock]]s, [[SystemTest]]s, or duplicate test coverage.
 - My tests are very fast. A test that takes more than a millisecond to run is too slow. I can run all the tests I care about within the [[DohertyThreshold]].
 - I rarely use [[Mock]]s or [Spies](Spy). I rarely write [[SystemTest]]s.
 - My test coverage is all-or-nothing, depending on the module. App/UX-specific code tends to have zero test coverage. Since such code isn't [[Stable]] and changes frequently, I rely on type safety and manual testing to know that it works. On the other hand, my domain code tends to have 100% coverage.
