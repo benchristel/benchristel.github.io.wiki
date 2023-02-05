@@ -11,5 +11,5 @@ Actually fixing the problem is _hard_. You have to get over the hurdles that mak
 - You need to be aware that the problem exists.
 - You need to come to terms with the fact that it's a problem, which may be emotionally difficult.
 - You need to get over the inertia that says "it's not worth it to you to fix this".
-- You need to accept that there is likely no instruction manual that you can follow by rote to solve your specific problem, and fend off the salespeople who will tell you that there is one and you can buy it from them.
+- You need to accept that there is likely no instruction manual that you can blindly trust to solve your specific problem. You need to fend off the salespeople who will tell you that there is one and you can buy it from them.
 - You need the understanding, expertise, and skill to actually fix the problem.
