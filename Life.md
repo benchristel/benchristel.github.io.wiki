@@ -1,6 +1,6 @@
 Life, as some witty person has probably observed at some point, is just one thing after another.
 
-The life of a person is the sequence of their experiences. And the life of a place or of a building or of a piece of software is made up of the patterns of events that keep on happening there.
+The life of a person is the sequence of their experiences. And the life of a place, or a building, or a piece of software, is made up of the patterns of events that keep on happening there.
 
 > Activities; events; forces; situations; lightning strikes; fish die; water flows; lovers quarrel; a cake burns; cats chase each other; a hummingbird sits outside my window; friends come by; my car breaks down; lovers' reunion; children born; grandparents go broke....
 >
