@@ -39,7 +39,7 @@ The analogy between science and TDD can be summarized as:
 | Science | TDD |
 | --- | ------- |
 | Nature | User/Client |
-| Observation | Desired [[Behavior]] |
+| Observation | Desired [[Interaction]] |
 | Experiment | [[FormalTest]] |
 | Hypothesis | [[ShamelessGreen]], the dumbest code that passes all the tests so far |
 | Theory | [Refactored](Refactoring) code that passes all the tests we can think of |
