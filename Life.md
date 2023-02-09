@@ -10,7 +10,7 @@ The life of a person is the sequence of their experiences. And the life of a pla
 >
 > The character of a place, then, is given to it by the episodes which happen there.
 >
-> ...some events heppen once in a lifetime; others happen more often; and some happen very often indeed. But although it is true that a unique event can sometimes change our lives completely, or leave its mark on us, it is not too much to say that, by and large, the overall character of our lives is given by those events which keep on recurring over and over again.
+> ...some events happen once in a lifetime; others happen more often; and some happen very often indeed. But although it is true that a unique event can sometimes change our lives completely, or leave its mark on us, it is not too much to say that, by and large, the overall character of our lives is given by those events which keep on recurring over and over again.
 >
 > And, by the same token, it is roughly true that any system, any aspect of the life of a part of the world, is essentially governed by those situations, human or nonhuman—which keep on repeating there.
 >
