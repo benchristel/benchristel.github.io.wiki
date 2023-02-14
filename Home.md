@@ -2,7 +2,11 @@ Welcome to the Zeroth World Wiki!
 
 This is the nonlinear, less-polished companion site to the blog ["Zeroth-World Problems"](https://benchristel.github.io). I guess you could call it a [Bliki](https://martinfowler.com/bliki/WhatIsaBliki.html).
 
-I started it to create a [[SemiPublicSpace]] where I could experiment with different analyses of of CS and software engineering concepts without any social pressure to use common terms, or to use terms for their commonly understood meanings. I'm prone to [Neologizing](Neologism) on the bliki, and you'll find that my definitions of, say [[Function]], [[Method]], and [[Object]] are slightly different from the definitions you'd find elsewhere. However, that is no longer the primary purpose of the bliki. I'm now using it as a place to to keep notes and write rough drafts that might someday turn into a book.
+>[...] I decided I wanted something that was a cross between a wiki and a blog - which Ward Cunningham immediately dubbed a bliki. Like a blog, it allows me to post short thoughts when I have them. Like a wiki it will build up a body of cross-linked pieces that I hope will still be interesting in a year's time.
+>
+> —[[MartinFowler]]
+
+I started this bliki to create a [[SemiPublicSpace]] where I could experiment with different analyses of of CS and software engineering concepts without any social pressure to use common terms, or to use terms for their commonly understood meanings. I'm prone to [Neologizing](Neologism) on the bliki, and you'll find that my definitions of, say [[Function]], [[Method]], and [[Object]] are slightly different from the definitions you'd find elsewhere. However, that is no longer the primary purpose of the bliki. I'm now using it as a place to to keep notes and write rough drafts that might someday turn into a book.
 
 ## Levels of Polish
 
