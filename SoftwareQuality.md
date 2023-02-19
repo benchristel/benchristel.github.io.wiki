@@ -24,7 +24,7 @@ Note that "the user" in these scenarios is not some abstract entity, but the act
 
 ## Conceptual Integrity
 
-Fred Brooks documents the concept of conceptual integrity in _The Mythical Man-Month_. His view is that in order for a system to be usable and comprehensible to its users, it must be organized around a small set of concepts or metaphors. One of the architect's responsibilities is to say "no" to feature requests that jeopardize the system's conceptual integrity.
+Fred Brooks documents the concept of conceptual integrity in _The Mythical Man-Month_. His view is that in order for a system to be usable and comprehensible to its users, it must be organized around a small set of concepts or metaphors. One of the architect's responsibilities is to say "no" to feature requests that jeopardize the system's conceptual integrity. Conceptual integrity seems related to [[Wholeness]]. A feature addition that is in line with the system's existing concepts or metaphors is a [[WholenessExtending]] transformation, while an addition that destroys the conceptual integrity is [[WholenessDestroying]].
 
 ## Thinginess
 
