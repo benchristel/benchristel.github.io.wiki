@@ -25,3 +25,13 @@ The image below shows the "latent centers" or implied structure induced by the p
 ![centers induced by a point in a rectangular region](https://user-images.githubusercontent.com/693920/192112364-660c5867-c35d-49f3-87cf-e3666284bb34.png)
 
 Another example: consider a large circular room, like the rotunda of the U.S. Capitol or the Pantheon in Rome. In the absence of other structure, the point at the center of the circle is special. Even if there is no physical thing marking the center, it is a distinguished point just because of the geometry of a circle. Because it is distinguished, people will tend to put important things there: a statue, a fountain, or a tomb.
+
+## In computing
+
+Alexander's centers are all spatial in nature, because his concern is architecture and art. But in computing, we often deal with non-spatial things—processes, for instance. Is a [[Process]] a center? Based on my definition above, I think it is.
+
+A [[Unix]] [[Process]] has no mass, no energy, and no precise location in physical space. It isn't a physical _thing_ at all. It's an _arrangement_, a particular organization that appears in the substrate (e.g. RAM) it inhabits. It also isn't static; the whole point of a process is that it changes over time. It may change its "shape" radically as it evolves. But there's usually a consistency, a [[Wholeness]], to the changes, and that wholeness is what makes the process's behavior comprehensible, and therefore useful.
+
+> A computational process is indeed much like a sorcerer's idea of a spirit.
+>
+> —[[StructureAndInterpretationOfComputerPrograms]], p. 2
