@@ -9,3 +9,5 @@
 > By the time we've come up with a plan, the software will already be written!
 >
 > —me
+
+- https://mysticalsilicon.substack.com/p/treasure-hunting
