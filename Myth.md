@@ -1,3 +1,11 @@
+> [T]he particular genre of story that tells you who you are, where you came from, and what you’re capable of, is _mythology_.
+>
+> —[Dorian Taylor](https://dorian.substack.com/p/le-petit-prince)
+
+> If you want to build a ship, don’t drum up people to collect wood and don’t assign them tasks and work, but rather teach them to long for the endless immensity of the sea.
+>
+> —Antoine de Saint-Exupéry (paraphrased)
+
 A myth, in the good sense, is a story about who we are and what we ought to be doing. By "story" I do not mean necessarily a narrative with a beginning, middle, and end, but a web of relationships between people, things, and concepts that is often too nonlinear to be fully explicated. A shared myth is an essential and perhaps inescapable part of any culture.
 
 <summary>Examples:
