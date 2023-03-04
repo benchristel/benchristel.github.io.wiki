@@ -6,6 +6,10 @@
 >
 > —[Dorian Taylor](https://dorian.substack.com/p/at-any-given-moment-in-a-process)
 
+> The universe is indifferent to your Gantt chart.
+>
+> —[Dorian Taylor](https://doriantaylor.com/lowering-the-risk-of-web-development)
+
 > By the time we've come up with a plan, the software will already be written!
 >
 > —me
