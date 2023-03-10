@@ -1,8 +1,4 @@
-A **bug** in a piece of [[Software]] is a complication of the software's [[Behavior]] that does not help a user. A bug is thus relative to a particular user [[Persona]].
-
-A region of the [[Behavior]] is a "complication" if the user cannot extrapolate it from surrounding regions.
-
-If a region of the software's behavior is undesirable, but not a complication, then it's a missing [[Feature]], not a bug.
+A bug in a piece of [[Software]] is a subset of the software's [[Behavior]] that does not help a user.
 
 ## Bugs vs. Features
 
