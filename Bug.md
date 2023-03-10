@@ -1,4 +1,6 @@
-A bug in a piece of [[Software]] is a subset of the software's [[Behavior]] that does not help a user.
+A bug in a piece of [[Software]] is a complication of the software's [[Behavior]] that does not help a user.
+
+A region of the [[Behavior]] is a "complication" if users cannot reliably extrapolate it from surrounding regions.
 
 ## Bugs vs. Features
 
