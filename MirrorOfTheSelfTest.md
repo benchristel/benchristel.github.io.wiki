@@ -10,7 +10,7 @@ Ask, "which of these things would I choose as an image of my inner self—my tru
 
 You can also ask "which of these things makes me feel more alive?" or "which one makes me feel the greatest increase in my humanity?" These questions all mean the same thing.
 
-It can be hard to bring yourself to answer this question honestly, because it requires you to be vulnerable: to let out a little piece of information about a part of yourself that you may want to keep hidden from everyone. You may not even want to admit it to yourself, because it contradicts what you *like*. It may go against your tastes, against the "self" you want to construct. But the mirror-of-the-self question is not about what you like.
+It can be hard to bring yourself to answer this question honestly, because it requires you to be vulnerable: to let out a little piece of information about a part of yourself that you may want to keep hidden from everyone. You may not even want to admit it to yourself, because it contradicts what you *like*. It may go against your tastes, against the "self" you want to construct. But the mirror-of-the-self question is not about what you like. It is about what you *are* like.
 
 To confuse matters even further, we are nowadays used to hearing words like "joy", "humanity", and "self" thrown about in the workplace, where they often mean very little. To answer the mirror-of-the-self question, you have to go much deeper. This notion of self has very little to do with the self that you show to other people, or that other people say they want to create in you.
 
