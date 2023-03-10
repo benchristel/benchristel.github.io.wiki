@@ -23,3 +23,7 @@ Birders use wholeness to identify species: https://www.fieldmuseum.org/blog/jizz
 The wholeness of a codebase is related to its purpose, architecture, and idiom. Imagine coming back to a codebase you haven't seen in 5 years, that has had dozens of people working on it during those years. It will probably be very different from what you remember, but the wholeness will likely be the same (unless there was a [[BigBangRewrite]]).
 
 TODO: check out David Waltz 1972
+
+## Practical Relevance
+
+You need to understand wholeness to grok the difference between a [[Bug]] and a missing [[Feature]]. This understanding lets you keep the software [[Simple]] and high-[Quality](SoftwareQuality) even as you steadily develop it.
