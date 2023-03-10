@@ -20,7 +20,9 @@ Still, if you can get over these hangups and just look at the two things you are
 
 Compare the two images below, both rare and valuable carpets from Christopher Alexander's collection. Which one is a truer picture of your innermost self?
 
-<img style="display: inline-block" height="800px" src="https://user-images.githubusercontent.com/693920/224371561-22e3bc50-56f6-4a17-9875-d47dcb80d6ba.png"/><img style="display: inline-block" height="800px" src="https://user-images.githubusercontent.com/693920/224371791-62f974b0-f772-4a0e-bb79-a9173067d7e1.png"/>
+Note that I expect you will arrive at a particular answer, though I don't give that answer here. If you have an opportunity to get a large group of people together to vote anonymously on this question, I would be very interested to hear the results (`ben.christel@gmail.com`).
+
+<img style="display: inline-block" height="650px" src="https://user-images.githubusercontent.com/693920/224371561-22e3bc50-56f6-4a17-9875-d47dcb80d6ba.png"/><img style="display: inline-block" height="650px" src="https://user-images.githubusercontent.com/693920/224371791-62f974b0-f772-4a0e-bb79-a9173067d7e1.png"/>
 
 ## Results of the experiment
 
