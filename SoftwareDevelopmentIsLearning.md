@@ -7,3 +7,7 @@ Compare this quote from the page on [[TestDrivenDevelopment]]: "Code is a hypoth
 > Software development is an exercise in learning.
 >
 > —[[DaveFarley]] (https://www.youtube.com/watch?v=v21jg8wb1eU&t=949s)
+
+> If we set things up to maximize learning instead of production, the value produced goes way way up.
+>
+> —[[KentBeck]] (https://www.youtube.com/watch?v=guycIP56YeY&t=14m15s)
