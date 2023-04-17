@@ -40,6 +40,8 @@ One [[Center]] can help another by "pointing" towards it, thus helping it become
 Something should be at the _center_ of a program—the thing around which the other components revolve.
 
 > The entire design sets up a vector field so that every point has the property that from that point the center is in a certain direction: one direction is going to the center, and another is going out away from it. As a result, the whole visual field is oriented towards the center, and the field feels centered.
+>
+> —Christopher Alexander
 
 In a typical [[RubyOnRails]] app, the center is the database. We have a sense that HTTP requests come in at the "edge" and control moves inward through the controller, model, and database, and finally data is returned from the database to the model and back to the controller and the view.
 
