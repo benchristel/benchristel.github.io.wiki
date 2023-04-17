@@ -33,7 +33,9 @@ Sometimes, not being able to see the forest for the trees is a good thing. A tre
 ### 2. Strong Centers
 One [[Center]] can help another by "pointing" towards it, thus helping it become more useful, more whole, more integrated with its environment. A center toward which many centers point is a _strong center_.
 
-"A program needs a formal mathematical model at its core" —approximate quote, find attribution
+> One subtle but powerful way to promote compactness in a design is to organize it around a strong core algorithm addressing a clear formal definition of the problem, avoiding heuristics and fudging.
+>
+> —[Eric S. Raymond, _The Art of Unix Programming_, "Compactness and the Strong Single Center"](http://catb.org/esr/writings/taoup/html/ch04s02.html#id2895445)
 
 Something should be at the _center_ of a program—the thing around which the other components revolve.
 
