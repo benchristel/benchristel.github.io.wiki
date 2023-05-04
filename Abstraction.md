@@ -12,6 +12,13 @@ A good abstraction leaves out everything inessential while precisely specifying 
 
 A good set of abstractions is a high-level language in which the concrete behaviors required of our program are easy to express.
 
+We often talk about abstractions "hiding implementation details" from their clients.
+But good abstractions go further: A good abstraction hides details about the *clients* from the *implementation*.
+Poor abstractions hide from the client what they really need to know, while forcing the implementer
+to know about the all the messy details of the clients' needs.
+
+It is precisely the hiding of details from the implementer that makes abstractions reusable. If the implementation knows about the details of a specific use case, that implies it is coupled to that use case and can't easily be repurposed.
+
 The word "abstraction" can refer to a lot of different patterns in programming that are used in very different ways. In the strictest sense of the term, even a variable is an abstraction because it expresses a generalization over a set of values. A function that takes parameters is an abstraction. An interface with many implementers is an abstraction.
 
 Every abstraction expresses a generalization over the members of some set.
