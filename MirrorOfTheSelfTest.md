@@ -1,4 +1,4 @@
-The **"mirror of the self" test** is an empirical subjective test that can fairly reliably measure the relative degrees of [Living](Life) [[Wholeness]] in a pair of objects or situations. It was invented by [[ChristopherAlexander]].
+The **"mirror of the self" test** is an empirical subjective test that can fairly reliably measure the relative degrees of [Living](FifteenPropertiesInSoftware) [[Wholeness]] in a pair of objects or situations. It was invented by [[ChristopherAlexander]].
 
 ## Setup
 
