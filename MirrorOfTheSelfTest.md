@@ -35,3 +35,5 @@ Alexander's explanation of these results is that the degree of [[Life]] in a thi
 These variations on the test were invented by me. Use with caution.
 
 - "Think back to when you were younger and played make-believe games. Which of these objects would you choose as the protagonist in your story? Which would be the sidekick, or the antagonist?"
+
+- "If these two objects appeared in your dreams, which would be more likely to appear in a good dream? Which would be more likely to appear in a disturbing dream, or a nightmare?"
