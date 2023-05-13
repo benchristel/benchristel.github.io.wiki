@@ -6,7 +6,7 @@ The best example I can come up with is a whirlpool.
 
 What is a whirlpool? It's not a set of water molecules. The physical material that makes up the whirlpool is rapidly and constantly changing. It's also not an exact shape; the particular ripples in the water are constantly changing.
 
-The best definition I can come up with (paraphrased from the many pages of _The Nature of Order_ where Alexander expounds on the concept) is that a center is _a localized principle of organization_. That is, it is a partial description of how matter is organized in a particular region of space.
+The best definition I can come up with (paraphrased from the many pages of _The Nature of Order_ where Alexander expounds on the concept) is that a center is any cohesive organized structure that appears in spacetime. It is a partial description of how matter is organized in a particular region of space.
 
 A center has an identity; we can point to a center and say "that one", and we can [count how many there are](https://khanacademy.org/math/cc-kindergarten-math/cc-kindergarten-counting/kindergarten-count-object-topic/v/counting-in-scenes). But a center is not always an _object_. We can count the waves in a pond, or the growth rings in a log, but while those structures are centers, they are not objects.
 
