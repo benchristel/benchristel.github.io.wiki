@@ -1,4 +1,4 @@
-Excerpts from Stephen Mitchell's translation of the _Dào Dé Jīng_ that I think are especially relevant for programming.
+Excerpts from [Stephen Mitchell's translation](https://terebess.hu/english/tao/mitchell.html) of the _Dào Dé Jīng_ that I think are especially relevant for programming.
 
 > The ancient Masters were profound and subtle.<br/>
 > Their wisdom was unfathomable.<br/>
