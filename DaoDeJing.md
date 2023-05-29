@@ -23,6 +23,19 @@ Excerpts from Stephen Mitchell's translation of the _Dào Dé Jīng_ that I thin
 > Not seeking, not expecting,<br/>
 > she is present, and can welcome all things.<br/>
 
+> When the Master governs, the people<br/>
+> are hardly aware that he exists.<br/>
+> Next best is a leader who is loved.<br/>
+> Next, one who is feared.<br/>
+> The worst is one who is despised.
+>
+> If you don't trust the people,<br/>
+> you make them untrustworthy.
+>
+> The Master doesn't talk, he acts.<br/>
+> When his work is done,<br/>
+> the people say, "Amazing: we did it, all by ourselves!" 
+
 > In pursuit of knowledge,<br/>
 > every day something is added.<br/>
 > In the practice of the Tao,<br/>
