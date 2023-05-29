@@ -9,6 +9,10 @@ In _Test Driven Development By Example_, Kent Beck says,
 I love this definition. It encompasses a wide variety of practices, and avoids prescribing any particular mechanism or time frame
 for getting feedback. The focus is on the programmer controlling _their own_ experience and process, in whatever way works for them.
 
+## Red/Green/Refactor
+
+There's a lot more to TDD than [[RedGreenRefactor]]. But if you want to _learn_ TDD, you should start with red/green/refactor. If you don't,  you're probably not learning TDD.
+
 ## TDD Epiphanies
 
 - *Did you know* that you can take the guesswork out of writing code by running your program (or parts of it) as you're writing it?
