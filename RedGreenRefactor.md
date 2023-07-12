@@ -29,3 +29,10 @@ It's important to design interfaces carefully because your tests depend on those
 I feel like this is often the thing that frustrates people about TDD. They hear "emergent design" and they think that means no deliberate design at all. Then they write a bunch of [[UnitTest]]s that lock in less-than-ideal interfaces and wonder why their code is such a mess and so hard to change.
 
 To state it again: You should **design interfaces and refactor implementations**. TDD gives you the freedom to refactor the internals of your code, but the tradeoff is that you must get the interface right (or nearly right) up front.
+
+So, the process I'd recommend is:
+
+- **Design.**
+- **Red.**
+- **Green.**
+- **Refactor.**
