@@ -36,6 +36,13 @@ Excerpts from [Stephen Mitchell's translation](https://terebess.hu/english/tao/m
 > When his work is done,<br/>
 > the people say, "Amazing: we did it, all by ourselves!" 
 
+> When you have names and forms,<br/>
+> know that they are provisional.<br/>
+> When you have institutions,<br/>
+> know where their functions should end.<br/>
+> Knowing when to stop,<br/>
+> you can avoid any danger.
+
 > In pursuit of knowledge,<br/>
 > every day something is added.<br/>
 > In the practice of the Tao,<br/>
