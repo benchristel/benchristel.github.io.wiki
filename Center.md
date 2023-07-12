@@ -8,7 +8,7 @@ What is a whirlpool? It's not a set of water molecules. The physical material th
 
 The best definition I can come up with (paraphrased from the many pages of _The Nature of Order_ where Alexander expounds on the concept) is that a center is any cohesive organized structure that appears in spacetime. It is a partial description of how matter is organized in a particular region of space.
 
-A center has an identity; we can point to a center and say "that one", and we can [count how many there are](https://khanacademy.org/math/cc-kindergarten-math/cc-kindergarten-counting/kindergarten-count-object-topic/v/counting-in-scenes). But a center is not always an _object_. We can count the waves in a pond, or the growth rings in a log, but while those structures are centers, they are not objects.
+A center has an identity; we can point to a center and say "that one", and we can [count how many there are](https://khanacademy.org/math/cc-kindergarten-math/cc-kindergarten-counting/kindergarten-count-object-topic/v/counting-in-scenes). But a center is not always an isolated _object_. We can count the waves in a pond, the growth rings in a log, or the stitches in a knitted scarf, but while those structures are centers, they are not objects.
 
 A center's boundary is fuzzy. It defines a [[Field]] in space, that we can imagine as assigning every point a real-numbered value (between 0 and 1, let's say) indicating its degree of membership in the center.
 
