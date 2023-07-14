@@ -1,6 +1,6 @@
 **Mutual benefit** is a principle of Extreme Programming. It's the idea that sometimes, there's no meaningful tradeoff between different types of [[Good]]. If A is good, and B is good, and by increasing A we get more B too, then we should maximize A. It makes no sense to try to trade off A to get more B.
 
-Concrete example: [[InternalSoftwareQuality]] (ISQ). Philip Crosby wrote that [[QualityIsFree]]—what this means is that whatever you spend on quality gets paid back to you, with interest. Improvements to internal software quality make the software cheaper to develop and maintain, and usually produce improvements in [[ExternalSoftwareQuality]] (ESQ) as well—i.e. fewer bugs.
+Concrete example: [[InternalSoftwareQuality]] (ISQ). Improvements to internal software quality make the software cheaper to develop and maintain, and usually produce improvements in [[ExternalSoftwareQuality]] (ESQ) as well—i.e. fewer bugs. Philip Crosby wrote that [[QualityIsFree]]—what this means is that the least expensive way to operate is to treat defects as unacceptable. Whatever you spend on eliminating defects is more than paid back by the money you avoid spending on customer support, bugfixes, etc.
 
 ## Positive Externalities
 
