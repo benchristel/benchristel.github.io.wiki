@@ -222,6 +222,8 @@ self-similarity at different levels of scale
 
 Innovation blooms when programming languages, operating systems, and other platforms change slowly, and are unopinionated, quiet, and "empty".
 
+See also [[TheVoid]].
+
 ### 14. Simplicity and Inner Calm
 
 [[OccamsRazor]]
