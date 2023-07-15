@@ -2,7 +2,7 @@ There are two kinds of [[State]] in software: [[EssentialState]] (what your user
 
 Essential state wants to be global.
 
-Users (and by extension, product managers) don't know or care about encapsulation. They kind of expect all the information they've put into your software to be sort of ambiently available to every part of it. When useful information isn't available, they get grumpy.
+Users (and by extension, product managers) don't know or care about encapsulation. They expect all the information they've put into your software to be sort of ambiently available to every part of it. When useful information isn't available, they get grumpy.
 
 If they're technically inclined, it's even worse: they'll say things like "why can't you just put that in a variable?"
 
