@@ -81,7 +81,7 @@ I broadly agree that the problem of [[CargoCult]] software development is real, 
 
 ### SOLID is a strawman
 
-Casey criticizes [[SOLID]] as if it's the primary cause of software's badness. But I can think of only one instance of bad code that I've seen that was bad because the SOLID principles were misapplied.
+Casey criticizes [[SOLID]] as if it's the primary cause of software's badness. But I can think of only one example from my experience of code that was bad because of a misapplication of SOLID.
 
 Now, I'm not claiming (for the purposes of this discussion) that SOLID is _good_. Whether SOLID is good or bad actually isn't relevant, because SOLID doesn't seem to be widely known or used in the industry. Therefore I don't see how it could be a major contributor to software's badness. I'd bet money that if you surveyed the programmers currently working in Silicon Valley, not more than 10% of them would be able to name all five SOLID principles.
 
