@@ -25,3 +25,7 @@ Freshly-tidied code can also be considered a void. The purpose of tidying is to 
 Voids exert a powerful "sucking" force. They want to be filled with complexity. If this sucking force is uncontrolled, it can pull the wrong kinds of complexity into the void. For example, if we're designing a new application, we might feel an urge to fill it with complex and speculative features. Giving in to the power of the void in this way is rarely productive.
 
 My personal view is that one of the benefits of meditation is that it trains one to not react to every void by trying to fill it with stuff. Meditation is the practice of simply allowing the void to exist. Once we've learned how not to give in to the sucking force of the void, we can be more deliberate about how we spend its negentropy.
+
+## Sarah Perry: How To See Voids
+
+https://www.youtube.com/watch?v=GK-EzsD3-U0
