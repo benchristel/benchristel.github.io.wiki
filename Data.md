@@ -38,6 +38,6 @@ A [[Value]] is a datum iff it...
 - is [Immutable](Immutability)
 - is indistinguishable from any [[Equal]] value, and is [[Equal]] to any indistinguishable value.
 
-A value v1 is indistinguishable from another v2 if, for any [[Procedure]] p that does not depend on the pointer identity of the values, the following calls are equivalent: `p(v1, v2)`, `p(v2, v1)`, `p(v1, v1)`, `p(v2, v2)`.
+A value v1 is indistinguishable from another v2 if, for any [[Routine]] p that does not depend on the pointer identity of the values, the following calls are equivalent: `p(v1, v2)`, `p(v2, v1)`, `p(v1, v1)`, `p(v2, v2)`.
 
 Expressions that operate on and return data are [ReferentiallyTransparent](https://github.com/benchristel/benchristel.github.io/wiki/ReferentialTransparency)
