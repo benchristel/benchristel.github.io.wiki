@@ -1,8 +1,3 @@
-A value is a glob of data and/or code that...
+**NOTE:** A previous version of this page had a different definition of "value". I've reassigned that meaning to the word [Datum](Data). Sorry for any confusion.
 
-- is [[Immutable]]
-- is indistinguishable from any [[Equal]] value, and is [[Equal]] to any indistinguishable value.
-
-A value `v1` is *indistinguishable* from another `v2` if, for any [[Procedure]] `p` that does not depend on the pointer identity of the values, the following calls are equivalent: `p(v1, v2)`, `p(v2, v1)`, `p(v1, v1)`, `p(v2, v2)`.
-
-Expressions that operate on and return values are [[ReferentiallyTransparent|ReferentialTransparency]]
+A **value** is something that you can assign to a [[BoundName]] (e.g. it can appear on the right-hand side of a variable assignment). [[Data]], [[Object]]s, and [[Closure]]s are all examples of values.
