@@ -15,7 +15,7 @@ function getMessage() {
 }
 ```
 
-You can probably guess what `getMessage` does: it always returns `"Hello, world!"`. The interesting thing about it is that in order to do this, it references a [[Constant]] declared outside itself (in the language of this wiki, a [[FreeConstant]]).
+You can probably guess what `getMessage` does: it always returns `"Hello, world!"`. The interesting thing about it is that in order to do this, it references a [[Constant]] defined outside itself (in the language of this wiki, a [[FreeConstant]]).
 
 A useful mental model for reasoning about this program is what Abelson, Sussman, and Sussman in [[StructureAndInterpretationOfComputerPrograms]] call the [[SubstitutionModel]]. The first rule of the substitution model is that we can replace any constant name with its value, without changing the meaning of the program. If we replace `message` with its value, we get:
 
