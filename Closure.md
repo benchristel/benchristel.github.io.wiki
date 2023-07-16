@@ -1,6 +1,6 @@
 A **closure** is an instance of a [[Routine]]. While routines are a [[Static]] (source-code) concept, closures are a [[Dynamic]] (runtime) concept. An analogy to [[ObjectOrientedProgramming]] might help here: closures are to routines as objects are to classes. Indeed, one way to [View](36Views) closures is that they are like objects that have a single [[Method]], `call(...arguments)`. Some languages (notably Java) implement closures in exactly this way.
 
-A closure retains a reference to the [[Scope]] in which it was instantiated. It can generally read variables within that scope (and reassign them, too, in some languages).
+A closure retains a reference to the [[LexicalScope]] in which it was instantiated. It can generally read variables within that scope (and reassign them, too, in some languages).
 
 ## Understanding Closures
 
