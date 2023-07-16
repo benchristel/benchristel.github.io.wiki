@@ -51,7 +51,7 @@ console.log(english()) // logs "Hello"
 
 Here, we have a `makeGreeter` function that returns a closure instantiated from the `greet` function. You can think of the `function` keyword in JavaScript as creating a new closure when it executes, in much the same way as the `{}` object syntax creates a new object, or `[]` creates a new array. So in this program, line 2 creates a new closure instance, which gets returned from `makeGreeter` on line 5.
 
-We can apply the substitution model to this code, too. The second rule of the substitution model is that whenever we see a function call, we can replace it with the value that the function would return given those arguments.
+We can apply the substitution model to this code, too. The second rule of the substitution model is that whenever we see a function call, we can replace it with the value that the function would return given those arguments. Applying the rule to `spanish` and `english`, we get:
 
 ```js
 function makeGreeter(message) {
