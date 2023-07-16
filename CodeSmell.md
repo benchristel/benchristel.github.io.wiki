@@ -4,6 +4,14 @@ Martin Fowler and Kent Beck popularized the term "code smell" in Fowler's book _
 >
 > https://www.martinfowler.com/bliki/CodeSmell.html
 
+The emphasis here is on "usually". A code smell doesn't always mean trouble. Knowing whether to [Refactor](Refactoring) to get rid of the smell requires [[Judgment]].
+
+Code smells have catchy names so we can talk about them during pairing and code review. [_Data clump_](https://github.com/benchristel/refactoring-workshop/blob/master/docs/smells/data-clump.md), [_feature envy_](https://github.com/benchristel/refactoring-workshop/blob/master/docs/smells/feature-envy.md), [_message chain_](https://github.com/benchristel/refactoring-workshop/blob/master/docs/smells/message-chain.md), and [_primitive obsession_](https://github.com/benchristel/refactoring-workshop/blob/master/docs/smells/primitive-obsession.md) are some of the most commonly-cited ones.
+
+The [language](PatternLanguage) of code smells originated at a time when [[ObjectOrientedProgramming]] was all the rage. Now [[FunctionalProgramming]] is more in style, and some of the smells (e.g. [_primitive obsession_](https://github.com/benchristel/refactoring-workshop/blob/master/docs/smells/primitive-obsession.md) and [_message chain_](https://github.com/benchristel/refactoring-workshop/blob/master/docs/smells/message-chain.md)) have to be reinterpreted for that [[Context]].
+
+## Origin
+
 Kent Beck describes the genesis of the term like this:
 
 > Sometimes code works but it will be hard to understand and safely change later. The code makes money by working but loses (future) money by being hard or unsafe to change. 
