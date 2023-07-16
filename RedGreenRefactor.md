@@ -24,7 +24,7 @@ I posit that the most important step in test-driven development is one that almo
 
 It's often said that when you do TDD, the design emerges organically from the process. But this is only true of the *internal* design of the code—the stuff that you change when you refactor. You still need to deliberately design the *interfaces*, the *external* design of your code. This includes, at a minimum, things like what functions or methods exist, what arguments they take, and what they return.
 
-If you think about it, you'll realize that it's impossible to do TDD without some form up upfront interface design. You can't write a test without specifying at least part of the interface of the code you're testing. If there's no interface, there's nothing for your test to call.
+If you think about it, you'll realize that it's impossible to do TDD without some form up upfront interface design. You can't write a test without specifying at least part of the interface of the code you're testing. If there's no interface, there's nothing for your test to call. Therefore, interface design must come *before* the "red" step of red-green-refactor.
 
 It's important to design interfaces carefully because your tests depend on those interfaces, and in doing so, make them harder to change. If you change a function to require different arguments or return data in a different format, all your tests for that function will have to change as well.
 
