@@ -6,6 +6,10 @@ A closure retains a reference to the [[LexicalScope]] in which it was instantiat
 
 Closures are an inherently difficult concept to learn, because they require you to mentally manipulate objects and concepts that don't correspond one-to-one with syntactic forms in the source code.  However, closures are so essential to an understanding of complex programs that it pays to master the concept early on. Many programmers' first exposure to closures is in JavaScript, so I'll use JavaScript examples here.
 
+The first key thing to understand is this: **the `function` keyword in JavaScript creates a new closure when it executes, just as the `{}` object syntax creates a new object, or `[]` creates a new array.** Arrow-function syntax (`() => {}`) also creates a closure in exactly the same way.
+
+Why do we care when a new closure gets created, though? In order to understand why this is important, we need to look at how closures interact with variables.
+
 Closures are easiest to grasp if we first look at how they work in the absence of [[VariableReassignment]]. Take a function like `getMessage()`, below:
 
 ```js
