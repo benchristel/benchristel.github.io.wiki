@@ -17,7 +17,7 @@ function getMessage() {
 
 You can probably guess what `getMessage` does: it always returns `"Hello, world!"`. The interesting thing about it is that in order to do this, it references a [[Constant]] defined outside itself (in the language of this wiki, a [[FreeConstant]]).
 
-A useful mental model for reasoning about this program is what Abelson, Sussman, and Sussman in [[StructureAndInterpretationOfComputerPrograms]] call the [[SubstitutionModel]]. The first rule of the substitution model is that we can replace any constant name with its value, without changing the meaning of the program. If we replace `message` with its value, we get:
+A useful mental model for reasoning about this program is what Abelson, Sussman, and Sussman in [[StructureAndInterpretationOfComputerPrograms]] call the [[SubstitutionModel]]. The first rule of the substitution model is that we can replace the name of any constant with the value of that constant. If we replace `message` with its value, we get:
 
 ```js
 const message = "Hello, world!"
@@ -26,7 +26,7 @@ function getMessage() {
 }
 ```
 
-This is not a particularly interesting example, because the `getMessage` function is declared at the top level. That means there will only ever be one closure instantiated from this function, because the code that declares it is only executed once.
+This is not a particularly interesting example, because the `getMessage` function is declared at the top level. That means there will only ever be one closure instantiated from this function, because the code that defines it is only executed once.
 
 Here's a more complex example:
 
