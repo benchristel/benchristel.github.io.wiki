@@ -30,4 +30,36 @@ Domain-specific code *doesn't* know about your application's user experience, or
 
 *App and UX specific* code is everything else. It knows about the platform your app runs on, *and* it knows about the domain code. REST controllers, GraphQL resolvers, and other "entrypoint" code falls into this category. So does UI code like React components and HTML templates.
 
+## Examples
 
+### App/UX-specific procedures
+
+Here is an app-specific procedure from `mdsite`, a command-line tool that creates a website from a directory of markdown files.
+
+```ts
+async function build(args: BuildArgs) {
+  const inputs = [
+    readFilesFromInputDirectory(args.inputDir),
+    readTemplateFile(args.templateFile),
+  ] as const;
+  return Promise.all(inputs)
+    .then(([content, template]) => buildProject(content, template))
+    .then((output) => writeDeep(args.outputDir, output));
+}
+```
+
+This function is very close to the application entry point—the only thing the program does before calling `build` is to parse the command-line arguments and figure out which subcommand it's supposed to run.
+
+In order to do its job, `build` relies on a few other routines:
+
+`readFilesFromInputDirectory` is an app-specific procedure. It is composed of a general-purpose procedure `listDeep` that reads an entire directory tree into memory, and some app-specific error handling.
+
+`readTemplateFile` is another app-specific procedure, again composed of a general-purpose file-reading procedure and some app-specific error-handling.
+
+`buildProject` is the entry point into the domain code. It is a domain-specific pure function that returns an in-memory representation of a directory tree.
+
+`writeDeep` is a general-purpose procedure that writes an in-memory directory tree out to a directory on disk.
+
+### Domain-specific procedures
+
+Domain-specific procedures are rather rare. You probably shouldn't write any unless your domain is computer hardware. If you're creating an operating system, writing a library that implements a communication protocol (like HTTP), or programming a robot, you will need domain-specific procedures. Otherwise, steer clear of them. I don't write many of these, myself.
