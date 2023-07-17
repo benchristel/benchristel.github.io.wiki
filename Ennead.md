@@ -63,3 +63,45 @@ In order to do its job, `build` relies on a few other routines:
 ### Domain-specific procedures
 
 Domain-specific procedures are rather rare. You probably shouldn't write any unless your domain is computer hardware. If you're creating an operating system, writing a library that implements a communication protocol (like HTTP), or programming a robot, you will need domain-specific procedures. Otherwise, steer clear of them. I don't write many of these, myself.
+
+### Domain-agnostic procedures
+
+E.g. `listDeep`, `writeDeep` in `mdsite`.
+
+### App-specific objects
+
+I'm not sure I've ever written one of these in anger, but here is an artificial example:
+
+```ts
+type ErrorLimitingLog = Log & {printNumberOfHiddenErrors: () => void}
+
+function ErrorLimitingLog(limit: number, underlyingLog: Log): ErrorLimitingLog {
+  let errorsSeen = 0
+  return {
+    error,
+    warn: underlyingLog.warn,
+    log: underlyingLog.log,
+    info: underlyingLog.info,
+    debug: underlyingLog.debug,
+    printNumberOfHiddenErrors,
+  };
+
+  function error(...args) {
+    if (errorsSeen < limit) {
+      underlyingLog.error(...args)
+    }
+    errorsSeen++
+  }
+
+  function printNumberOfHiddenErrors() {
+    if (hiddenErrors() == 0) {
+      return;
+    }
+    underlyingLog.log(`...and ${hiddenErrors()} more errors`)
+  }
+
+  function hiddenErrors(): number {
+    return Math.max(errorsSeen - limit, 0)
+  }
+}
+```
