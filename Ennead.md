@@ -70,7 +70,9 @@ E.g. `listDeep`, `writeDeep` in `mdsite`.
 
 ### App-specific objects
 
-I'm not sure I've ever written one of these in anger, but here is an artificial example:
+GUI widgets (e.g. React components, or Web Components) are commonly implemented as app-specific objects.
+
+Here's another example: a decorator object that wraps a logger and limits the number of errors it prints (this might be useful in a compiler or typechecker).
 
 ```ts
 type ErrorLimitingLog = Log & {printNumberOfHiddenErrors: () => void}
@@ -103,5 +105,42 @@ function ErrorLimitingLog(limit: number, underlyingLog: Log): ErrorLimitingLog {
   function hiddenErrors(): number {
     return Math.max(errorsSeen - limit, 0)
   }
+}
+```
+
+### Domain-specific objects
+
+The [[TestDataBuilderPattern]] falls into this category.
+
+Some people use mutable objects to represent domain entities. I think that's a mistake, personally (I prefer immutable data), but if you do choose to write such objects, they naturally fall into this category.
+
+### Domain-agnostic objects
+
+E.g. a JSON parser that operates on a stream. Suppose you want to parse a JSON log file that looks like the one below, and print all the entries with `{"type": "error"}`:
+
+```json
+{
+  "logEntries": [
+    {"type": "info",  "message": "Starting up...", "time": "2013-06-05T00:04:36.289Z"},
+    {"type": "debug", "message": "Connecting to database", "time": "2013-06-05T00:04:36.290Z"},
+    {"type": "error", "message": "Crashed", "time": "2013-06-05T00:04:36.301Z"}
+  ]
+}
+```
+
+The problem is that the file is very large—it may not even fit into memory all at once—so you can't read the whole thing and then parse the JSON. You have to read it in chunks, parsing as you go, and throwing away anything that's not of interest—in this case, anything that doesn't have `{"type": "error"}`.
+
+Here's a sketch of how you might use a domain-agnostic object, instantiated from a `StreamJsonParser` class, to solve this problem:
+
+```js
+const parser = new StreamJsonParser({
+  // This is a JSONPath expression meaning "elements of the logEntries array whose type is 'error'".
+  jsonPathToMatch: `$.logEntries[?(@.type == "error")]`,
+  onMatch: (error) => console.log(error),
+})
+
+let bytes
+while (bytes = readFromStdin()) {
+  parser.write(bytes)
 }
 ```
