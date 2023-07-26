@@ -4,9 +4,9 @@ Generally, an **ennead** is a group of nine things.
 
 |     | [[Procedure]] | [[Object]] | [[Function]] |
 | --- | ----------- | ------- | ------------ |
-| app and UX specific |   |   |   |
-| domain specific |   |
-| domain agnostic |  |
+| app and UX specific | [1](#appux-specific-procedures) |   |   |
+| domain specific | [4](#domain-specific-procedures) |
+| domain agnostic | [7](#domain-agnostic-procedures) |
 
 In general, you want the bulk of your code toward the bottom right of this grid. Code that's closer to the bottom right is usually easier to maintain, understand, and test, while code that's closer to the top left is harder to deal with and less likely to be [[Stable]].
 
