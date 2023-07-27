@@ -14,7 +14,7 @@ A good set of abstractions is a high-level language in which the concrete behavi
 
 We often talk about abstractions "hiding implementation details" from their clients.
 But good abstractions go further: A good abstraction hides details about the *clients* from the *implementation*.
-Poor abstractions hide from the client what they really need to know, while forcing the implementer
+Poor abstractions hide from the client what really ought to be under the client's control, while forcing the implementer
 to know about the all the messy details of the clients' needs.
 
 It is precisely the hiding of details from the implementer that makes abstractions reusable. If the implementation knows about the details of a specific use case, that implies it is coupled to that use case and can't easily be repurposed.
