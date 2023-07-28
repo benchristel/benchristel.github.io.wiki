@@ -272,6 +272,10 @@ self-similarity at different levels of scale
 - processes -> coroutines
 - APIs -> APIs
 
+> Often, when all the different details are members of a family, the task of making the building becomes simpler, the rhythm of making it faster, more economical. It can produce the necessary variety without trouble. If, on the other hand, the details are disparate, it is such an effort, mentally, to make the building at all, that there is less room for variation and invention. The result: in a building _without_ echoes, the final adaptation of the building to its needs is often weaker.
+>
+> —_The Phenomenon of Life_, p. 221
+
 ### 13. The Void
 
 > differentiation of minor systems almost always occurs in relation to the "quiet" of some larger and more stable system.
