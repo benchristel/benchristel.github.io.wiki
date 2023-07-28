@@ -188,6 +188,12 @@ In a poorly-designed program, the contrast between different parts is low. All t
 
 When concerns are separated, there is contrast between the parts. The view code looks very different from the database access code. When you open a file, you can tell at a glance what type of thing it is, and know where it fits in the architecture.
 
+> For functional and cognitive clarity, contrast is [...] practically necessary: the shop in the neighborhood is different from the houses next to it. [... Contrast] allows each center to take its proper nature. It permits more intensive attention to individual functions. And it creates a feeling of distinction which relaxes people, but is acknowledges and permits different dimensions of experience.
+>
+> Contrast is the thing which creates differentiation, and allows differentiation. It is the differentiation of the void which gives birth to matter. All differentiation requires that contrast is created in space, in order to give birth to anything at all.
+>
+> —_The Phenomenon of Life_, p. 203
+
 ### 10. Gradients
 
 When you look at the methods of a class or the functions in a module, there is usually a gradient from public/primary to private/secondary.
@@ -195,6 +201,10 @@ When you look at the methods of a class or the functions in a module, there is u
 When you read the tests for a module, there is a gradient from error cases to edge cases to central cases.
 
 These gradients exist because of another gradient: human attention, as a function of the position of the scrollbar. We tend to start reading at the top of the file and scan downward. If we can't find what we're looking for, our attention is likely to drift. Good code acknowledges this by putting the stuff people  look for at the top.
+
+> Gradients will follow as the natural response to any changing circumstance in space, as [center](Center)s become adapted correctly to the changes which move across space.
+>
+> —_The Phenomenon of Life_ p. 206
 
 ### 11. Roughness
 
