@@ -217,6 +217,52 @@ To make each piece of a program coherent, we sometimes have to stitch them toget
 No matter how good our type system is, there will be invariants it can't express, so we have to have a few runtime assertions.
 These "holes" in a program's fabric are unavoidable, but by choosing where to put them we can keep the program intelligible.
 
+At a syntactic level, the roughness of hand-indented code can aid readability. The auto-formatters of today are not able
+to take context into account when deciding whether and where to break lines, which leads to awkwardnesses like this:
+
+```js
+const actionDispatchers = {
+  undo: (...args) => dispatch(undo(...args)),
+  redo: (...args) => dispatch(redo(...args)),
+  decrementCountdown:
+    (...args) => dispatch(decrementCountdown(...args)),
+  revealSolution: (...args) => dispatch(revealSolution(...args)),
+}
+```
+
+This would almost certainly be more readable if `decrementCountdown` were not broken into two lines, because none of the
+other lines are broken that way.
+
+```js
+const actionDispatchers = {
+  undo: (...args) => dispatch(undo(...args)),
+  redo: (...args) => dispatch(redo(...args)),
+  decrementCountdown: (...args) => dispatch(decrementCountdown(...args)),
+  revealSolution: (...args) => dispatch(revealSolution(...args)),
+}
+```
+
+Even better might be Go-style indentation—though the readability of that style, too, is context dependent.
+
+```js
+const actionDispatchers = {
+  undo:               (...args) => dispatch(undo(...args)),
+  redo:               (...args) => dispatch(redo(...args)),
+  decrementCountdown: (...args) => dispatch(decrementCountdown(...args)),
+  revealSolution:     (...args) => dispatch(revealSolution(...args)),
+}
+```
+
+In any case, the local consistency of formatting matters more for readability than the global consistency of line length.
+Yet formatters usually enforce the latter at the expense of the former, because that's easier.
+
+Back when I wrote lots of Ruby, there were few auto-formatters for it available, and I hand-indented all my code. The process of
+adjusting whitespace was half meditation, half close reading. It often showed me bugs.
+
+> I have never been lied to by data in a .txt file which has been hand-aligned.
+>
+> —https://xkcd.com/1301/, title text
+
 ### 12. Echoes
 
 self-similarity at different levels of scale
