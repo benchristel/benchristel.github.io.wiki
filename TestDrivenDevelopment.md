@@ -48,17 +48,21 @@ The analogy between science and TDD can be summarized as:
 | Hypothesis | [[ShamelessGreen]], the dumbest code that passes all the tests so far |
 | Theory | [Refactored](Refactoring) code that passes all the tests we can think of |
 
+Zenna Tavares says, "the space of theories is a little bit like the space of programs, and therefore scientific discovery is a little bit like program synthesis." https://www.youtube.com/watch?v=eGunohFHbK0&t=694s
+
 There is a major difference between science and TDD, which is that in science, we have nature as an [[Oracle]] for falsifying hypotheses. In TDD, a test can be "wrong"; that is, the test might not actually represent desired behavior. Sometimes there is an [[Oracle]], e.g. a spec, or an [[OnsiteCustomer]], but most often, there isn't, so we just have to muddle through.
 
 [[JamesCoplien]] complained about the scarcity of oracles in [[WhyMostUnitTestingIsWaste]].
+
+### The value of approximations
 
 In science, even a theory that has been proven incorrect can be useful, if it is "correct enough" in some circumstances. The classic example is Newtonian mechanics. Although disproven by Einstein, Newton's laws are still useful if you're, say, doing ballistics, or building a bridge.
 
 The same is true in programming. An "incorrect" program can still be used, and may even be preferred, if it is simpler, faster, or more portable than the correct program. For example, a lexicographic sort function that doesn't handle accented letters in a locale-sensitive way may be just fine for an application where only ASCII is expected, all the users speak English, or the exact sort order is not critical. Another example: floating-point numbers lead to all kinds of wacky behavior, but we prefer them to arbitrary-precision numbers because they're cheap to store and compute with.
 
-Zenna Tavares says, "the space of theories is a little bit like the space of programs, and therefore scientific discovery is a little bit like program synthesis." https://www.youtube.com/watch?v=eGunohFHbK0&t=694s
+See also: [Roughness](https://github.com/benchristel/benchristel.github.io/wiki/FifteenPropertiesInSoftware#11-roughness).
 
-# In [[NotesOnTheSynthesisOfForm]]
+## In [[NotesOnTheSynthesisOfForm]]
 
 > [I]n practice we see good fit only from a negative point of view, as the limiting case where there are no high spots.
 >
