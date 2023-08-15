@@ -269,7 +269,7 @@ out,
 > "pi = 3.14" is (a) infinitely faster than the "correct" answer and (b) the difference between the "correct" and the "wrong" answer is meaningless.
 
 Approximations and heuristics are often perfectly acceptable, and can be preferable to "correct" solutions because they are cheaper
-either in computing resources or programmer time.
+either in computing resources or programmer time. See also: https://github.com/benchristel/benchristel.github.io/wiki/TestDrivenDevelopment#the-value-of-approximations
 
 The psychological effect of each of these kinds of roughness is that one perceives the program as down-to-earth, humble, handmade,
 human-scaled. Roughness touches the heart. But roughness manufactured for that purpose alone will always fail to be
