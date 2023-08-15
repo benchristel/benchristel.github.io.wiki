@@ -263,6 +263,29 @@ adjusting whitespace was half meditation, half close reading. It often showed me
 >
 > —https://xkcd.com/1301/, title text
 
+Roughness occurs at the semantic level when we choose an "incorrect" solution for its performance or simplicity. As Linus Torvalds pointed
+out,
+
+> "pi = 3.14" is (a) infinitely faster than the "correct" answer and (b) the difference between the "correct" and the "wrong" answer is meaningless.
+
+Approximations and heuristics are often perfectly acceptable, and can be preferable to "correct" solutions because they are cheaper
+either in computing resources or programmer time.
+
+The psychological effect of each of these kinds of roughness is that one perceives the program as down-to-earth, humble, handmade,
+human-scaled. Roughness touches the heart. But roughness manufactured for that purpose alone will always fail to be
+touching. We love roughness in an object only when it shows that the maker was free—that they were constrained only by what really mattered
+in that situation. That is, they were free to do the work in the most aware and effective way.
+
+> In our time, many of us have been taught to strive for an
+> insane perfection that means nothing. To get wholeness,
+> you must try instead to strive for this kind of
+> perfection, where things that don’t matter are left rough
+> and unimportant, and the things that really matter are
+> given deep attention. This is a perfection that seems
+> imperfect. But it is a far deeper thing.
+>
+> —Christopher Alexander
+
 ### 12. Echoes
 
 self-similarity at different levels of scale
