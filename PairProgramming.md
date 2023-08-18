@@ -96,6 +96,15 @@ Some employees will balk at these new ways of measuring performance, because the
 
 However, these arguments are only likely to work with people who are on the fence. Some engineers just don't value the things that pairing brings, and you can't easily change what people value. Above all, don't force them to pair; if you do, know that they will probably quit.
 
+### Set the team up for success with good tools
+
+The Google image search results for "pair programming" break my heart. Almost invariably, the images show two people seated at a computer with a SINGLE monitor, keyboard, and mouse. Usually one person is leaning in awkwardly from the side, craning their neck to see what's on the screen. Either that, or they're looming over their partner who's typing. Pairing like this is a truly horrible experience.
+
+For in-person pairing to work well, each participant must have adequate personal space and be able to see and control what's on the screen. Switching between "driver" and "navigator" roles should require no physical handoff of the keyboard. The ideal setup is two mirrored monitors, two keyboards, and two mice.
+
+In the post-COVID world, remote pairing has become the default way to pair. This removes the issue of personal space, but comes with its own pitfalls. While screensharing tools are ubiquitous, most of them unfortunately do not provide a way for the remote participant to control the computer. While tools without remote control are (barely) acceptable for pairing when both participants are fluent in the technologies being used, they're disastrous for junior-senior pairings. If the senior engineer is the one sharing their screen and typing, the junior engineer gets no opportunity to build the muscle memory that is so important for writing code. If the junior shares their screen, they often struggle to turn the senior's verbal suggestions into syntactically valid code, which frustrates both parties.
+
+Screensharing tools that do provide remote control of a partner's computer include [Tuple](https://tuple.app/) ($30/mo as of August 2023) and [Pop](https://pop.com/) (free).
 
 ## Default settings for pair programming
 
