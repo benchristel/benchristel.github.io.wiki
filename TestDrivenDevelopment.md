@@ -50,9 +50,17 @@ The analogy between science and TDD can be summarized as:
 
 Zenna Tavares says, "the space of theories is a little bit like the space of programs, and therefore scientific discovery is a little bit like program synthesis." https://www.youtube.com/watch?v=eGunohFHbK0&t=694s
 
-There is a major difference between science and TDD, which is that in science, we have nature as an [[Oracle]] for falsifying hypotheses. In TDD, a test can be "wrong"; that is, the test might not actually represent desired behavior. Sometimes there is an [[Oracle]], e.g. a spec, or an [[OnsiteCustomer]], but most often, there isn't, so we just have to muddle through.
+Programs are like scientific theories in another way: just as there are many different programs that express the same [[Behavior]], there are often many different theories that are equally good at explaining phenomena. But the choice between equivalent programs/theories is not arbitrary. We choose which program or theory to use based on the ways we anticipate needing to reason about or extend it. Here's [Feynmann's explanation](https://www.youtube.com/watch?v=NM-zWTU7X-k&list=PLyQSN7X0ro23NUN9RYBP5xdBYoiv2_5y2&index=3):
 
-[[JamesCoplien]] complained about the scarcity of oracles in [[WhyMostUnitTestingIsWaste]].
+> Suppose you have two theories, a and b, which look completely different psychologically. They have different ideas in them and so on. But that all the consequences that are computed are exactly the same. You may even say they even agree with experiment.
+>
+> The point is that that the two theories, although they sound different at the beginning, have all consequences the same. It’s easy, usually, to prove that mathematically, by doing a little mathematics ahead of time, to show that the logic from this one and this one will always give corresponding consequences.
+>
+> Suppose we have two such theories. How are we going to decide which one is right? No way, not by science. Because they both agree with experiment to the same extent, there’s no way to distinguish one from the other.
+>
+> So two theories, although they may have deeply different ideas behind them, may be mathematically identical. And usually people say, then, in science one doesn’t know how to distinguish them. And that’s right.
+>
+> However, for psychological reasons, in order to guess *new* theories, these two things are very far from equivalent. Because one gives a man different ideas than the other. By putting the theory in a certain kind of framework, you get an idea of what to change.
 
 ### The value of approximations
 
@@ -61,6 +69,11 @@ In science, even a theory that has been proven incorrect can be useful, if it is
 The same is true in programming. An "incorrect" program can still be used, and may even be preferred, if it is simpler, faster, or more portable than the correct program. For example, a lexicographic sort function that doesn't handle accented letters in a locale-sensitive way may be just fine for an application where only ASCII is expected, all the users speak English, or the exact sort order is not critical. Another example: floating-point numbers lead to all kinds of wacky behavior, but we prefer them to arbitrary-precision numbers because they're cheap to store and compute with.
 
 See also: [Roughness](https://github.com/benchristel/benchristel.github.io/wiki/FifteenPropertiesInSoftware#11-roughness).
+### Differences Between Science and TDD
+
+There is a major difference between science and TDD, which is that in science, we have nature as an [[Oracle]] for falsifying hypotheses. In TDD, a test can be "wrong"; that is, the test might not actually represent desired behavior. Sometimes there is an [[Oracle]], e.g. a spec, or an [[OnsiteCustomer]], but most often, there isn't, so we just have to muddle through.
+
+[[JamesCoplien]] complained about the scarcity of oracles in [[WhyMostUnitTestingIsWaste]].
 
 ## In [[NotesOnTheSynthesisOfForm]]
 
