@@ -35,7 +35,7 @@ Pairing dismantles knowledge silos. If a particular area of the code needs to ch
 
 ## Why _not_ pair?
 
-Studies show that the value of pairing falls off sharply if both people are familiar with the problem at hand and have solved essentially the same problem before. Pairing is not a good technique to apply to repetitive busywork. (It _is_ a good technique to use when figuring out how to automate away the busywork, though!)
+[At least one study shows](https://www.researchgate.net/publication/258453106_Pair_Programming_Issues_and_Challenges) that pairing is less valuable if both people are familiar with the problem at hand. The more practice they have had with very similar problems, the less valuable pairing is. Pairing is not a good technique to apply to repetitive busywork. (It _is_ a good technique to use when figuring out how to automate away the busywork, though!)
 
 Anecdotally, I have found that pairing doesn't work well for reading-heavy tasks like perusing documentation, since people have different reading speeds and there is no way to really collaborate on reading. It also doesn't work well for extremely open-ended problems that are best approached by doing a few experiments (e.g. to see what design will work best) before diving into implementation. In those cases, it makes sense for the pair to split up and each person to experiment on their own. Then the pair can reconvene and share the results of the experiments.
 
