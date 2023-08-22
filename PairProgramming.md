@@ -4,9 +4,9 @@ Pair programming (or simply "pairing") is a software development practice where 
 
 ## Why Pair?
 
-In controlled studies, pairing has been shown to dramatically increase software quality and decrease cycle time (the time between when a feature starts being worked on and when it is released) for a modest (~20%) increase in programmer-hours spent working on the code.
+In controlled studies, pairing has been shown to dramatically increase software quality and decrease cycle time (the time between when a feature starts being worked on and when it is released) for [a modest (~20%) increase in programmer-hours spent working on the code](https://collaboration.csc.ncsu.edu/laurie/Papers/XPSardinia.PDF).
 
-In one study of pair programming among undergraduates, pairing decreased bug rates (measured by the number of test cases failed) by around 50%. A study of professional programmers found that pairing increased the readability of the code produced (as judged by a panel of reviewers) in addition to producing fewer bugs and more feature-complete programs.
+In [one study of pair programming among undergraduates](https://collaboration.csc.ncsu.edu/laurie/Papers/ieeeSoftware.PDF), pairing decreased bug rates (measured by the number of test cases failed) by around 50%. A study of professional programmers found that pairing increased the readability of the code produced (as judged by a panel of reviewers) in addition to producing fewer bugs and more feature-complete programs.
 
 One criticism that is often leveled at pair programming by people who have not read the literature is that it's obviously going to cost twice as much. This isn't true; though pairing does cost more in person-hours than soloing, the cost increase is not 100%; it's closer to 15% or 20%. Note that this means work gets done in about **40% less time** when two programmers pair on it.
 
