@@ -56,3 +56,11 @@ Let's say the calculator is going to use a seven-segment LCD that can display at
 If we try to give examples of correct [[Behavior]] in terms of the first output model, we're likely to be overwhelmed by the [[AccidentalComplexity]] of the model. Representing the output as a set of LCD segments allows many more possible values than we need, most of which are meaningless garbage. A textual representation of such an output format is almost certain to be illegible.
 
 With the second representation, however, it's much easier to communicate examples of correct [[Behavior]]. It does, however, require that we add a shim to the display to convert our format into one that the physical display understands.
+
+## Elsewhere
+
+[The British Computer Society defines a _component_ as](http://www.testingstandards.co.uk/bs_7925-1_online.htm#Component):
+
+> component: A minimal software item for which a separate specification is available.
+
+further defining "specification" along the lines of my term [[Behavior]].
