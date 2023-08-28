@@ -62,6 +62,8 @@ Programs are like scientific theories in another way: just as there are many dif
 >
 > However, for psychological reasons, in order to guess *new* theories, these two things are very far from equivalent. Because one gives a man different ideas than the other. By putting the theory in a certain kind of framework, you get an idea of what to change.
 
+If you replace "theory" with "program" and "science" with "testing" in Feynmann's statement, the [[Consilience]] with software development is essentially perfect.
+
 ### The value of approximations
 
 In science, even a theory that has been proven incorrect can be useful, if it is "correct enough" in some circumstances. The classic example is Newtonian mechanics. Although disproven by Einstein, Newton's laws are still useful if you're, say, doing ballistics, or building a bridge.
