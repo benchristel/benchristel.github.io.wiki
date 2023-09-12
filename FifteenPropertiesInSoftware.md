@@ -182,6 +182,10 @@ We should embrace such ambiguities, because their presence means the code/data/i
 
 ### 9. Contrast
 
+> The brain [...] seems to actively increase the contrast between signal and noise, or between different aspects of the sensory input, in order to make it easier to work with.
+>
+> —[Simon Roper](https://www.youtube.com/watch?v=kUcMm-lS2Kk)
+
 In a poorly-designed program, the contrast between different parts is low. All the code has the same texture: a mishmash of different stuff. Each file you look at has some of everything: a bit of SQL, a bit of math, a sprinkling of HTML. Imagine a PHP app written by a college student in 2008.
 
 [[SandiMetz]] has a technique she calls the [[SquintTest]]: you lean back and squint at the code, looking for changes in shape and changes in color. The more coherence and consistency you see in each part, the better the code is.
