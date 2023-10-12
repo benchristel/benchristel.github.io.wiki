@@ -1,7 +1,3 @@
-> In Gibson's theory, people perceive the world around them not in terms of what it is, but in terms of what can be done with it, how it can be interacted with.
->
-> —https://apperceptive.substack.com/p/ai-as-ux
-
 **Kranz's Law** is an [eponymous law of software](List:EponymousLaws) named after Gene Kranz, who demonstrated its application during the Apollo 13 crisis.
 
 Kranz's Law says:
@@ -55,6 +51,10 @@ Kranz's Law says:
   > —_Zen and the Art of Motorcycle Maintenance_, pp. 57–59
 
 ## Examples from Personal Experience
+
+> In [[James J.] Gibson's](https://en.wikipedia.org/wiki/James_J._Gibson) theory, people perceive the world around them not in terms of what it is, but in terms of what can be done with it, how it can be interacted with.
+>
+> —https://apperceptive.substack.com/p/ai-as-ux
 
 ### Github Stars
 
