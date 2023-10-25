@@ -6,6 +6,10 @@ Kranz's Law says:
 
 ## Examples from history
 
+> It is common in the history of technology (as well as biological evolution) that a mechanism developed for one purpose turns out to be useful for another.
+>
+> —[Gary Marcus](https://garymarcus.substack.com/p/reports-of-the-birth-of-agi-are-greatly)
+
 ### Unix Signals
 
 > I insisted `SIGUSR1` and `SIGUSR2` be invented for BSD. People were grabbing system signals to mean what they needed them to mean for IPC, so that (for example) some programs that segfaulted would not coredump because `SIGSEGV` had been hijacked.
