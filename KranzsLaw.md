@@ -10,6 +10,13 @@ Kranz's Law says:
 >
 > —[Gary Marcus](https://garymarcus.substack.com/p/reports-of-the-birth-of-agi-are-greatly)
 
+> People performing roles in systems often do not perform the role suggested by the name the system gives that person, nor does the system itself perform the role that its name suggests.
+>
+> - People in systems do not actually do what the system says they are doing (Functionary's Falsity).
+> - The system itself does not actually do what it says it is doing (The Operational Fallacy).
+>
+> —[Wikipedia on _Systemantics_](https://en.wikipedia.org/wiki/Systemantics)
+
 ### Unix Signals
 
 > I insisted `SIGUSR1` and `SIGUSR2` be invented for BSD. People were grabbing system signals to mean what they needed them to mean for IPC, so that (for example) some programs that segfaulted would not coredump because `SIGSEGV` had been hijacked.
