@@ -6,7 +6,7 @@
 >
 > —Antoine de Saint-Exupéry (paraphrased)
 
-A myth, in the good sense, is a story about who we are and what we ought to be doing. By "story" I do not mean necessarily a narrative with a beginning, middle, and end, but a web of relationships between people, things, and concepts that is often too nonlinear to be fully explicated. A shared myth is an essential and perhaps inescapable part of any culture.
+A myth, in the good sense, is a story about who we are and what we ought to be doing. By "story" I do not mean necessarily a narrative with a beginning, middle, and end, but a web of relationships between people, things, and concepts that is often too nonlinear to be fully explicated. A shared myth is an essential and perhaps inescapable part of any culture. Myths are how we orient ourselves relative to the world.
 
 <summary>Examples:
 <details>
