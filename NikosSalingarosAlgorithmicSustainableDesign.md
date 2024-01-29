@@ -12,3 +12,8 @@ This page summarizes Nikos Salingaros's lecture series on Algorithmic Sustainabl
 - There's nothing magical about it—it's just geometry!
 - We can get universal scaling by following a traditional form language, but many architects don't want to do that.
 - This series of talks describes how one might develop a new form language that does not imitate any existing architectural tradition, but is biophilic and makes people feel good.
+
+## [Lecture 2](https://benchristel.github.io/yt/#https://www.youtube.com/watch?v=2582OjU1R-M)
+
+- He mentions "adaptive design"—what does this mean?
+- Sierpinski Gasket
