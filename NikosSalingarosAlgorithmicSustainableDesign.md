@@ -3,3 +3,12 @@ This page summarizes Nikos Salingaros's lecture series on Algorithmic Sustainabl
 ## Lecture 1
 
 - Salingaros mentions [[HarmonySeekingComputations]] - a term from one of Christopher Alexander's "recent" papers (as of 2008) published in the International Journal of Unconventional Computing, Volume 1 (2008).
+- Universal scaling hierarchies: the Fibonacci sequence gives us a geometric sequence that describes the ratios between adjacent [[LevelsOfScale]] in traditional buildings.
+- The regenerative effects of nature
+  - Patients recovered from surgery faster when their room had a view of trees
+  - In another study, patients who could see nature needed less pain medication
+- A positive emotional response to the environment reduces stress and increases resistance to disease.
+  - "A healthy mind in a healthy body in a healthy environment"
+- There's nothing magical about it—it's just geometry!
+- We can get universal scaling by following a traditional form language, but many architects don't want to do that.
+- This series of talks describes how one might develop a new form language that does not imitate any existing architectural tradition, but is biophilic and makes people feel good.
