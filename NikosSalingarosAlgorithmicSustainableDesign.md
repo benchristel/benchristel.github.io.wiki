@@ -18,3 +18,8 @@ This page summarizes Nikos Salingaros's lecture series on Algorithmic Sustainabl
 - He mentions "adaptive design"—what does this mean?
   - adaptive to human needs, apparently
 - Sierpinski Gasket
+- Two types of fractals: perforated and accretive
+- The scaling symmetry of fractals creates coherence.
+  - Fractal structures are "compressed"
+  - patterns, including scaling symmetries, relate bits of information so we don't have to use as much cognitive power to parse that information.
+  - the repeated patterns in a fractal allow your brain to do a kind of data compression. Rather than having to encode all the details  and their relationships (which would be overwhelming), the patterns are encoded once and reused to parse each substructure.
