@@ -16,4 +16,5 @@ This page summarizes Nikos Salingaros's lecture series on Algorithmic Sustainabl
 ## [Lecture 2](https://benchristel.github.io/yt/#https://www.youtube.com/watch?v=2582OjU1R-M)
 
 - He mentions "adaptive design"—what does this mean?
+  - adaptive to human needs, apparently
 - Sierpinski Gasket
