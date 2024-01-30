@@ -1,0 +1,1 @@
+Dave Hora has written a series of essays about [[TheNatureOfOrder]]: https://patterns.architexturez.net/documents?f%5Bauthor%5D=60473
