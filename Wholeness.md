@@ -27,3 +27,9 @@ TODO: check out David Waltz 1972
 ## Mess
 
 Wholeness-destroying changes create [[Mess]]. Wholeness is destroyed, not by chaos, but by the imposition of conflicting orders.
+
+![image](https://github.com/benchristel/benchristel.github.io/assets/693920/505745b1-8577-4655-904d-17906f075831)
+
+> Mess is only perceptible because it produces in our minds an imaginary order that is missing.
+>
+> —[Sarah Perry, "Tendrils of Mess in Our Brains"](https://www.ribbonfarm.com/2017/01/05/tendrils-of-mess-in-our-brains/)
