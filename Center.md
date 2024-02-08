@@ -37,3 +37,37 @@ A [[Unix]] [[Process]] has no mass, no energy, and no precise location in physic
 > A computational process is indeed much like a sorcerer's idea of a spirit.
 >
 > —[[StructureAndInterpretationOfComputerPrograms]], p. 2
+
+Centers appear in [[Code]] and other "[[Static]]" structures at many [[LevelsOfScale]]. From smallest to largest:
+
+- Characters
+- Tokens
+- Expressions
+- Statements
+- Paragraphs
+- Blocks
+- Routines
+- Objects
+- Interfaces
+- Modules
+- Architectural Layers
+- Services
+- APIs
+- Applications
+- Ecosystems
+
+Why use the terminology of centers to talk about code? Why not just refer to "functions", "classes", and so on?
+
+Two reasons:
+
+- There is no other term that covers all the levels of scale. It's often useful to generalize across _all_ these levels of scale, e.g. when talking about dependency, effects, or information flow.
+- Many of the centers that appear in software are _latent_ or _weak_: they don't have names or explicit representations in code. Examples: 
+  - "paragraphs" (chunks of code separated by whitespace)
+  - implicit contracts and interfaces (especially in dynamically-typed languages)
+  - sets of modules that work together but aren't collocated in the file system.
+
+  Yet these latent centers still exert a force: they "try" to organize material around themselves. So it's useful to be able to talk about them.
+
+## Latent Centers
+
+[[NikosSalingaros]] distinguishes explicitly between latent centers and the other kind (TODO: find the quote and the terms he uses; it's in one of his lecture videos)
