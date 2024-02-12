@@ -37,3 +37,12 @@ This page summarizes Nikos Salingaros's lecture series on Algorithmic Sustainabl
 - "Anti-gravity architecture" pulls the building vertically, creating horizontal gaps and slabs
   - creates anxiety because we know that gravity does not pull buildings upward
   - examples: parking garages, suburban garage doors, venetian blinds, modernist buildings with horizontal windows
+
+## [Lecture 3](https://benchristel.github.io/yt/#https://www.youtube.com/watch?v=w1WaXZMs-fA)
+
+- Universal Scaling Hierarchy
+  - element frequency is inversely proportional to scale
+  - the distribution of frequencies/scales follows a power law
+  - Natural systems always exhibit this distribution. Systems that don't follow the distribution feel unnatural.
+  - Systems that follow the distribution are sustainable (empirically—they are the ones we see in nature, so they're the ones that survived)
+  - When we violate the distribution, e.g. by removing elements at one scale from an ecosystem, the ecosystem collapses.
