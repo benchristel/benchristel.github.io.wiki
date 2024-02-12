@@ -10,6 +10,12 @@ The best definition I can come up with (paraphrased from the many pages of _The 
 
 A center has an identity; we can point to a center and say "that one", and we can [count how many there are](https://khanacademy.org/math/cc-kindergarten-math/cc-kindergarten-counting/kindergarten-count-object-topic/v/counting-in-scenes). But a center is not always an isolated _object_. We can count the waves in a pond, the growth rings in a log, or the stitches in a knitted scarf, but while those structures are centers, they are not objects.
 
+> [[Life]] is a pattern of immense complexity. And what you call “yourself,” as a living organism—say, I am my whole body, at the very least—now what is that body? That body is recognizable, and I recognize my friends when I meet them again (with luck), and you recognize me. The last time any of you saw me, I was absolutely something entirely different from what I am now. Just as the flame of a candle is never a constant. A flame of a candle is a stream of hot gas. Only, you say “the flame of the candle” as if it were a constant. Well, it is a recognizably constant pattern: the spear-shaped outline of the flame and its coloration is a constant pattern. But in exactly the same way, we are all constant patterns, and that’s all we are; the only thing constant about us at all is the doing rather than the being. It’s the way we behave, the way we dance. Only there’s no “we” that dances, there’s just the dancing. Just as the flame is the streaming of hot gas, just as a whirlpool in a river is a whirling of streaming water. There is no thing that whirlpools, there is the whirlpool.
+>
+> —[Alan Watts](https://alanwatts.org/transcripts/the-myopic-view-of-the-world-we-as-organism/)
+
+## Geometry of Centers
+
 A center's boundary is fuzzy. It defines a [[Field]] in space, that we can imagine as assigning every point a real-numbered value (between 0 and 1, let's say) indicating its degree of membership in the center.
 
 This definition neatly gets around all the usual misunderstandings people have about centers. E.g. it's easy to misunderstand the concept of a center as something that has a precise location, or something that's perfectly bounded; a "thing". But that is not what Alexander describes.
