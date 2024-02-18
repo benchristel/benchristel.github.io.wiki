@@ -8,4 +8,7 @@ What we miss is the ubiquitous fact that _buildings_ constructed by waterfall me
 
 The architect-builder [[ChristopherAlexander]] argues that agile methods of construction have been the norm for millenia, in virtually every culture, and that it is only the strange attitudes of Taylorism, mechanization, and "scientific" planning that developed in the 20th century that have alienated us from from what is actually the most obvious way of building something: repeated small steps of alternating design, experiment, and modification. He has actually successfully built large projects using agile methods—for example, a high school campus in Japan.
 
-See also: https://news.lettersofnote.com/p/nirvana?s=r
+See also: [[MaryPoppendieck]]'s "Tyranny of the Plan", which contains fascinating details about how the Empire State Building was constructed (it was agile) https://www.infoq.com/presentations/tyranny-of-plan/
+
+See also [Ed.: why did I link to this?]: https://news.lettersofnote.com/p/nirvana?s=r
+
