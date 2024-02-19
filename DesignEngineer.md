@@ -1,0 +1,1 @@
+Jim Nielsen makes the case that there are engineering aspects to UX design, and that it's often only possible to tweak the feel of a UI effectively when you have your hands on the code. He advocates for "design engineers". I very much agree. https://blog.jim-nielsen.com/2024/the-case-for-design-engineers-pt-ii/
