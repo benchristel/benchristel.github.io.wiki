@@ -46,3 +46,15 @@ This page summarizes Nikos Salingaros's lecture series on Algorithmic Sustainabl
   - Natural systems always exhibit this distribution. Systems that don't follow the distribution feel unnatural.
   - Systems that follow the distribution are sustainable (empirically—they are the ones we see in nature, so they're the ones that survived)
   - When we violate the distribution, e.g. by removing elements at one scale from an ecosystem, the ecosystem collapses.
+  - Examples of unsustainable systems
+    - present-day banking system
+    - large-scale agriculture
+    - suburban sprawl
+    - skyscrapers
+    - funding for urban projects and repair
+  - These are unsustainable because they focus only on the largest scale. They have no fractal distribution.
+  - Christopher Alexander pointed out that funding for urban projects goes disproportionately to the largest projects
+  - Lakis Polycarpou
+    > Q: How can systems based on an unnatural scale distribution survive? A: With massive financial capital, huge expenditures of energy, and sheer force of will.
+  - E.F. (Fritz) Schumacher - _Small is Beautiful_
+  - Muhammad Yunus - microcredit
