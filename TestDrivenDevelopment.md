@@ -50,7 +50,7 @@ The analogy between science and TDD can be summarized as:
 
 Zenna Tavares says, "the space of theories is a little bit like the space of programs, and therefore scientific discovery is a little bit like program synthesis." https://www.youtube.com/watch?v=eGunohFHbK0&t=694s
 
-Programs are like scientific theories in another way: just as there are many different programs that express the same [[Behavior]], there are often many different theories that are equally good at explaining phenomena. But the choice between equivalent programs/theories is not arbitrary. We choose which program or theory to use based on the ways we anticipate needing to reason about or extend it. Here's [Feynmann's explanation](https://www.youtube.com/watch?v=NM-zWTU7X-k&list=PLyQSN7X0ro23NUN9RYBP5xdBYoiv2_5y2&index=3):
+Programs are like scientific theories in another way: just as there are many different programs that express the same [[Behavior]], there are often many different theories that are equally good at explaining phenomena. But the choice between equivalent programs/theories is not arbitrary. We choose which program or theory to use based on the ways we anticipate needing to reason about or extend it. Here's [Feynman's explanation](https://www.youtube.com/watch?v=NM-zWTU7X-k&list=PLyQSN7X0ro23NUN9RYBP5xdBYoiv2_5y2&index=3):
 
 > Suppose you have two theories, a and b, which look completely different psychologically. They have different ideas in them and so on. But that all the consequences that are computed are exactly the same. You may even say they even agree with experiment.
 >
@@ -62,7 +62,7 @@ Programs are like scientific theories in another way: just as there are many dif
 >
 > However, for psychological reasons, in order to guess *new* theories, these two things are very far from equivalent. Because one gives a man different ideas than the other. By putting the theory in a certain kind of framework, you get an idea of what to change.
 
-If you replace "theory" with "program" and "science" with "testing" in Feynmann's statement, the [[Consilience]] with software development is essentially perfect.
+If you replace "theory" with "program" and "science" with "testing" in Feynman's statement, the [[Consilience]] with software development is essentially perfect.
 
 ### The value of approximations
 
