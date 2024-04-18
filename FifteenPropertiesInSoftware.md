@@ -294,7 +294,7 @@ in that situation. That is, they were free to do the work in the most aware and 
 
 > Nature uses only the longest threads to weave her patterns, so each small piece of her fabric reveals the organization of the entire tapestry.
 >
-> —Richard Feynmann
+> —Richard Feynman
 
 Programs have echoes when they exhibit self-similarity at different levels of scale.
 
