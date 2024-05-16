@@ -1,1 +1,1 @@
-https://junit.sourceforge.net/doc/testinfected/testing.htm
+https://web.archive.org/web/20220323105445/https://junit.sourceforge.net/doc/testinfected/testing.htm
