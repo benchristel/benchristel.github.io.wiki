@@ -1,0 +1,1 @@
+**Garblehoop:** (verb) to say something you do not understand, in the hope that the person or machine receiving your utterance _will_ understand and somehow, magically, do something that in retrospect appears to be what you wanted all along.
