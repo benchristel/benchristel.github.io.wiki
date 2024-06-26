@@ -1,0 +1,1 @@
+Analogy for thinking about project/product ownership: ownership means you're a parent, not a babysitter. If you don't take charge, make decisions, and set limits, no one else is going to.
