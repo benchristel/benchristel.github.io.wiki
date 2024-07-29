@@ -1,5 +1,7 @@
 Alternate title: "All Tools are Partial"
 
+> EDIT(2024-07-29): I don't like the title of this page anymore - I think the focus on "tools" makes my argument hard to grok. But replace "tools" with "abstractions" and it makes a lot more sense. Some tools have built-in abstractions, but not all do.
+
 Every tool is a layer between ourselves and the universe that maps a less-structured reality into a more-structured view (where by "more structured", I mean to imply "more knowable and controllable").
 
 That is to say, every tool is a _parser_ according to [[AlexisKing]]'s [definition of the word](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/). It is a function that transforms less-structured input into more-structured output.
