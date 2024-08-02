@@ -1,3 +1,5 @@
+(also known as **Scrappy's Law**)
+
 **Kranz's Law** is an [eponymous law of software](List:EponymousLaws) named after Gene Kranz, who demonstrated its application during the Apollo 13 crisis.
 
 Kranz's Law says:
@@ -141,6 +143,10 @@ original vision and build the features your users want, not
 the features you first thought they'd need.
 
 ### Call things what they are
+
+> To give something a name [strictly] on the basis of its form – this is the Method of yin.
+>
+> —[Shen Buhai](https://books.google.com/books?id=GId_ASbEI2YC&pg=PA69#v=onepage&q&f=false)
 
 A related idea to Kranz's Law is that [[NamesAreOnlyMnemonic]]. The "true name" of a thing is just what it _does_: no less, and no more. The names and concepts and images that we try to apply to things are sometimes convenient labels, but they have no real force, and they quickly decay in our minds into meaningless gobbledygook (via [[SemanticSatiation]]).
 
