@@ -1,4 +1,4 @@
-Spotted in a PR comment from [aria]() in 2014:
+Spotted in a PR comment from [aria](https://github.com/ariabuckles) in 2014:
 
 > I generally put the null case first, since it's often shorter
 
