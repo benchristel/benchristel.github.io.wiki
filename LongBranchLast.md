@@ -23,12 +23,12 @@ const data = [
 // Bad: long object before short object
 const data = [
   {
-    foo: 3,
-    bar: 4,
     someMore: [
       "stuff",
       "fluff",
     ],
+    foo: 3,
+    bar: 4,
   },
   {foo: 1, bar: 2},
 ]
