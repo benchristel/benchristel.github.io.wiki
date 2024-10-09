@@ -5,6 +5,8 @@ In _Domain Modeling Made Functional_, Scott Wlaschin categorizes errors into thr
 > - **Panics.** These are errors that leave the system in an unknown state, such as unhandleable system errors (such as “out of memory”) or errors caused by programmer oversight (for example, “divide by zero” or “null reference”).
 >
 > - **Infrastructure Errors.** These are errors that are to be expected as part of the architecture but are not part of any business process and are not included in the domain, such as a network timeout or an authentication failure.
+>
+> —pp. 192–3
 
 Different kinds of errors need to be handled differently. This taxonomy helps clarify how to handle any given error.
 
