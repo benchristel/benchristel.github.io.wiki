@@ -9,5 +9,5 @@ In _Domain Modeling Made Functional_, Scott Wlaschin categorizes errors into thr
 Different kinds of errors need to be handled differently. This taxonomy helps clarify how to handle any given error.
 
 - **Domain errors** should be represented using algebraic types (e.g. [[ResultType]] or [[EitherType]]) returned from domain-specific functions.
-- **Panics** should be ruled out by the type system wherever possible. If they occur, they should simply crash the program, because there's no way to safely recover from an error you didn't anticipate.
+- **Panics** should be ruled out by the type system wherever possible. If they occur, they should simply crash the [[Process]], because there's no way to safely recover from an error you didn't anticipate.
 - **Infrastructure errors** should be represented by algebraic types. Since these errors occur at the edges of the system, handling them explicitly shouldn't be too great a burden.
