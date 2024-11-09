@@ -6,6 +6,8 @@ A bad abstraction makes you wonder if you've missed something. A good abstractio
 >
 > —Edsger Dijkstra
 
+Don't abstract logic "away". Abstract it _apart_.
+
 ## Discussion
 
 A good abstraction leaves out everything inessential while precisely specifying everything that *is* essential.
