@@ -1,3 +1,7 @@
+> Content has gravity.
+>
+> —[Alex Kladov](https://matklad.github.io/2024/03/22/basic-things.html)
+
 Stored data depreciates in value over its lifetime until it becomes a liability.
 
 Consider the case of a NoSQL document store. When the app is young, you just throw any old thing in there. You don't worry about migrations or consistency, because the data is small and simple and there's not much that could get out of sync. Any unexpected null values or whatever can be patched over when the data is read.
