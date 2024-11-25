@@ -1,0 +1,1 @@
+[Introduced by Alistair Cockburn](http://web.archive.org/web/20170214035145/http://alistair.cockburn.us/Walking+skeleton).
