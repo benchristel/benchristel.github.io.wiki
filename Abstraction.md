@@ -8,6 +8,8 @@ A bad abstraction makes you wonder if you've missed something. A good abstractio
 
 Don't abstract logic "away". Abstract it _apart_.
 
+Abstraction is not about obscuring relationships, but about making the _absence_ of certain relationships immediately, palpably obvious.
+
 ## Discussion
 
 A good abstraction leaves out everything inessential while precisely specifying everything that *is* essential.
