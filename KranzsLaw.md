@@ -135,6 +135,19 @@ Why spend more money to build and test something that just
 annoys users? Christin Gorman has a good talk on this, which
 I unfortunately can't find on YouTube at the moment.
 
+Martin Kleppmann observes that people tend to work around
+overly-restrictive interfaces, leading to more opportunities
+for "human error":
+
+> [W]ell-designed abstractions, APIs, and admin interfaces
+> make it easy to do "the right thing" and discourage "the
+> wrong thing." However, if the interfaces are too
+> restrictive people will work around them, negating their
+> benefit, so this is a tricky balance to get right.
+>
+> _Designing Data-Intensive Applications_, p. 9
+
+
 ### Misuse is an Opportunity
 
 So people aren't using your app the way you thought they
