@@ -150,6 +150,10 @@ for "human error":
 
 ### Misuse is an Opportunity
 
+> The Purpose of the System is—whatever it can be used for.
+>
+> —John Gall, _Systemantics_, 3rd ed. p. 73
+
 So people aren't using your app the way you thought they
 would. So what? They find it useful! Pivot away from your
 original vision and build the features your users want, not
