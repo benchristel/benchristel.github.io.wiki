@@ -1,0 +1,1 @@
+https://www.codurance.com/publications/2015/01/27/balanced-abstraction-principle
