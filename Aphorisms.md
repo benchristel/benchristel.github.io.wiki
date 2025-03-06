@@ -5,3 +5,9 @@
 > —[Wiktionary](https://en.wiktionary.org/wiki/craft)
 
 **2. An action is skillfully done when it causes no accident or mishap.**
+
+**3. Mishaps come from mistakes.**
+
+**4. The merely skillful guard against mishaps; the master simply omits their cause.**
+
+**5. The work of masterful craft is always beautiful.**
