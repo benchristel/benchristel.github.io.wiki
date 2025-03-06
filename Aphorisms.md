@@ -32,6 +32,8 @@ c.f. Alan Kay.
 
 "like a back and a front — you don't get one without the other" —Alan Watts
 
+What's a zero? Whatever a one isn't. What's a one? Whatever isn't a zero.
+
 **5. A structure assumes meaning through its effects.**
 
 **6. Yet the effect of structure is only to act upon structure.**
