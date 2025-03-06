@@ -28,18 +28,18 @@ c.f. Alan Kay.
 
 **4. This is not that; that is not this; they are distinct. Yet that and this are one, inseparable.**
 
-**4. This, that, and the relation between them arise together; all are empty.**
+**5. This, that, and the relation between them arise together; all are empty.**
 
 "like a back and a front — you don't get one without the other" —Alan Watts
 
 What's a zero? Whatever a one isn't. What's a one? Whatever isn't a zero.
 
-**5. A structure assumes meaning through its effects.**
+**6. A structure assumes meaning through its effects.**
 
-**6. Yet the effect of structure is only to act upon structure.**
+**7. Yet the effect of structure is only to act upon structure.**
 
-**7. All is structure, empty, meaningless; yet nothing is without its meaning.**
+**8. All is structure, empty, meaningless; yet nothing is without its meaning.**
 
-**8. If the forms of structure were to stop assuming their meaning, in that instant the universe would disappear.**
+**9. If the forms of structure were to stop assuming their meaning, in that instant the universe would disappear.**
 
 Why does the universe appear in consciousness? Simply: because if it didn't, it wouldn't appear to exist at all. Out of all possible universes, the only ones that exist are the conscious ones.
