@@ -42,4 +42,4 @@ What's a zero? Whatever a one isn't. What's a one? Whatever isn't a zero.
 
 **8. If the forms of structure were to stop assuming their meaning, in that instant the universe would disappear.**
 
-Why does the universe appear in consciousness? Simply: because if it didn't, it wouldn't appear to exist at all.
+Why does the universe appear in consciousness? Simply: because if it didn't, it wouldn't appear to exist at all. Out of all possible universes, the only ones that exist are the conscious ones.
