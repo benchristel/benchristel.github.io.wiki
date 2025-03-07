@@ -16,6 +16,14 @@
 
 **6. The work of masterful craft is always beautiful to one who admires its goals.**
 
+**7. Joy in work, and joy in results: whoever loves craft receives both.**
+
+**8. Misery in work, and misery in results; whoever dreads craft receives both.**
+
+**9. Love for one's self, love for others, love for the material, love for the goal: these are the fuel of craft.**
+
+**10. Disgust for one's self, disgust for others, disgust for the material, disgust for the goal: these are the extinguishers of craft.**
+
 ## On Structure
 
 **1. Software is nothing but structure, and that structure is inherently empty of meaning.**
