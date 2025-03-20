@@ -7,7 +7,7 @@ Software testing has four main branches, divided along two axes:
 **Formal**   | Traditional QA | "tests"
 **Informal** | Poking around the UI,<br>[[ExploratoryTesting]],<br>[[GAKTest]] | test scripts
 
-A [[FormalTest]] specifies the expected output of the [[SystemUnderTest]] and unambiguously signals pass/fail. An [[InformalTest]] relies on human observation and judgement to determine if the software's [[Behavior]] is [[Acceptable|Acceptance]].
+A [[FormalTest]] specifies the expected output of the [[SystemUnderTest]] and unambiguously signals pass/fail. An [InformalTest](InformalTesting) relies on human observation and judgement to determine if the software's [[Behavior]] is [[Acceptable|Acceptance]].
 
 Other ways of categorizing testing practices include:
 
@@ -17,7 +17,7 @@ Other ways of categorizing testing practices include:
 - [[RegressionTesting]]
 - [[TestDrivenDevelopment]]
 
-## By Granularity
+## By Interface
 
 - [[UnitTest]]ing
 - [[SystemTesting]]
