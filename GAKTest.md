@@ -1,1 +1,1 @@
-GAK = "Geek at Keyboard". A form of [Informal](InformalTest) [Manual](ManualTest) [[SoftwareTesting]]. Heard from [[TomAyerst]]
+GAK = "Geek at Keyboard". A form of [Informal](InformalTesting) [Manual](ManualTest) [[SoftwareTesting]]. Heard from [[TomAyerst]]
