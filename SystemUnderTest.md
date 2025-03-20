@@ -1,0 +1,3 @@
+In [[SoftwareTesting]], the **system under test** is the software [[Center]] (e.g. [[Function]], [[Object]], [[Module]], [[Service]], or [[Application]]) being tested. It's the thing whose [[Behavior]] the test is evaluating. "System under test" is often abbreviated SUT.
+
+Confusingly, the term "system under test" does not imply that the test is a [[SystemTest]]. I might prefer the term [[CenterUnderTest]] (CUT) to avoid that confusion.
