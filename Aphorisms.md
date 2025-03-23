@@ -20,9 +20,9 @@
 
 **8. Misery in work, and misery in results; whoever dreads craft receives both.**
 
-**9. Love for one's self, love for others, love for the material, love for the goal: these are the fuel of craft.**
+**9. Love for one's self, love for others, love for the material, love for the goal: these are the friends of craft.**
 
-**10. Disgust for one's self, disgust for others, disgust for the material, disgust for the goal: these are the extinguishers of craft.**
+**10. Disgust for one's self, disgust for others, disgust for the material, disgust for the goal: these are the enemies of craft.**
 
 ## On Structure
 
@@ -51,3 +51,13 @@ What's a zero? Whatever a one isn't. What's a one? Whatever isn't a zero.
 **9. If the forms of structure were to stop assuming their meaning, in that instant the universe would disappear.**
 
 Why does the universe appear in consciousness? Simply: because if it didn't, it wouldn't appear to exist at all. Out of all possible universes, the only ones that exist are the conscious ones.
+
+## On Good and Evil
+
+**1. It is human nature to be good, and human nature to do evil.**
+
+**2. Good people do harm when their actions are gross and uncontrolled.**
+
+**2. Good people do harm when they act with ignorance.**
+
+**3. Evil results when the desire to do good becomes the desire to do the most good.**
