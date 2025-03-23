@@ -6,6 +6,8 @@
 >
 > —[Wiktionary](https://en.wiktionary.org/wiki/craft)
 
+Compare _crafty_, _witchcraft_, _statecraft_.
+
 **2. An action is skillfully done when it causes no accident or mishap.**
 
 **3. Mishaps come from mistakes.**
