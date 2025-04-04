@@ -1,0 +1,8 @@
+- A bliki is a [[SemiPublicSpace]]
+- [[EpistemicDisclosure]]
+- Blikis grow like crystals in a solution. Stuff floats around until it sticks somewhere. All you need to do is create a place for it to stick.
+  - When you find, over a period of years, that new discoveries keep sticking to the same idea (rather than contradicting it or being irrelevant to it), that's an indication that the idea is a valuable one.
+- Use a [[ContentManagementSystem]], e.g. [[GitHubPages]] or [[MediaWiki]].
+  - It's impersonal - hence egoless
+  - It's unpolished - like the "low road" buildings described by [[StewartBrand]] in [[HowBuildingsLearn]].
+  - You can edit it in-place, from anywhere.
