@@ -165,6 +165,11 @@ the features you first thought they'd need.
 >
 > —[Shen Buhai](https://books.google.com/books?id=GId_ASbEI2YC&pg=PA69#v=onepage&q&f=false)
 
+> You can know all the names of something, in every language, and still know absolutely nothing about the thing.
+> So I refuse to learn the name of anything.
+>
+> —[Richard Feynman](https://www.youtube.com/watch?v=GNhlNSLQAFE)
+
 A related idea to Kranz's Law is that [[NamesAreOnlyMnemonic]]. The "true name" of a thing is just what it _does_: no less, and no more. The names and concepts and images that we try to apply to things are sometimes convenient labels, but they have no real force, and they quickly decay in our minds into meaningless gobbledygook (via [[SemanticSatiation]]).
 
 This is one major difference between the veteran maintainers of a system and the newcomers: the experts know the true name of every piece of code, and the only purpose of the literal identifier names is to point to the true name. Because experts know the true names of things, they sometimes use those things in ways that contradict their literal names, to the dismay of the beginners.
