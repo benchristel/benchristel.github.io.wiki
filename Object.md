@@ -1,6 +1,6 @@
 An object is a container for [[State]]. A [[UnitOfCode]] that can [[Access]] an object can also access the [[State]] it contains; however, access to the state is often mediated and controlled by [[Method]]s.
 
-An object's state (and therefore the return values of its [[Nilpotent]] methods) is a function of its constructor arguments and the messages that have been sent to it over its lifetime. This stateful form of purity is valuable because it makes the object's behavior comprehensible—nearly as comprehensible as the behavior of a truly pure, stateless function. As David Parnas wrote in 1972:
+An object's state (and therefore the return values of its methods) is a function of its constructor arguments and the messages that have been sent to it over its lifetime. This stateful form of purity is valuable because it makes the object's behavior comprehensible—nearly as comprehensible as the behavior of a truly pure, stateless function. As David Parnas wrote in 1972:
 
 > The basis of the [specification] technique is a view of a program module as a device with a set of switch inputs and read-out indicators. The technique specifies the possible positions of the input switches and the effect of moving the switches on the values of the readout indicators. We insist that the values of the readout indicators be completely determined by the previous values of those indicators and the positions of the input switches.
 >
