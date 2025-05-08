@@ -17,3 +17,7 @@ which have been largely ignored in the literature due to [[OOCentrism]].
 Of these, [[TestValue]]s, [[Fake]]s, and [[Dummies|Dummy]] see the most use in my code; I occasionally use [[Spies|Spy]] when [[MessageBasedVerification]] is appropriate.
 
 A [[Mock]] is a [[Spy]] that performs its own assertions instead of providing an interface to inspect the messages it received; while this is perhaps theoretically interesting as a technique for doing pure [[MessageBasedVerification]] without reliance on [[StateBasedVerification]], in practice it's simply a way of adding coupling to [[TestCode]] for no real benefit.
+
+## On Other Wikis
+
+[[JustinSearls]] writes under the name testdouble, and has a [wiki](https://github.com/testdouble/contributing-tests/wiki) about [[LondonTDD]].
