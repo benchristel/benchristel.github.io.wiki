@@ -6,6 +6,17 @@ Kranz's Law says:
 
 > Things eventually get used just for their inherent properties and effects, without regard for their intended purpose.
 
+## Comparison to Hyrum's Law
+
+Kranz's law is superficially similar to Hyrum's Law. [[HyrumsLaw]] says,
+
+> With a sufficient number of users of an API,<br>
+> it does not matter what you promise in the contract:<br>
+> all observable behaviors of your system<br>
+> will be depended on by somebody.
+
+In other words: users will come to depend on undocumented functionality. Kranz's law says something slightly different: that users will use _documented_ functionality for their own purposes, regardless of what the documentation says the functionality is _for_.
+
 ## Examples from history
 
 > It is common in the history of technology (as well as biological evolution) that a mechanism developed for one purpose turns out to be useful for another.
