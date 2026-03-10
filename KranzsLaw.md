@@ -42,6 +42,12 @@ In other words: users will come to depend on undocumented functionality. Kranz's
 
 ![Gene Kranz: "I don't care about what anything was DESIGNED to do. I care about what it CAN do."](https://user-images.githubusercontent.com/693920/162485354-ec5cf091-6880-4a21-bf01-c4a736999f8b.png)
 
+### troff macros
+
+> The troff macro sets (_mm_, _me_, and my _ms_ package) were actually designed to push people away from format-oriented editing and toward content-oriented editing. [...] All of the macros lost out to people who were focused on producing one document, and controlling its appearance. [...] I frequently found secretaries who were using the .AU (author name) command just to produce italics, noticing that it did that, and then getting into trouble with its other effects.
+>
+> —[Mike Lesk](http://www.catb.org/esr/writings/taoup/html/ch18s01.html)
+
 ## Examples from popular culture
 
 - https://xkcd.com/1172/
