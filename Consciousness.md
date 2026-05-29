@@ -1,0 +1,1 @@
+**Consciousness** is The Way Things Are — in both senses of the phrase.
