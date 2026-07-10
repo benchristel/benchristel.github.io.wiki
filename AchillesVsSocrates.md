@@ -18,4 +18,4 @@ Socrates' "what is a" questions might seem beside the point if you're trying to 
 
 Achilles and Socrates have different views of each layer of the tech stack. Socrates sits at the bottom of the stack. Having mastered the fundamental primitives, he builds toward capability. Achilles stands at the top of the stack. Having created working software, he gropes toward deeper understanding.
 
-What Socrates sees as elementary, Achilles sees as arcane. What Achilles sees as simple, Socrates sees as complex.
+What Socrates sees as elementary, Achilles sees as arcane. What Achilles sees as easy, Socrates sees as complex.
